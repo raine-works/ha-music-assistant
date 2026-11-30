@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.11.2.4
+
+- `play_media` no longer searches by name for a URI Music Assistant can't play: the call fails with
+  "Could not resolve … to playable media item" instead. The built-in integration's last-resort search
+  matched the URI's text, so a live input that was offline, or played by an id from before its device
+  changed it, started a random track. A plain name is still searched for.
+
 ## 2026.11.2.3
 
 - The icon is Music Assistant's own (from Home Assistant's brands), with a note that this fork
