@@ -27,4 +27,4 @@ When you update Home Assistant, update this integration to the release for the n
 
 ## Going back to the built-in integration
 
-Remove the custom integration in the Marketplace and restart Home Assistant. Home Assistant goes back to the built-in one, with your config entry intact. The fork's five actions then no longer exist, so automations that call them will fail.
+Remove the custom integration in the Marketplace and restart Home Assistant. Home Assistant goes back to the built-in one, with your config entry intact. The fork's five actions then no longer exist, so automations that call them will fail, and `play_media` goes back to searching by name for a URI Music Assistant can't play.

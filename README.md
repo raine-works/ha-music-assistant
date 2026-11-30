@@ -36,6 +36,10 @@ Actions (see [CHANGELOG.md](CHANGELOG.md) for each release):
 
 They use the integration's own connection to Music Assistant: no token to keep in `secrets.yaml`.
 
+`play_media` doesn't fall back to a name search for a URI Music Assistant can't play, so an
+unavailable live input fails instead of starting a random track: see
+[What it adds](docs/what-it-adds.md#no-name-search-for-a-uri).
+
 The Party dashboard on a TV is the built-in integration's already: each display Music Assistant
 can cast to is a media player; `media_player.play_media` with content type `dashboard` and id
 `party` shows it, and `media_player.turn_off` takes it off.
@@ -58,7 +62,7 @@ as usual (Settings → Devices & services). Details: [docs/installation.md](docs
 | Guide | |
 | :--- | :--- |
 | [Installation](docs/installation.md) | Replacing the built-in integration, matching the release to Home Assistant, going back |
-| [What it adds](docs/what-it-adds.md) | The five actions and the Party dashboard |
+| [What it adds](docs/what-it-adds.md) | The five actions, no name search for a URI in `play_media`, and the Party dashboard |
 | [Actions](docs/reference/actions.md) | Every added action: target, fields and response |
 | [Following Home Assistant](docs/following-home-assistant.md) | Versions, syncing, releases |
 | [Troubleshooting](docs/troubleshooting.md) | Common messages and fixes |
