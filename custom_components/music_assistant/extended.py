@@ -13,6 +13,10 @@ On a Music Assistant server (its config entry; the only one when there's one):
 - get_podcast_episodes: a podcast's episodes, newest first, with the listener's progress
 - get_party_url: the Party plugin's guest link (none while guest access is off)
 
+In play_media: a media id that is a uri (`provider://type/id`) Music Assistant can't play
+is not searched for by name (`may_search_by_name()`): the search would play whatever matched
+the uri's text, a random track in place of an unavailable live input.
+
 The Party dashboard on a display is the built-in integration's already: each display is a
 media player; `media_player.play_media` with content type `dashboard` and id `party` shows it,
 `media_player.turn_off` takes it off, and the player's state says what shows.
@@ -56,6 +60,16 @@ DESCRIPTION_MAX = 280
 
 
 # What the actions answer, shaped from Music Assistant's own (pure, tested) ----------------
+
+
+def may_search_by_name(media_id: str) -> bool:
+    """Whether play_media may fall back to a name search for a media id it couldn't verify.
+
+    Only a name may be: a uri (`provider://type/id`, a URL) names one exact item, so when
+    Music Assistant can't play it (a live input that's offline, an id from before a device
+    changed it) the search would match the uri's text and play something unrelated.
+    """
+    return "://" not in media_id
 
 
 def _image(value: Any) -> str | None:

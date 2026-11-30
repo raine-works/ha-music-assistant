@@ -65,6 +65,7 @@ from .const import (
     LOGGER,
 )
 from .entity import MusicAssistantDashboardEntity, MusicAssistantEntity
+from .extended import may_search_by_name
 from .helpers import (
     catch_musicassistant_error,
     catch_user_not_found,
@@ -596,6 +597,9 @@ class MusicAssistantPlayer(MusicAssistantEntity, MediaPlayerEntity):
                     if await asyncio.to_thread(os.path.isfile, media_id_str):
                         media_uris.append(media_id_str)
                         continue
+                # fork: a uri Music Assistant can't play is never searched for by name
+                if not may_search_by_name(media_id_str):
+                    continue
                 # last resort: search for media item by name/search
                 if item := await self.mass.music.get_item_by_name(
                     name=media_id_str,

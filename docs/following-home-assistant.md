@@ -10,7 +10,7 @@ Use the release matching your Home Assistant's: the built-in integration changes
 
 ## What stays upstream's
 
-The fork's own code is in one module, [extended.py](../custom_components/music_assistant/extended.py), registered by one line in `services.py`, plus its entries in `services.yaml` and `strings.json`, and the manifest's own fields. The rest is the built-in integration unchanged, so each release merges in with as little conflict as possible. Don't change upstream-synced code beyond what the fork needs.
+The fork's own code is in one module, [extended.py](../custom_components/music_assistant/extended.py), registered by one line in `services.py`, called by one guard in `media_player.py` (no name search for a URI, before `play_media`'s last-resort search), plus its entries in `services.yaml` and `strings.json`, and the manifest's own fields. The rest is the built-in integration unchanged, so each release merges in with as little conflict as possible. Don't change upstream-synced code beyond what the fork needs.
 
 ## Syncing to a new release
 
@@ -24,7 +24,7 @@ It clones Home Assistant core at that tag (sparse), copies core's integration ov
 
 Then:
 
-1. Put the fork's changes back in (the line in `services.py`, the entries in `services.yaml` and `strings.json`, the manifest's own fields).
+1. Put the fork's changes back in (the line in `services.py`, the `may_search_by_name()` guard and its import in `media_player.py`, the entries in `services.yaml` and `strings.json`, the manifest's own fields).
 2. Update the translations: `pip install homeassistant==<release>`, then copy its `components/music_assistant/translations`.
 3. Set `UPSTREAM`, the manifest's `version`, `homeassistant` in `hacs.json` and `requirements-test.txt`'s `pytest-homeassistant-custom-component` to the release. The hassfest image that [validate.yaml](../.github/workflows/validate.yaml) runs needs no step here: [Image pins](../.github/workflows/image-pins.yml) moves its digest on weekly, by pull request, so hassfest checks against current rules.
 4. Run the lint and tests, and add a [CHANGELOG.md](../CHANGELOG.md) entry.

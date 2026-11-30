@@ -1,14 +1,21 @@
-"""The fork's own actions (extended.py): the whole queue, its edits, podcasts, the Party link.
+"""The fork's own code (extended.py): the whole queue, its edits, podcasts, the Party link.
+
+And no name search for a uri play_media can't play.
 
 Not one of Home Assistant's tests: scripts/sync-upstream.sh leaves this file alone.
 """
 
-from unittest.mock import MagicMock, call
+from unittest.mock import AsyncMock, MagicMock, call
 
 import pytest
 
-from custom_components.music_assistant.const import DOMAIN
-from custom_components.music_assistant.extended import episode_page, queue_page
+from custom_components.music_assistant.const import ATTR_MEDIA_ID, DOMAIN
+from custom_components.music_assistant.extended import (
+    episode_page,
+    may_search_by_name,
+    queue_page,
+)
+from custom_components.music_assistant.services import SERVICE_PLAY_MEDIA_ADVANCED
 from homeassistant.const import ATTR_CONFIG_ENTRY_ID, ATTR_ENTITY_ID
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
@@ -239,3 +246,41 @@ async def test_a_named_server_and_none_loaded(
         with pytest.raises(ServiceValidationError):
             await hass.services.async_call(DOMAIN, action, data, blocking=True, return_response=True)
     music_assistant_client.send_command.assert_not_called()
+
+
+def test_only_a_name_is_searched_for() -> None:
+    """A uri names one exact item; only a name may be searched for."""
+    assert may_search_by_name("Abbey Road")
+    assert not may_search_by_name("sendspin_source://audio_source/abc123")
+    assert not may_search_by_name("spotify://track/1")
+    assert not may_search_by_name("https://example.com/stream.mp3")
+
+
+async def test_an_unplayable_uri_is_not_searched_for(
+    hass: HomeAssistant, music_assistant_client: MagicMock
+) -> None:
+    """A live input Music Assistant can't play is an error, never a name search.
+
+    The search would play whatever matched the uri's text.
+    """
+    music_assistant_client.server_info.schema_version = 33
+    await setup_integration_from_fixtures(hass, music_assistant_client)
+    music_assistant_client.music.verify_item_uri = AsyncMock(return_value=False)
+    music_assistant_client.music.get_item_by_name = AsyncMock()
+    music_assistant_client.send_command.reset_mock()
+
+    with pytest.raises(HomeAssistantError, match="Could not resolve"):
+        await hass.services.async_call(
+            DOMAIN,
+            SERVICE_PLAY_MEDIA_ADVANCED,
+            {
+                ATTR_ENTITY_ID: PLAYER,
+                ATTR_MEDIA_ID: "sendspin_source://audio_source/gone",
+            },
+            blocking=True,
+        )
+    assert music_assistant_client.music.get_item_by_name.call_count == 0
+    assert not any(
+        c.args and c.args[0] == "player_queues/play_media"
+        for c in music_assistant_client.send_command.call_args_list
+    )

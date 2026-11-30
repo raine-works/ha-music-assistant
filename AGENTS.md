@@ -19,7 +19,7 @@ read [Following Home Assistant](docs/following-home-assistant.md) before touchin
 
 - `custom_components/music_assistant/`: core's integration at the followed release (named in `UPSTREAM`), plus
   `extended.py`, the fork's own actions, registered by one line in `services.py` and entries in `services.yaml` and
-  `strings.json`.
+  `strings.json`, and its `play_media` check (no name search for a URI), called by one guard in `media_player.py`.
 - `tests/components/music_assistant/`: core's tests for it, plus the fork's `test_extended.py`. The other
   `tests/components/*` files are helpers copied from core.
 - `scripts/sync-upstream.sh <release>`: brings a Home Assistant release in as a diff (it overwrites the integration
