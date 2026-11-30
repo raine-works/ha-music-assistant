@@ -48,6 +48,7 @@ if TYPE_CHECKING:
 
     from .media_player import MusicAssistantPlayer
 
+# The fork's action names, in the music_assistant domain (as in services.yaml and strings.json).
 SERVICE_GET_QUEUE_ITEMS = "get_queue_items"
 SERVICE_EDIT_QUEUE = "edit_queue"
 SERVICE_SET_DONT_STOP_THE_MUSIC = "set_dont_stop_the_music"
@@ -55,8 +56,16 @@ SERVICE_GET_PODCAST_EPISODES = "get_podcast_episodes"
 SERVICE_GET_PARTY_URL = "get_party_url"
 
 QUEUE_EDITS = ("play", "move", "remove", "resume")
+"""What edit_queue's `action` may be; every one but `resume` needs the `item`."""
+
 PODCAST_URI = re.compile(r"^([A-Za-z0-9_-]+)://podcast/([^/?#]+)$")
+"""A podcast's uri, `<provider>://podcast/<id>`: group 1 is the provider, group 2 the id."""
+
 DESCRIPTION_MAX = 280
+"""The longest an episode's show notes are, in characters, once made plain text.
+
+Longer notes are cut to this, their last character an ellipsis (…), to keep the response small.
+"""
 
 
 # What the actions answer, shaped from Music Assistant's own (pure, tested) ----------------
@@ -270,6 +279,7 @@ async def _get_party_url(call: ServiceCall) -> ServiceResponse:
 
 
 SERVER = {probatio.Optional(ATTR_CONFIG_ENTRY_ID): cv.string}
+"""The schema fields every server-level action shares: which server (see `_server()`)."""
 
 
 @callback
