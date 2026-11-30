@@ -9,9 +9,9 @@ import pytest
 
 from custom_components.music_assistant.const import DOMAIN
 from custom_components.music_assistant.extended import episode_page, queue_page
-from homeassistant.const import ATTR_ENTITY_ID
+from homeassistant.const import ATTR_CONFIG_ENTRY_ID, ATTR_ENTITY_ID
 from homeassistant.core import HomeAssistant
-from homeassistant.exceptions import ServiceValidationError
+from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
 
 from .common import setup_integration_from_fixtures
 
@@ -198,3 +198,44 @@ async def test_podcast_episodes_and_the_party_link(
         await hass.services.async_call(
             DOMAIN, "get_podcast_episodes", {"uri": "spotify://album/abc"}, blocking=True, return_response=True
         )
+
+
+async def test_a_server_failure_is_an_error(
+    hass: HomeAssistant, music_assistant_client: MagicMock
+) -> None:
+    """Music Assistant refusing a command fails the action with a Home Assistant error."""
+    await setup_integration_from_fixtures(hass, music_assistant_client)
+    music_assistant_client.send_command.side_effect = RuntimeError("gone")
+    with pytest.raises(HomeAssistantError, match="party/url"):
+        await hass.services.async_call(DOMAIN, "get_party_url", {}, blocking=True, return_response=True)
+    with pytest.raises(HomeAssistantError, match="player_queues/resume"):
+        await hass.services.async_call(
+            DOMAIN, "edit_queue", {ATTR_ENTITY_ID: PLAYER, "action": "resume"}, blocking=True
+        )
+
+
+async def test_a_named_server_and_none_loaded(
+    hass: HomeAssistant, music_assistant_client: MagicMock
+) -> None:
+    """A named server is used; with none named and none loaded, the action says to name one."""
+    entry = await setup_integration_from_fixtures(hass, music_assistant_client)
+    music_assistant_client.send_command.return_value = "https://party.example/join"
+    link = await hass.services.async_call(
+        DOMAIN,
+        "get_party_url",
+        {ATTR_CONFIG_ENTRY_ID: entry.entry_id},
+        blocking=True,
+        return_response=True,
+    )
+    assert link == {"url": "https://party.example/join"}
+
+    assert await hass.config_entries.async_unload(entry.entry_id)
+    await hass.async_block_till_done()
+    music_assistant_client.send_command.reset_mock()
+    for action, data in (
+        ("get_party_url", {}),
+        ("get_podcast_episodes", {"uri": "spotify://podcast/abc"}),
+    ):
+        with pytest.raises(ServiceValidationError):
+            await hass.services.async_call(DOMAIN, action, data, blocking=True, return_response=True)
+    music_assistant_client.send_command.assert_not_called()
