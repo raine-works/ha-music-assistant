@@ -4,7 +4,7 @@
 
 | Path | What it is |
 | :--- | :--- |
-| `custom_components/music_assistant/` | The integration: Home Assistant core's at the followed release, plus `extended.py` (the fork's actions) |
+| `custom_components/music_assistant/` | The integration: Home Assistant core's at the followed release, plus `extended.py` (the fork's actions and its `play_media` check) |
 | `tests/components/music_assistant/` | Core's tests for it, plus the fork's `test_extended.py` |
 | `scripts/sync-upstream.sh` | Brings a Home Assistant release in: see [Following Home Assistant](following-home-assistant.md) |
 | `UPSTREAM`, `NOTICE`, `LICENSE` | The followed release, attribution, and Apache 2.0 |
