@@ -7,7 +7,8 @@ On a speaker (a Music Assistant player entity):
 - get_queue_items: the queue from the playing item (or an offset), a page at a time, with what
   it came from (the playlist or album) and its settings
 - edit_queue: play an item, move it, remove it, or resume the queue (after a live input)
-- set_dont_stop_the_music: Music Assistant's "Don't stop the music" for the speaker's queue
+- set_dont_stop_the_music: Autoplay ("Don't stop the music" before Music Assistant 2.11) for the
+  speaker's queue
 
 On a Music Assistant server (its config entry; the only one when there's one):
 - get_podcast_episodes: a podcast's episodes, newest first, with the listener's progress
@@ -60,6 +61,12 @@ QUEUE_EDITS = ("play", "move", "remove", "resume")
 
 PODCAST_URI = re.compile(r"^([A-Za-z0-9_-]+)://podcast/([^/?#]+)$")
 """A podcast's uri, `<provider>://podcast/<id>`: group 1 is the provider, group 2 the id."""
+
+AUTOPLAY_SCHEMA = 101
+"""The server's API schema that named Don't stop the music Autoplay (Music Assistant 2.11)."""
+
+PAGED_EPISODES_SCHEMA = 86
+"""The server's API schema that pages a podcast's episodes, 500 of them unless asked for all."""
 
 DESCRIPTION_MAX = 280
 """The longest an episode's show notes are, in characters, once made plain text.
@@ -115,6 +122,9 @@ def queue_page(queue: dict[str, Any], items: list[Any], offset: int) -> dict[str
                 "uri": media.get("uri"),
             }
         )
+    autoplay = bool(
+        queue.get("autoplay_enabled", queue.get("dont_stop_the_music_enabled"))
+    )
     return {
         "current_index": queue.get("current_index")
         if isinstance(queue.get("current_index"), int)
@@ -132,7 +142,9 @@ def queue_page(queue: dict[str, Any], items: list[Any], offset: int) -> dict[str
         else None,
         "shuffle": bool(queue.get("shuffle_enabled")),
         "repeat": queue.get("repeat_mode"),
-        "dont_stop_the_music": bool(queue.get("dont_stop_the_music_enabled")),
+        "autoplay": autoplay,
+        # Its name before Music Assistant 2.11, which dashboards and scripts read
+        "dont_stop_the_music": autoplay,
     }
 
 
@@ -189,6 +201,11 @@ async def _command(mass: MusicAssistantClient, command: str, **args: Any) -> Any
         raise HomeAssistantError(f"Music Assistant refused {command}: {err}") from err
 
 
+def _speaks(mass: MusicAssistantClient, schema: int) -> bool:
+    """Whether the server's API is at a schema version, or newer."""
+    return mass.server_info is not None and mass.server_info.schema_version >= schema
+
+
 async def _get_queue_items(
     entity: MusicAssistantPlayer, call: ServiceCall
 ) -> ServiceResponse:
@@ -238,12 +255,13 @@ async def _edit_queue(entity: MusicAssistantPlayer, call: ServiceCall) -> None:
 async def _set_dont_stop_the_music(
     entity: MusicAssistantPlayer, call: ServiceCall
 ) -> None:
-    await _command(
-        entity.mass,
-        "player_queues/dont_stop_the_music",
-        queue_id=_queue_id(entity),
-        dont_stop_the_music_enabled=call.data["enabled"],
-    )
+    enabled = call.data["enabled"]
+    if _speaks(entity.mass, AUTOPLAY_SCHEMA):
+        command, setting = "player_queues/autoplay", {"autoplay_enabled": enabled}
+    else:
+        command = "player_queues/dont_stop_the_music"
+        setting = {"dont_stop_the_music_enabled": enabled}
+    await _command(entity.mass, command, queue_id=_queue_id(entity), **setting)
 
 
 # On a Music Assistant server ------------------------------------------------------------
@@ -264,11 +282,15 @@ def _server(call: ServiceCall) -> MusicAssistantClient:
 async def _get_podcast_episodes(call: ServiceCall) -> ServiceResponse:
     if not (parts := PODCAST_URI.match(call.data["uri"])):
         raise ServiceValidationError("Not a podcast's URI (<provider>://podcast/<id>)")
+    mass = _server(call)
+    # All of them: the page and the total are made here, the same for every server
+    everything = {"limit": 0} if _speaks(mass, PAGED_EPISODES_SCHEMA) else {}
     episodes = await _command(
-        _server(call),
+        mass,
         "music/podcasts/podcast_episodes",
         item_id=parts.group(2),
         provider_instance_id_or_domain=parts.group(1),
+        **everything,
     )
     return episode_page(episodes or [], call.data["offset"], call.data["limit"])
 

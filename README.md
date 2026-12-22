@@ -28,9 +28,9 @@ Actions (see [CHANGELOG.md](CHANGELOG.md) for each release):
 
 | Action | What it does |
 | --- | --- |
-| `music_assistant.get_queue_items` | A speaker's whole queue, a page at a time from the playing item (or an `offset`), each item's name, artist, album, length, cover and URI, with what the queue came from and its shuffle, repeat and Don't stop the music. The built-in `get_queue` has only the current and next item. |
+| `music_assistant.get_queue_items` | A speaker's whole queue, a page at a time from the playing item (or an `offset`), each item's name, artist, album, length, cover and URI, with what the queue came from and its shuffle, repeat and Autoplay. The built-in `get_queue` can list items too (its `limit`), but not what the queue came from. |
 | `music_assistant.edit_queue` | `play`, `move` (by `shift` places), `remove` an item, or `resume` the queue after a live input. |
-| `music_assistant.set_dont_stop_the_music` | Turns Don't stop the music on or off for a speaker's queue. |
+| `music_assistant.set_dont_stop_the_music` | Turns Autoplay (Don't stop the music before Music Assistant 2.11) on or off for a speaker's queue. |
 | `music_assistant.get_podcast_episodes` | A podcast's episodes by its URI, newest first, with your progress (resume point, played) and short show notes. |
 | `music_assistant.get_party_url` | The Party plugin's guest link (none while guest access is off). |
 

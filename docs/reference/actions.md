@@ -29,7 +29,8 @@ Response:
 | `source` | What the queue came from (`name`, `uri`, `media_type`, `image`), or `null`. |
 | `shuffle` | Whether shuffle is on. |
 | `repeat` | The repeat mode as Music Assistant reports it. |
-| `dont_stop_the_music` | Whether Don't stop the music is on. |
+| `autoplay` | Whether Autoplay (Don't stop the music before Music Assistant 2.11) is on. |
+| `dont_stop_the_music` | The same, by its older name. |
 
 Each item has `id` (the queue item id), `index`, `name`, `artist` (artists joined with a comma), `album`, `duration` (seconds), `image` (only when a browser can load it, else `null`) and `uri`.
 

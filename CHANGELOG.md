@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.3.1
+
+Home Assistant 2026.12.3's integration, which needs Home Assistant 2026.12.3 and works with Music
+Assistant 2.11. From Home Assistant: `play_media` can shuffle, `get_queue` can list the queue's
+items (`limit`, `offset`), and a speaker's play request goes to the right queue on newer servers.
+
+- `set_dont_stop_the_music` turns on what Music Assistant 2.11 calls Autoplay, by its new name.
+  `get_queue_items` answers with `autoplay`, and still with `dont_stop_the_music`.
+- `get_podcast_episodes` asks for every episode: Music Assistant 2.11 otherwise gives the newest 500,
+  so a longer podcast lost its older episodes and its total was wrong.
+- The fork's actions have icons.
+
 ## 2026.11.2.4
 
 - `play_media` no longer searches by name for a URI Music Assistant can't play: the call fails with
