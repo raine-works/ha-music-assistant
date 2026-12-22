@@ -31,6 +31,6 @@ While a live input plays as the speaker's source, the speaker has no active queu
 
 ## The tests fail
 
-See [Development](development.md). Home Assistant's own tests for the integration run on every change, on `pytest-homeassistant-custom-component` at the release in `requirements-test.txt`; a mismatch between that pin and `UPSTREAM` is the usual cause after a sync.
+See [Development](development.md). Home Assistant's own tests for the integration run on every change, on `pytest-homeassistant` at the release in `requirements-test.txt`; a mismatch between that pin and `UPSTREAM` is the usual cause after a sync.
 
 Something else? Open an issue on [GitHub](https://github.com/raine-works/ha-music-assistant/issues).

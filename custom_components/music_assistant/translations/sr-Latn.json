@@ -1,29 +1,29 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Ure\u0111aj je ve\u0107 pode\u0161en",
-            "already_in_progress": "Ovo se ve\u0107 konfiguri\u0161e. Zavr\u0161ite postoje\u0107e pode\u0161avanje pre nego \u0161to poku\u0161ate ponovo.",
+            "already_configured": "Uređaj je već podešen",
+            "already_in_progress": "Ovo se već konfiguriše. Završite postojeće podešavanje pre nego što pokušate ponovo.",
             "app_get_discovery_info_failed": "Preuzimanje informacija o automatskom otkrivanju Music Assistant aplikacije nije uspelo.",
             "app_info_failed": "Preuzimanje informacija o Music Assistant aplikaciji nije uspelo.",
             "app_install_failed": "Instalacija Music Assistant aplikacije nije uspela.",
             "app_start_failed": "Pokretanje Music Assistant aplikacije nije uspelo.",
-            "auth_error": "Gre\u0161ka pri prijavljivanju, poku\u0161ajte ponovo",
-            "auth_failed": "Prijava nije uspela, poku\u0161ajte ponovo",
+            "auth_error": "Greška pri prijavljivanju, pokušajte ponovo",
+            "auth_failed": "Prijava nije uspela, pokušajte ponovo",
             "cannot_connect": "Povezivanje nije uspelo",
-            "invalid_server_version": "Music Assistant server nije odgovaraju\u0107e verzije",
-            "no_url_available": "Adresa nije dostupna. Za informacije o ovoj gre\u0161ci, [pogledajte odeljak za pomo\u0107]({docs_url})",
+            "invalid_server_version": "Music Assistant server nije odgovarajuće verzije",
+            "no_url_available": "Adresa nije dostupna. Za informacije o ovoj grešci, [pogledajte odeljak za pomoć]({docs_url})",
             "unique_id_mismatch": "Navedeni URL pripada drugom Music Assistant serveru.",
-            "unknown": "Neo\u010dekivana gre\u0161ka"
+            "unknown": "Neočekivana greška"
         },
         "error": {
-            "auth_failed": "Prijava nije uspela, poku\u0161ajte ponovo",
+            "auth_failed": "Prijava nije uspela, pokušajte ponovo",
             "cannot_connect": "Povezivanje nije uspelo",
-            "invalid_server_version": "Music Assistant server nije odgovaraju\u0107e verzije",
-            "unknown": "Neo\u010dekivana gre\u0161ka"
+            "invalid_server_version": "Music Assistant server nije odgovarajuće verzije",
+            "unknown": "Neočekivana greška"
         },
         "progress": {
-            "install_app": "Molimo sa\u010dekajte dok se zavr\u0161i instalacija Music Assistant aplikacije. Ovo mo\u017ee potrajati nekoliko minuta.",
-            "start_app": "Molimo sa\u010dekajte dok se pokrene Music Assistant aplikacija. Ovo mo\u017ee potrajati nekoliko sekundi."
+            "install_app": "Molimo sačekajte dok se završi instalacija Music Assistant aplikacije. Ovo može potrajati nekoliko minuta.",
+            "start_app": "Molimo sačekajte dok se pokrene Music Assistant aplikacija. Ovo može potrajati nekoliko sekundi."
         },
         "step": {
             "auth_manual": {
@@ -31,16 +31,16 @@
                     "token": "Token za dugotrajni pristup"
                 },
                 "data_description": {
-                    "token": "Kreirajte token za dugotrajni pristup u pode\u0161avanjima Music Assistant servera i nalepite ga ovde."
+                    "token": "Kreirajte token za dugotrajni pristup u podešavanjima Music Assistant servera i nalepite ga ovde."
                 },
                 "title": "Unos tokena za dugotrajni pristup"
             },
             "discovery_confirm": {
-                "description": "\u017delite li da dodate Music Assistant server {url} u Home Assistant?",
+                "description": "Želite li da dodate Music Assistant server {url} u Home Assistant?",
                 "title": "Otkriven Music Assistant server"
             },
             "hassio_confirm": {
-                "description": "Da li \u017eelite da dodate Music Assistant server u Home Assistant?",
+                "description": "Da li želite da dodate Music Assistant server u Home Assistant?",
                 "title": "Otkrivena aplikacija Music Assistant"
             },
             "install_app": {
@@ -56,20 +56,20 @@
             },
             "on_supervisor": {
                 "data": {
-                    "use_app": "Koristi zvani\u010dnu Music Assistant aplikaciju"
+                    "use_app": "Koristi zvaničnu Music Assistant aplikaciju"
                 },
                 "data_description": {
-                    "use_app": "Home Assistant \u0107e po potrebi sam instalirati i pokrenuti aplikaciju."
+                    "use_app": "Home Assistant će po potrebi sam instalirati i pokrenuti aplikaciju."
                 },
-                "description": "Da li \u017eelite da koristite zvani\u010dnu Music Assistant aplikaciju?\n\nAko ve\u0107 pokre\u0107ete Music Assistant u okviru druge aplikacije, u prilago\u0111enom kontejneru (custom container), nativno i sli\u010dno, nemojte izabrati ovu opciju.",
-                "title": "Izbor na\u010dina povezivanja"
+                "description": "Da li želite da koristite zvaničnu Music Assistant aplikaciju?\n\nAko već pokrećete Music Assistant u okviru druge aplikacije, u prilagođenom kontejneru (custom container), nativno i slično, nemojte izabrati ovu opciju.",
+                "title": "Izbor načina povezivanja"
             },
             "onboarding": {
-                "description": "Otvorite Music Assistant i zavr\u0161ite njegovo po\u010detno pode\u0161avanje. Home Assistant \u0107e automatski nastaviti kada se pode\u0161avanje zavr\u0161i.",
-                "title": "Zavr\u0161etak pode\u0161avanja Music Assistant-a"
+                "description": "Otvorite Music Assistant i završite njegovo početno podešavanje. Home Assistant će automatski nastaviti kada se podešavanje završi.",
+                "title": "Završetak podešavanja Music Assistant-a"
             },
             "reauth_confirm": {
-                "description": "Token za prijavu na Music Assistant server `{url}`vi\u0161e nije va\u017ee\u0107i. Ponovo se prijavite kako biste nastavili sa kori\u0161\u0107enjem integracije.",
+                "description": "Token za prijavu na Music Assistant server `{url}`više nije važeći. Ponovo se prijavite kako biste nastavili sa korišćenjem integracije.",
                 "title": "Potrebna je ponovna prijava"
             },
             "reconfigure": {
@@ -102,53 +102,53 @@
                             "7ch_stereo": "7-kanalni stereo",
                             "9ch_stereo": "9-kanalni stereo",
                             "action_game": "Akcione igre",
-                            "adventure": "Avanturisti\u010dki film",
-                            "all_ch_stereo": "Vi\u0161ekanalni stereo",
+                            "adventure": "Avanturistički film",
+                            "all_ch_stereo": "Višekanalni stereo",
                             "amsterdam": "Amsterdamska dvorana",
                             "arena": "Arena",
-                            "bass_booster": "Poja\u010diva\u010d basova",
-                            "bottom_line": "Muzi\u010dki klub (The Bottom Line)",
+                            "bass_booster": "Pojačivač basova",
+                            "bottom_line": "Muzički klub (The Bottom Line)",
                             "cellar_club": "Podrumski klub",
                             "chamber": "Komora",
-                            "concert": "Koncert u\u017eivo",
+                            "concert": "Koncert uživo",
                             "disco": "Disko",
                             "drama": "Drama",
-                            "enhanced": "Pobolj\u0161ano",
+                            "enhanced": "Poboljšano",
                             "frankfurt": "Frankfurtska dvorana",
                             "freiburg": "Crkva u Frajburgu",
                             "game": "Igre",
-                            "jazz_club": "D\u017eez klub",
+                            "jazz_club": "Džez klub",
                             "mono_movie": "Mono film",
                             "movie": "Film",
                             "munich": "Minhenska dvorana",
                             "munich_a": "Minhenska dvorana A",
                             "munich_b": "Minhenska dvorana B",
                             "music": "Muzika",
-                            "music_video": "Muzi\u010dki video",
+                            "music_video": "Muzički video",
                             "my_surround": "Moj surround",
-                            "off": "Isklju\u010deno",
+                            "off": "Isključeno",
                             "pavilion": "Paviljon",
                             "recital_opera": "Recital i opera",
                             "roleplaying_game": "RPG igra",
-                            "roxy_theatre": "Muzi\u010dki klub (The Roxy)",
+                            "roxy_theatre": "Muzički klub (The Roxy)",
                             "royaumont": "Crkva u Roajamonu",
-                            "sci-fi": "Nau\u010dna fantastika",
+                            "sci-fi": "Naučna fantastika",
                             "spectacle": "Filmski spektakl",
                             "sports": "Sport",
                             "standard": "Standardni",
                             "stereo": "Stereo",
                             "straight": "Izvorni zvuk",
-                            "stuttgart": "\u0160tutgartska dvorana",
+                            "stuttgart": "Štutgartska dvorana",
                             "surr_decoder": "Surround dekoder",
                             "talk_show": "Dijalog",
-                            "target": "Odredi\u0161te",
+                            "target": "Odredište",
                             "tokyo": "Crkva u Tokiju",
                             "tv_program": "TV program",
                             "usa_a": "Dvorana u SAD-u A",
                             "usa_b": "Dvorana u SAD-u B",
-                            "vienna": "Be\u010dka dvorana",
+                            "vienna": "Bečka dvorana",
                             "village_gate": "Koncertna dvorana (Village Gate)",
-                            "village_vanguard": "D\u017eez klub (Village Vanguard)",
+                            "village_vanguard": "Džez klub (Village Vanguard)",
                             "warehouse_loft": "Industrijski loft"
                         }
                     }
@@ -156,6 +156,12 @@
             }
         },
         "number": {
+            "audio_delay": {
+                "name": "Kašnjenje zvuka"
+            },
+            "balance": {
+                "name": "Balans"
+            },
             "bass": {
                 "name": "Niski tonovi"
             },
@@ -177,8 +183,17 @@
             "equalizer_mid": {
                 "name": "Ekvilajzer: Srednji"
             },
+            "music_surround_level": {
+                "name": "Nivo surround zvuka (muzika)"
+            },
+            "sub_crossover": {
+                "name": "Rezna frekvencija sabvufera"
+            },
             "subwoofer_volume": {
-                "name": "Ja\u010dina subvufera"
+                "name": "Jačina subvufera"
+            },
+            "surround_level": {
+                "name": "Nivo surround zvuka (TV)"
             },
             "treble": {
                 "name": "Visoki tonovi"
@@ -192,19 +207,19 @@
                 }
             },
             "equalizer_mode": {
-                "name": "Re\u017eim ekvilajzera",
+                "name": "Režim ekvilajzera",
                 "state": {
                     "auto": "Automatski",
-                    "bypass": "Premo\u0161\u0107eno",
-                    "manual": "Ru\u010dno"
+                    "bypass": "Premošćeno",
+                    "manual": "Ručno"
                 }
             },
             "link_audio_delay": {
-                "name": "Ka\u0161njenje zvuka",
+                "name": "Kašnjenje zvuka",
                 "state": {
                     "audio_sync": "Sinhronizacija zvuka",
-                    "audio_sync_off": "Sinhronizacija zvuka isklju\u010dena",
-                    "audio_sync_on": "Sinhronizacija zvuka uklju\u010dena",
+                    "audio_sync_off": "Sinhronizacija zvuka isključena",
+                    "audio_sync_on": "Sinhronizacija zvuka uključena",
                     "balanced": "Balansirano",
                     "lip_sync": "Sinhronizacija usana"
                 }
@@ -227,7 +242,7 @@
             "sleep": {
                 "name": "Tajmer za spavanje",
                 "state": {
-                    "0": "Isklju\u010deno",
+                    "0": "Isključeno",
                     "120": "120 minuta",
                     "30": "30 minuta",
                     "60": "60 minuta",
@@ -253,8 +268,8 @@
                 "name": "Kontrola boje tona",
                 "state": {
                     "auto": "Automatski",
-                    "bypass": "Premo\u0161\u0107eno",
-                    "manual": "Ru\u010dno"
+                    "bypass": "Premošćeno",
+                    "manual": "Ručno"
                 }
             }
         },
@@ -263,66 +278,114 @@
                 "name": "Adaptivna kontrola dinamike"
             },
             "bass_extension": {
-                "name": "Pro\u0161irenje niskih tonova"
+                "name": "Proširenje niskih tonova"
             },
             "clear_voice": {
                 "name": "Jasni glasovi"
             },
             "enhancer": {
-                "name": "Pro\u0161irenje zvuka"
+                "name": "Proširenje zvuka"
             },
             "extra_bass": {
                 "name": "Dodatni bas"
             },
+            "ir_repeater": {
+                "name": "IR repetitor"
+            },
+            "ir_signal_light": {
+                "name": "Lampica IR signala"
+            },
+            "loudness": {
+                "name": "Loudness"
+            },
+            "night_mode": {
+                "name": "Noćni režim"
+            },
             "party_mode": {
-                "name": "Re\u017eim \u017eurke"
+                "name": "Režim žurke"
             },
             "pure_direct": {
-                "name": "Direktan re\u017eim"
+                "name": "Direktan režim"
+            },
+            "queue_autoplay": {
+                "name": "Automatska reprodukcija"
+            },
+            "queue_crossfade": {
+                "name": "Prelaz između numera"
             },
             "speaker_a": {
-                "name": "Zvu\u010dnik A"
+                "name": "Zvučnik A"
             },
             "speaker_b": {
-                "name": "Zvu\u010dnik B"
+                "name": "Zvučnik B"
+            },
+            "speech_enhancement": {
+                "name": "Poboljšanje govora"
+            },
+            "status_light": {
+                "name": "Statusna lampica"
+            },
+            "sub_enabled": {
+                "name": "Sabvufer"
             },
             "surround_3d": {
                 "name": "Surround 3D"
+            },
+            "surround_enabled": {
+                "name": "Surround zvučnici"
+            },
+            "surround_mode": {
+                "name": "Surround zvuk pune jačine za muziku"
+            },
+            "touch_controls": {
+                "name": "Kontrole na dodir"
+            },
+            "trueplay": {
+                "name": "Trueplay"
             }
         },
         "text": {
             "network_name": {
-                "name": "Naziv mre\u017ee"
+                "name": "Naziv mreže"
             }
         }
     },
     "exceptions": {
         "app_not_running": {
-            "message": "Aplikacija {app} jo\u0161 uvek nije pokrenuta."
+            "message": "Aplikacija {app} još uvek nije pokrenuta."
         },
         "dashboard_display_not_available": {
             "message": "Ekran {display} nije dostupan."
         },
         "dashboard_invalid_media_type": {
-            "message": "Ekrani kontrolne table prihvataju samo tip medijskog sadr\u017eaja {expected}, a dobijen je {media_type}."
+            "message": "Ekrani kontrolne table prihvataju samo tip medijskog sadržaja {expected}, a dobijen je {media_type}."
         },
         "dashboard_media_not_found": {
-            "message": "Medij {media_content_id} nije prona\u0111en."
+            "message": "Medij {media_content_id} nije pronađen."
         },
         "dashboard_now_playing_requires_player": {
-            "message": "Kontrolna tabla {dashboard} zahteva plejer, o\u010dekuje se {expected}."
+            "message": "Kontrolna tabla {dashboard} zahteva plejer, očekuje se {expected}."
         },
         "dashboard_player_not_available": {
             "message": "Plejer {player_id} je nepoznat ili nije dostupan Home Assistant-u."
         },
         "dashboard_type_not_supported": {
-            "message": "Ekran {display} ne podr\u017eava kontrolnu tablu {dashboard}, o\u010dekuje se jedna od slede\u0107ih: {valid_ids}."
+            "message": "Ekran {display} ne podržava kontrolnu tablu {dashboard}, očekuje se jedna od sledećih: {valid_ids}."
         },
         "dashboard_unknown_type": {
-            "message": "Kontrolna tabla {dashboard} je nepoznata, o\u010dekuje se jedna od slede\u0107ih: {valid_ids}."
+            "message": "Kontrolna tabla {dashboard} je nepoznata, očekuje se jedna od sledećih: {valid_ids}."
         },
         "invalid_username": {
-            "message": "Korisni\u010dko ime {username} ne postoji na Music Assistant serveru."
+            "message": "Korisničko ime {username} ne postoji na Music Assistant serveru."
+        },
+        "no_active_queue": {
+            "message": "Plejer ne reprodukuje sadržaj iz reda čekanja aplikacije Music Assistant."
+        },
+        "offset_needs_limit": {
+            "message": "Pomeraj (offset) zahteva ograničenje veće od 0."
+        },
+        "server_too_old": {
+            "message": "Ova akcija zahteva noviju verziju Music Assistant servera."
         },
         "tts_entity_not_available": {
             "message": "Entitet za pretvaranje teksta u govor {entity_id} nije dostupan."
@@ -330,7 +393,7 @@
     },
     "issues": {
         "invalid_server_version": {
-            "description": "Proverite da li postoje dostupna a\u017euriranja za Music Assistant server i/ili integraciju",
+            "description": "Proverite da li postoje dostupna ažuriranja za Music Assistant server i/ili integraciju",
             "title": "Verzija Music Assistant servera nije ispravna"
         }
     },
@@ -346,17 +409,17 @@
         },
         "enqueue": {
             "options": {
-                "add": "Dodaj u listu \u010dekanja",
-                "next": "Pusti slede\u0107e",
+                "add": "Dodaj u listu čekanja",
+                "next": "Pusti sledeće",
                 "play": "Pusti",
-                "replace": "Pusti odmah i isprazni listu \u010dekanja",
-                "replace_next": "Pusti slede\u0107e i isprazni listu \u010dekanja"
+                "replace": "Pusti odmah i isprazni listu čekanja",
+                "replace_next": "Pusti sledeće i isprazni listu čekanja"
             }
         },
         "media_type": {
             "options": {
                 "album": "Album",
-                "artist": "Izvo\u0111a\u010d",
+                "artist": "Izvođač",
                 "audiobook": "Audio knjiga",
                 "folder": "Fascikla",
                 "playlist": "Plejlista",
@@ -367,24 +430,24 @@
         },
         "order_by": {
             "options": {
-                "artist_name": "Naziv izvo\u0111a\u010da",
-                "artist_name_desc": "Naziv izvo\u0111a\u010da (opadaju\u0107e)",
+                "artist_name": "Naziv izvođača",
+                "artist_name_desc": "Naziv izvođača (opadajuće)",
                 "last_played": "Poslednje reprodukovano",
-                "last_played_desc": "Poslednje reprodukovano (opadaju\u0107e)",
+                "last_played_desc": "Poslednje reprodukovano (opadajuće)",
                 "name": "Naziv",
-                "name_desc": "Naziv (opadaju\u0107e)",
-                "play_count": "Broj pu\u0161tanja",
-                "play_count_desc": "Broj pu\u0161tanja (opadaju\u0107e)",
-                "position": "Polo\u017eaj",
-                "position_desc": "Polo\u017eaj (opadaju\u0107e)",
-                "random": "Nasumi\u010dno",
-                "random_play_count": "Nasumi\u010dno + najmanje pu\u0161tano",
+                "name_desc": "Naziv (opadajuće)",
+                "play_count": "Broj puštanja",
+                "play_count_desc": "Broj puštanja (opadajuće)",
+                "position": "Položaj",
+                "position_desc": "Položaj (opadajuće)",
+                "random": "Nasumično",
+                "random_play_count": "Nasumično + najmanje puštano",
                 "sort_name": "Sortiranje po nazivu",
-                "sort_name_desc": "Naziv za sortiranje (opadaju\u0107e)",
+                "sort_name_desc": "Naziv za sortiranje (opadajuće)",
                 "timestamp_added": "Dodato",
-                "timestamp_added_desc": "Dodato (opadaju\u0107e)",
+                "timestamp_added_desc": "Dodato (opadajuće)",
                 "year": "Godina",
-                "year_desc": "Godina (opadaju\u0107e)"
+                "year_desc": "Godina (opadajuće)"
             }
         }
     },
@@ -393,31 +456,31 @@
             "description": "Preuzima stavke iz Music Assistant biblioteke.",
             "fields": {
                 "album_artists_only": {
-                    "description": "Vratite samo izvo\u0111a\u010de albuma prilikom izlistavanja stavki iz biblioteke izvo\u0111a\u010da.",
-                    "name": "Omogu\u0107ite filter za izvo\u0111a\u010de albuma (samo za biblioteku izvo\u0111a\u010da)."
+                    "description": "Vratite samo izvođače albuma prilikom izlistavanja stavki iz biblioteke izvođača.",
+                    "name": "Omogućite filter za izvođače albuma (samo za biblioteku izvođača)."
                 },
                 "album_type": {
                     "description": "Filtriraj albume po tipu.",
                     "name": "Filter tipa albuma (samo za biblioteku albuma)"
                 },
                 "config_entry_id": {
-                    "description": "Izaberite Music Assistant instancu na kojoj \u017eelite da izvr\u0161ite pretragu.",
-                    "name": "Instanca Music Assistant\u2011a"
+                    "description": "Izaberite Music Assistant instancu na kojoj želite da izvršite pretragu.",
+                    "name": "Instanca Music Assistant‑a"
                 },
                 "favorite": {
-                    "description": "Filtriraj prema statusu omiljenog. Omogu\u0107i da vrati samo stavke koje su ti se svidele, onemogu\u0107i da vrati samo stavke koje ti se nisu svidele ili ostavi polje prazno da vrati sve stavke.",
+                    "description": "Filtriraj prema statusu omiljenog. Omogući da vrati samo stavke koje su ti se svidele, onemogući da vrati samo stavke koje ti se nisu svidele ili ostavi polje prazno da vrati sve stavke.",
                     "name": "Status omiljenog"
                 },
                 "limit": {
                     "description": "Maksimalan broj stavki za prikaz.",
-                    "name": "Ograni\u010denje"
+                    "name": "Ograničenje"
                 },
                 "media_type": {
                     "description": "Tip medija za koji se zahtevaju detalji.",
                     "name": "Tip medija"
                 },
                 "offset": {
-                    "description": "Pozicija (pomak) od koje lista po\u010dinje.",
+                    "description": "Pozicija (pomak) od koje lista počinje.",
                     "name": "Pomak"
                 },
                 "order_by": {
@@ -426,117 +489,135 @@
                 },
                 "search": {
                     "description": "Opcioni niz znakova za pretragu ove biblioteke.",
-                    "name": "Pretra\u017eite"
+                    "name": "Pretražite"
                 },
                 "username": {
-                    "description": "Korisni\u010dko ime za Music Assistant koje se koristi za ovaj zahtev. Navo\u0111enje korisni\u010dkog imena \u0107e uzeti u obzir pode\u0161ene filtere provajdera za tog korisnika.",
-                    "name": "Korisni\u010dko ime"
+                    "description": "Korisničko ime za Music Assistant koje se koristi za ovaj zahtev. Navođenje korisničkog imena će uzeti u obzir podešene filtere provajdera za tog korisnika.",
+                    "name": "Korisničko ime"
                 }
             },
             "name": "Preuzmi stavke iz biblioteke",
             "sections": {
                 "pagination": {
-                    "name": "Strani\u010denje"
+                    "name": "Straničenje"
                 }
             }
         },
         "get_queue": {
-            "description": "Preuzima detalje o trenutno aktivnom redu \u010dekanja na plejeru.",
+            "description": "Preuzima detalje i stavke trenutno aktivnog reda čekanja Music Assistant plejera.",
+            "fields": {
+                "limit": {
+                    "description": "Maksimalan broj stavki iz reda čekanja koje se vraćaju. Ostavite na 0 da bi se vratili samo detalji reda čekanja.",
+                    "name": "Ograničenje"
+                },
+                "offset": {
+                    "description": "Broj stavki u redu čekanja koje treba preskočiti. Zahteva ograničenje.",
+                    "name": "Pomak"
+                },
+                "username": {
+                    "description": "Korisničko ime u aplikaciji Music Assistant koje se koristi za preuzimanje stavki iz reda čekanja. Zahtev ne uspeva ako ovaj korisnik nema pristup plejeru. Podrazumevano se koristi Music Assistant korisnik povezan sa Home Assistant korisnikom koji šalje zahtev. Ako nema povezanog korisnika, zahtev se izvršava pod podrazumevanim nalogom.",
+                    "name": "Korisničko ime"
+                }
+            },
             "name": "Preuzmi detalje reda za reprodukciju"
         },
         "play_announcement": {
-            "description": "Emituje obave\u0161tenje na plejeru uz napredne opcije kontrole.",
+            "description": "Emituje obaveštenje na plejeru uz napredne opcije kontrole.",
             "fields": {
                 "announce_volume": {
-                    "description": "Koristite fiksnu ja\u010dinu zvuka za obave\u0161tenje. Izostavite da biste koristili podrazumevanu vrednost plejera.",
-                    "name": "Ja\u010dina zvuka obave\u0161tenja"
+                    "description": "Koristite fiksnu jačinu zvuka za obaveštenje. Izostavite da biste koristili podrazumevanu vrednost plejera.",
+                    "name": "Jačina zvuka obaveštenja"
                 },
                 "message": {
                     "description": "Tekst za najavu koji izgovara izabrani TTS entitet. Unesite ili poruku ili URL adresu.",
                     "name": "Poruka"
                 },
                 "pre_announce_url": {
-                    "description": "URL zvu\u010dnoe datoteke za pred-najavu.",
-                    "name": "URL adresa za zvuk pre obave\u0161tenja"
+                    "description": "URL zvučnoe datoteke za pred-najavu.",
+                    "name": "URL adresa za zvuk pre obaveštenja"
                 },
                 "tts_entity_id": {
                     "description": "Entitet za pretvaranje teksta u govor koji izgovara poruku. Obavezno kada se navodi poruka.",
                     "name": "TTS entitet"
                 },
                 "url": {
-                    "description": "URL do zvu\u010dne datoteke obave\u0161tenja. Unesite ili poruku ili URL.",
+                    "description": "URL do zvučne datoteke obaveštenja. Unesite ili poruku ili URL.",
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "Koristite zvuk pred-najave pre samog obave\u0161tenja. Izostavite za podrazumevani zvuk plejera.",
+                    "description": "Koristite zvuk pred-najave pre samog obaveštenja. Izostavite za podrazumevani zvuk plejera.",
                     "name": "Koristite pred-najavu"
                 }
             },
-            "name": "Reprodukuj obave\u0161tenje"
+            "name": "Reprodukuj obaveštenje"
         },
         "play_media": {
-            "description": "Reprodukuje medijski sadr\u017eaj na Music Assistant plejeru uz preciznije opcije kontrole.",
+            "description": "Reprodukuje medijski sadržaj na Music Assistant plejeru uz preciznije opcije kontrole.",
             "fields": {
                 "album": {
-                    "description": "Kada navodite naziv pesme u polju Media ID, mo\u017eete opciono ograni\u010diti rezultate prema ovom nazivu albuma.",
+                    "description": "Kada navodite naziv pesme u polju Media ID, možete opciono ograničiti rezultate prema ovom nazivu albuma.",
                     "name": "Naziv albuma"
                 },
                 "artist": {
-                    "description": "Kada navodite naziv pesme ili albuma u polju Media ID, mo\u017eete opciono ograni\u010diti rezultate prema ovom nazivu izvo\u0111a\u010da.",
-                    "name": "Naziv izvo\u0111a\u010da"
+                    "description": "Kada navodite naziv pesme ili albuma u polju Media ID, možete opciono ograničiti rezultate prema ovom nazivu izvođača.",
+                    "name": "Naziv izvođača"
                 },
                 "enqueue": {
-                    "description": "Da li sadr\u017eaj treba da se pusti odmah ili da se doda u red za \u010dekanje.",
+                    "description": "Da li sadržaj treba da se pusti odmah ili da se doda u red za čekanje.",
                     "name": "Dodavanje u red"
                 },
                 "media_id": {
-                    "description": "URI ili naziv stavke koju \u017eelite da pustite. Navedite listu ako \u017eelite da reprodukujete/dodate u red vi\u0161e stavki.",
+                    "description": "URI ili naziv stavke koju želite da pustite. Navedite listu ako želite da reprodukujete/dodate u red više stavki.",
                     "name": "ID medija"
                 },
                 "media_type": {
-                    "description": "Tip sadr\u017eaja za reprodukciju. Kao \u0161to su izvo\u0111a\u010d, album, numera ili lista pesama. Bi\u0107e automatski odre\u0111en ako se izostavi.",
+                    "description": "Tip sadržaja za reprodukciju. Kao što su izvođač, album, numera ili lista pesama. Biće automatski određen ako se izostavi.",
                     "name": "Tip medija"
                 },
                 "radio_mode": {
-                    "description": "Omogu\u0107ite radio re\u017eim za automatsko generisanje liste pesama na osnovu izbora.",
-                    "name": "Omogu\u0107i radio re\u017eim"
+                    "description": "Omogućite radio režim za automatsko generisanje liste pesama na osnovu izbora.",
+                    "name": "Omogući radio režim"
+                },
+                "shuffle": {
+                    "description": "Da li sadržaj treba puštati nasumičnim redosledom. Primenjuje se samo kada sadržaj odmah počne da se pušta. Ako se izostavi, odluku donose podešavanje nasumičnog redosleda u redu čekanja i tip sadržaja.",
+                    "name": "Nasumično"
                 },
                 "start_item": {
-                    "description": "Stavka od koje zapo\u010dinje reprodukcija, umesto od prve. Koristite latest da biste pustili najnoviju epizodu podkasta, ili unesite URI, ID ili deo naziva (najmanje 3 znaka) numere ili epizode od koje \u017eelite da po\u010dnete.",
-                    "name": "Po\u010detna stavka"
+                    "description": "Stavka od koje započinje reprodukcija, umesto od prve. Koristite latest da biste pustili najnoviju epizodu podkasta, ili unesite URI, ID ili deo naziva (najmanje 3 znaka) numere ili epizode od koje želite da počnete.",
+                    "name": "Početna stavka"
                 },
                 "username": {
-                    "description": "Korisni\u010dko ime za Music Assistant koje se koristi za zahtev za reprodukciju medija. Ovo uti\u010de na unos u dnevnik reprodukcije i uzima u obzir filtere pru\u017ealaca usluga za tog korisnika. Podrazumevano se koristi Music Assistant korisnik koji je povezan sa Home Assistant korisnikom koji \u0161alje zahtev. Ako nema povezanog korisnika, zahtev se izvr\u0161ava preko podrazumevanog naloga.",
-                    "name": "Korisni\u010dko ime"
+                    "description": "Korisničko ime za Music Assistant koje se koristi za zahtev za reprodukciju medija. Ovo utiče na unos u dnevnik reprodukcije i uzima u obzir filtere pružalaca usluga za tog korisnika. Podrazumevano se koristi Music Assistant korisnik koji je povezan sa Home Assistant korisnikom koji šalje zahtev. Ako nema povezanog korisnika, zahtev se izvršava preko podrazumevanog naloga.",
+                    "name": "Korisničko ime"
                 }
             },
-            "name": "Reprodukuj medijski sadr\u017ea"
+            "name": "Reprodukuj medijski sadrža"
         },
         "search": {
-            "description": "Vr\u0161i globalnu pretragu muzi\u010dke biblioteke i svih povezanih izvora.",
+            "description": "Vrši globalnu pretragu muzičke biblioteke i svih povezanih izvora.",
             "fields": {
                 "album": {
-                    "description": "Kada navodite naziv pesme u polju Naziv, mo\u017eete opciono ograni\u010diti rezultate prema ovom nazivu albuma.",
+                    "description": "Kada navodite naziv pesme u polju Naziv, možete opciono ograničiti rezultate prema ovom nazivu albuma.",
                     "name": "Naziv albuma"
                 },
                 "artist": {
-                    "description": "Kada navodite naziv pesme ili albuma u polju za ime, mo\u017eete opciono ograni\u010diti rezultate prema ovom nazivu izvo\u0111a\u010da.",
-                    "name": "Naziv izvo\u0111a\u010da"
+                    "description": "Kada navodite naziv pesme ili albuma u polju za ime, možete opciono ograničiti rezultate prema ovom nazivu izvođača.",
+                    "name": "Naziv izvođača"
                 },
                 "config_entry_id": {
-                    "description": "Izaberite Music Assistant instancu na kojoj \u017eelite da izvr\u0161ite pretragu.",
-                    "name": "Instanca Music Assistant\u2011a"
+                    "description": "Izaberite Music Assistant instancu na kojoj želite da izvršite pretragu.",
+                    "name": "Instanca Music Assistant‑a"
                 },
                 "library_only": {
-                    "description": "Uklju\u010dite samo rezultate koji se nalaze u biblioteci.",
+                    "description": "Uključite samo rezultate koji se nalaze u biblioteci.",
                     "name": "Samo stavke iz biblioteke"
                 },
                 "limit": {
                     "description": "Maksimalan broj stavki za prikaz (po tipu medija).",
-                    "name": "Ograni\u010denje"
+                    "name": "Ograničenje"
                 },
                 "media_type": {
-                    "description": "Tip sadr\u017eaja za pretragu. Kao \u0161to su izvo\u0111a\u010d (artist), album, pesma (track), radio ili lista pesama. Svi tipovi ako se izostavi.",
+                    "description": "Tip sadržaja za pretragu. Kao što su izvođač (artist), album, pesma (track), radio ili lista pesama. Svi tipovi ako se izostavi.",
                     "name": "Tipovi medija"
                 },
                 "name": {
@@ -544,11 +625,11 @@
                     "name": "Naziv za pretragu"
                 },
                 "username": {
-                    "description": "Korisni\u010dko ime za Music Assistant koje se koristi za pretragu. Pretrage po\u0161tuju pode\u0161ene filtere pru\u017ealaca usluga za tog korisnika. Podrazumevano se koristi Music Assistant korisnik koji je povezan sa Home Assistant korisnikom koji \u0161alje zahtev. Ako nema povezanog korisnika, zahtev se izvr\u0161ava preko podrazumevanog naloga.",
-                    "name": "Korisni\u010dko ime"
+                    "description": "Korisničko ime za Music Assistant koje se koristi za pretragu. Pretrage poštuju podešene filtere pružalaca usluga za tog korisnika. Podrazumevano se koristi Music Assistant korisnik koji je povezan sa Home Assistant korisnikom koji šalje zahtev. Ako nema povezanog korisnika, zahtev se izvršava preko podrazumevanog naloga.",
+                    "name": "Korisničko ime"
                 }
             },
-            "name": "Pretra\u017ei Music Assistant",
+            "name": "Pretraži Music Assistant",
             "sections": {
                 "search_options": {
                     "name": "Opcije pretrage"
@@ -556,18 +637,18 @@
             }
         },
         "transfer_queue": {
-            "description": "Prebacuje red \u010dekanja sa jednog plejera na drugi.",
+            "description": "Premešta listu čekanja sa izvornog plejera na ciljni plejer.",
             "fields": {
                 "auto_play": {
-                    "description": "Pokrenite reprodukciju reda na ciljnom plejeru. Izostavite za podrazumevano pona\u0161anje.",
+                    "description": "Pokrenite reprodukciju reda na ciljnom plejeru. Izostavite za podrazumevano ponašanje.",
                     "name": "Automatska reprodukcija"
                 },
                 "source_player": {
-                    "description": "Izvorni medija plejer koji sadr\u017ei red \u010dekanja (queue) koji \u017eelite da prenesete. Ako se izostavi, koristi\u0107e se prvi plejer koji trenutno reprodukuje sadr\u017eaj.",
+                    "description": "Izvorni medija plejer čiji redosled reprodukcije želite da premestite. Ako se izostavi, koristiće se prvi plejer na kojem je reprodukcija u toku.",
                     "name": "Izvor media plejera"
                 }
             },
-            "name": "Prenesi red za reprodukciju"
+            "name": "Premesti redosled reprodukcije"
         }
     }
 }

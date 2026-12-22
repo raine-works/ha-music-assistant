@@ -1,10 +1,10 @@
 # Home Assistant's own test harness, at the release this fork follows (custom_components/
 # music_assistant/manifest.json's version)
-pytest-homeassistant==2026.11.2
-music-assistant-client==1.6.0
+pytest-homeassistant[bluetooth]==2026.12.3
+music-assistant-client==1.8.1
 # What the integration's dependencies need (hassio, tts, ffmpeg, network), and the hardware
 # integration core's shared Supervisor fixture patches; core's own test setup installs them
-aiohasupervisor==0.8.1
+aiohasupervisor==0.11.0
 aiousbwatcher==1.1.2
 ha-ffmpeg==3.2.2
 ha-silabs-firmware-client==0.4.0

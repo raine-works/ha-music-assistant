@@ -1,29 +1,29 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Seade on juba h\u00e4\u00e4lestatud",
-            "already_in_progress": "Seda juba konfigureeritakse. Enne uuesti alustamist l\u00f5peta olemasolev konfigureerimine.",
+            "already_configured": "Seade on juba häälestatud",
+            "already_in_progress": "Seda juba konfigureeritakse. Enne uuesti alustamist lõpeta olemasolev konfigureerimine.",
             "auth_error": "Tuvastusviga, proovi uuesti",
             "auth_failed": "Tuvastamine nurjus, proovi uuesti",
-            "cannot_connect": "\u00dchendamine nurjus",
-            "invalid_server_version": "Music Assistanti server pole \u00f5ige versioon",
-            "unknown": "Ootamatu t\u00f5rge"
+            "cannot_connect": "Ühendamine nurjus",
+            "invalid_server_version": "Music Assistanti server pole õige versioon",
+            "unknown": "Ootamatu tõrge"
         },
         "error": {
             "auth_failed": "Tuvastamine nurjus, proovi uuesti",
-            "cannot_connect": "\u00dchendamine nurjus",
-            "invalid_server_version": "Music Assistanti server pole \u00f5ige versioon",
-            "unknown": "Ootamatu t\u00f5rge"
+            "cannot_connect": "Ühendamine nurjus",
+            "invalid_server_version": "Music Assistanti server pole õige versioon",
+            "unknown": "Ootamatu tõrge"
         },
         "step": {
             "auth_manual": {
                 "data": {
-                    "token": "Pikaajaline juurdep\u00e4\u00e4suluba"
+                    "token": "Pikaajaline juurdepääsuluba"
                 },
                 "data_description": {
-                    "token": "Loo oma Music Assistant serveri seadetes pikaajaline juurdep\u00e4\u00e4suluba ja kleebi see siia."
+                    "token": "Loo oma Music Assistant serveri seadetes pikaajaline juurdepääsuluba ja kleebi see siia."
                 },
-                "title": "Sisesta pikaajaline juurdep\u00e4\u00e4suluba"
+                "title": "Sisesta pikaajaline juurdepääsuluba"
             },
             "discovery_confirm": {
                 "description": "Kas lisada Music Assistanti server `{url}` Home Assistant'ile?",
@@ -34,8 +34,8 @@
                 "title": "Avastati Music Assistanti rakendus"
             },
             "reauth_confirm": {
-                "description": "Music Assistant'i serveri `{url}` autentimist\u00e4his ei ole enam kehtiv. Taastuvasta, et j\u00e4tkata sidumise kasutamist.",
-                "title": "N\u00f5utav on taastuvastamine"
+                "description": "Music Assistant'i serveri `{url}` autentimistähis ei ole enam kehtiv. Taastuvasta, et jätkata sidumise kasutamist.",
+                "title": "Nõutav on taastuvastamine"
             }
         }
     },
@@ -80,7 +80,7 @@
                             "music": "Music",
                             "music_video": "Music video",
                             "my_surround": "My surround",
-                            "off": "V\u00e4ljas",
+                            "off": "Väljas",
                             "pavilion": "Pavilion",
                             "recital_opera": "Recital/opera",
                             "roleplaying_game": "Roleplaying game",
@@ -117,13 +117,13 @@
                 "name": "Dialoogi tase"
             },
             "dialogue_lift": {
-                "name": "Dialoogi t\u00f5stmine"
+                "name": "Dialoogi tõstmine"
             },
             "dts_dialogue_control": {
                 "name": "DTS dialoogi juhtimine"
             },
             "equalizer_high": {
-                "name": "Ekvalaiser k\u00f5rge"
+                "name": "Ekvalaiser kõrge"
             },
             "equalizer_low": {
                 "name": "Ekvalaiser madal"
@@ -135,43 +135,43 @@
                 "name": "Subwooferi helitugevus"
             },
             "treble": {
-                "name": "K\u00f5rged"
+                "name": "Kõrged"
             }
         },
         "select": {
             "dimmer": {
-                "name": "H\u00e4mardaja",
+                "name": "Hämardaja",
                 "state": {
                     "auto": "Automaatne"
                 }
             },
             "equalizer_mode": {
-                "name": "Ekvalaiseri re\u017eiim",
+                "name": "Ekvalaiseri režiim",
                 "state": {
                     "auto": "Automaatne",
-                    "bypass": "M\u00f6\u00f6daviik",
-                    "manual": "K\u00e4sitsi"
+                    "bypass": "Möödaviik",
+                    "manual": "Käsitsi"
                 }
             },
             "link_audio_delay": {
                 "name": "Lingi heli viivitus",
                 "state": {
-                    "audio_sync": "Heli s\u00fcnkroonimine",
-                    "audio_sync_off": "Heli s\u00fcnkroonimine v\u00e4ljas",
-                    "audio_sync_on": "Heli s\u00fcnkroonimine sees",
+                    "audio_sync": "Heli sünkroonimine",
+                    "audio_sync_off": "Heli sünkroonimine väljas",
+                    "audio_sync_on": "Heli sünkroonimine sees",
                     "balanced": "Tasakaalustatud",
-                    "lip_sync": "Huulte s\u00fcnkroonimine"
+                    "lip_sync": "Huulte sünkroonimine"
                 }
             },
             "link_audio_quality": {
-                "name": "\u00dchenduse helikvaliteet",
+                "name": "Ühenduse helikvaliteet",
                 "state": {
                     "compressed": "Tihendatud",
                     "uncompressed": "Tihendamata"
                 }
             },
             "link_control": {
-                "name": "\u00dchenduse juhtimine",
+                "name": "Ühenduse juhtimine",
                 "state": {
                     "speed": "Kiirus",
                     "stability": "Stabiilsus",
@@ -181,7 +181,7 @@
             "sleep": {
                 "name": "Unetaimer",
                 "state": {
-                    "0": "V\u00e4ljas",
+                    "0": "Väljas",
                     "120": "120 minutit",
                     "30": "30 minutit",
                     "60": "60 minutit",
@@ -189,7 +189,7 @@
                 }
             },
             "surround_decoder_type": {
-                "name": "Ruumilise heli dekoodri t\u00fc\u00fcp",
+                "name": "Ruumilise heli dekoodri tüüp",
                 "state": {
                     "auto": "Automaatne",
                     "dolby_pl": "Dolby ProLogic",
@@ -204,11 +204,11 @@
                 }
             },
             "tone_control_mode": {
-                "name": "T\u00e4mbri juhtimise re\u017eiim",
+                "name": "Tämbri juhtimise režiim",
                 "state": {
                     "auto": "Automaatne",
-                    "bypass": "M\u00f6\u00f6daviik",
-                    "manual": "K\u00e4sitsi"
+                    "bypass": "Möödaviik",
+                    "manual": "Käsitsi"
                 }
             }
         },
@@ -220,7 +220,7 @@
                 "name": "Bassi laiendamine"
             },
             "clear_voice": {
-                "name": "Selge h\u00e4\u00e4l"
+                "name": "Selge hääl"
             },
             "enhancer": {
                 "name": "Tugevdaja"
@@ -229,16 +229,16 @@
                 "name": "Lisabass"
             },
             "party_mode": {
-                "name": "Peore\u017eiim"
+                "name": "Peorežiim"
             },
             "pure_direct": {
                 "name": "Pure direct"
             },
             "speaker_a": {
-                "name": "K\u00f5lar A"
+                "name": "Kõlar A"
             },
             "speaker_b": {
-                "name": "K\u00f5lar B"
+                "name": "Kõlar B"
             },
             "surround_3d": {
                 "name": "Surround 3D"
@@ -246,7 +246,7 @@
         },
         "text": {
             "network_name": {
-                "name": "V\u00f5rgu nimi"
+                "name": "Võrgu nimi"
             }
         }
     },
@@ -255,13 +255,13 @@
             "message": "Kasutajanimi {username} ei eksisteeri Music Assistant serveris."
         },
         "tts_entity_not_available": {
-            "message": "Teksti k\u00f5neks teisendav \u00fcksus {entity_id} pole saadaval."
+            "message": "Teksti kõneks teisendav üksus {entity_id} pole saadaval."
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "Kontrolli kas Music Assistant serveri ja/v\u00f5i sidumise jaoks on saadaval v\u00e4rskendusi.",
-            "title": "Music Assistanti server pole \u00f5ige versioon"
+            "description": "Kontrolli kas Music Assistant serveri ja/või sidumise jaoks on saadaval värskendusi.",
+            "title": "Music Assistanti server pole õige versioon"
         }
     },
     "selector": {
@@ -276,11 +276,11 @@
         },
         "enqueue": {
             "options": {
-                "add": "Lisa j\u00e4rjekorda",
-                "next": "Esita j\u00e4rgmine",
+                "add": "Lisa järjekorda",
+                "next": "Esita järgmine",
                 "play": "Esita",
-                "replace": "Esita kohe ja t\u00fchjenda j\u00e4rjekord",
-                "replace_next": "Esita j\u00e4rgmine ja t\u00fchjenda j\u00e4rjekord"
+                "replace": "Esita kohe ja tühjenda järjekord",
+                "replace_next": "Esita järgmine ja tühjenda järjekord"
             }
         },
         "media_type": {
@@ -290,7 +290,7 @@
                 "audiobook": "Audioraamat",
                 "folder": "Kaust",
                 "playlist": "Esitusloend",
-                "podcast": "Taskuh\u00e4\u00e4ling",
+                "podcast": "Taskuhääling",
                 "radio": "Raadio",
                 "track": "Lugu"
             }
@@ -304,13 +304,13 @@
                 "name": "Nimi",
                 "name_desc": "Nimi (kahanev)",
                 "play_count": "Esituste arv",
-                "play_count_desc": "Esituste arv (v\u00e4henev)",
+                "play_count_desc": "Esituste arv (vähenev)",
                 "position": "Asukoht",
-                "position_desc": "Asukoha j\u00e4rgi (kahanev)",
+                "position_desc": "Asukoha järgi (kahanev)",
                 "random": "Juhuslik",
-                "random_play_count": "Juhuslik + k\u00f5ige v\u00e4hem m\u00e4ngitud",
-                "sort_name": "Sorteeri nime j\u00e4rgi",
-                "sort_name_desc": "Sorteeri nime j\u00e4rgi (kahanev)",
+                "random_play_count": "Juhuslik + kõige vähem mängitud",
+                "sort_name": "Sorteeri nime järgi",
+                "sort_name_desc": "Sorteeri nime järgi (kahanev)",
                 "timestamp_added": "Lisatud",
                 "timestamp_added_desc": "Lisatud (kahanev)",
                 "year": "Aasta",
@@ -320,111 +320,110 @@
     },
     "services": {
         "get_library": {
-            "description": "Hangib \u00fcksusi Music Assistanti teegist.",
+            "description": "Hangib üksusi Music Assistanti teegist.",
             "fields": {
                 "album_artists_only": {
-                    "description": "Tagasta albumi esitajad ainult esitajate teegi \u00fcksuste loetlemisel.",
+                    "description": "Tagasta albumi esitajad ainult esitajate teegi üksuste loetlemisel.",
                     "name": "Albumi esitajate filtri lubamine (ainult esitajateegi jaoks)"
                 },
                 "album_type": {
-                    "description": "Filtreeri albumeid t\u00fc\u00fcbi j\u00e4rgi.",
-                    "name": "Albumi t\u00fc\u00fcbi filter (ainult albumite teek)"
+                    "description": "Filtreeri albumeid tüübi järgi.",
+                    "name": "Albumi tüübi filter (ainult albumite teek)"
                 },
                 "config_entry_id": {
                     "description": "Vali Music Assistant'i instants mille kohta soovid otsingut teha.",
                     "name": "Muusikaassistendi eksemplar"
                 },
                 "limit": {
-                    "description": "Tagastatavate \u00fcksuste maksimaalne arv.",
+                    "description": "Tagastatavate üksuste maksimaalne arv.",
                     "name": "Piirang"
                 },
                 "media_type": {
-                    "description": "Meediumit\u00fc\u00fcp mille kohta \u00fcksikasju k\u00fcsida.",
-                    "name": "Meedia t\u00fc\u00fcp"
+                    "description": "Meediumitüüp mille kohta üksikasju küsida.",
+                    "name": "Meedia tüüp"
                 },
                 "offset": {
                     "description": "Nihe loendi alustamiseks.",
                     "name": "Nihe"
                 },
                 "order_by": {
-                    "description": "Sorteeri loend selle v\u00e4lja j\u00e4rgi.",
-                    "name": "J\u00e4rjestamise alus"
+                    "description": "Sorteeri loend selle välja järgi.",
+                    "name": "Järjestamise alus"
                 },
                 "search": {
                     "description": "Valikuline otsingustring selle teegi kaudu otsimiseks.",
                     "name": "Otsing"
                 },
                 "username": {
-                    "description": "Selle p\u00e4ringu puhul kasutati Music Assistant\u2019i kasutajanime. Kasutajanime esitamisel v\u00f5etakse arvesse kasutaja poolt seadistatud teenusepakkuja filtreid.",
+                    "description": "Selle päringu puhul kasutati Music Assistant’i kasutajanime. Kasutajanime esitamisel võetakse arvesse kasutaja poolt seadistatud teenusepakkuja filtreid.",
                     "name": "Kasutajanimi"
                 }
             },
-            "name": "Hangi teegi\u00fcksused",
+            "name": "Hangi teegiüksused",
             "sections": {
                 "pagination": {
-                    "name": "Lehek\u00fclgede arv"
+                    "name": "Lehekülgede arv"
                 }
             }
         },
         "get_queue": {
-            "description": "Hangib Music Assistanti pleieri hetkel aktiivse j\u00e4rjekorra \u00fcksikasjad.",
-            "name": "Hangi playerQueue \u00fcksikasjad"
+            "name": "Hangi playerQueue üksikasjad"
         },
         "play_announcement": {
-            "description": "Esitab teadaannet Music Assistanti pleieris, millel on t\u00e4psemad juhtimisv\u00f5imalused.",
+            "description": "Esitab teadaannet Music Assistanti pleieris, millel on täpsemad juhtimisvõimalused.",
             "fields": {
                 "announce_volume": {
-                    "description": "Kasuta teadaande jaoks sunnitud helitugevust. J\u00e4ta m\u00e4ngija vaikes\u00e4te kasutamata.",
+                    "description": "Kasuta teadaande jaoks sunnitud helitugevust. Jäta mängija vaikesäte kasutamata.",
                     "name": "Teavituse helitugevus"
                 },
                 "message": {
-                    "description": "Teadaanne, mida loeb ette valitud teksti-k\u00f5neks-muundamise teenus. Sisesta kas s\u00f5num v\u00f5i URL-aadress.",
-                    "name": "S\u00f5num"
+                    "description": "Teadaanne, mida loeb ette valitud teksti-kõneks-muundamise teenus. Sisesta kas sõnum või URL-aadress.",
+                    "name": "Sõnum"
                 },
                 "pre_announce_url": {
                     "description": "Eelteatamise heli URL.",
                     "name": "Eelteatamise URL"
                 },
                 "tts_entity_id": {
-                    "description": "K\u00f5nes\u00fcnteesi\u00fcksus, mis loeb ette s\u00f5numi. N\u00f5utav s\u00f5numi edastamisel.",
-                    "name": "Teksti k\u00f5neks teisendav \u00fcksus"
+                    "description": "Kõnesünteesiüksus, mis loeb ette sõnumi. Nõutav sõnumi edastamisel.",
+                    "name": "Teksti kõneks teisendav üksus"
                 },
                 "url": {
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "Kasuta teadaande esitamiseks eelteate heli. J\u00e4ta m\u00e4ngija vaikes\u00e4te kasutamata.",
+                    "description": "Kasuta teadaande esitamiseks eelteate heli. Jäta mängija vaikesäte kasutamata.",
                     "name": "Kasuta eelteavitust"
                 }
             },
             "name": "Esita teadaanne"
         },
         "play_media": {
-            "description": "Esitab meediat Music Assistant-m\u00e4ngijas, millel on t\u00e4psemad juhtimisv\u00f5imalused.",
+            "description": "Esitab meediat Music Assistant-mängijas, millel on täpsemad juhtimisvõimalused.",
             "fields": {
                 "album": {
-                    "description": "Kui m\u00e4\u00e4rad loo nime j\u00e4rgi v\u00e4ljal Media ID, saad valikuliselt piirata tulemusi selle albumi nimega.",
+                    "description": "Kui määrad loo nime järgi väljal Media ID, saad valikuliselt piirata tulemusi selle albumi nimega.",
                     "name": "Albumi nimi"
                 },
                 "artist": {
-                    "description": "Kui m\u00e4\u00e4rad loo v\u00f5i albumi nime j\u00e4rgi v\u00e4ljal Meediumi ID, saad valikuliselt piirata tulemusi selle esitaja nimega.",
+                    "description": "Kui määrad loo või albumi nime järgi väljal Meediumi ID, saad valikuliselt piirata tulemusi selle esitaja nimega.",
                     "name": "Esitaja nimi"
                 },
                 "enqueue": {
-                    "description": "Kui sisu tuleks esitada kohe v\u00f5i lisada j\u00e4rjekorda.",
-                    "name": "Pane j\u00e4rjekorda"
+                    "description": "Kui sisu tuleks esitada kohe või lisada järjekorda.",
+                    "name": "Pane järjekorda"
                 },
                 "media_id": {
-                    "description": "URI v\u00f5i selle \u00fcksuse nimi, mida soovid m\u00e4ngida. M\u00e4\u00e4ra loend kui soovid esitada/j\u00e4rjekorda panna mitu \u00fcksust.",
+                    "description": "URI või selle üksuse nimi, mida soovid mängida. Määra loend kui soovid esitada/järjekorda panna mitu üksust.",
                     "name": "Meedia ID(d)"
                 },
                 "media_type": {
-                    "description": "Esitatava sisu t\u00fc\u00fcp. N\u00e4iteks esitaja, album, lugu v\u00f5i esitusloend. V\u00e4ljaj\u00e4tmisel m\u00e4\u00e4ratakse see automaatselt.",
-                    "name": "Meedia t\u00fc\u00fcp"
+                    "description": "Esitatava sisu tüüp. Näiteks esitaja, album, lugu või esitusloend. Väljajätmisel määratakse see automaatselt.",
+                    "name": "Meedia tüüp"
                 },
                 "radio_mode": {
-                    "description": "Valiku alusel esitusloendi automaatseks genereerimiseks luba raadiore\u017eiim.",
-                    "name": "Luba raadiore\u017eiim"
+                    "description": "Valiku alusel esitusloendi automaatseks genereerimiseks luba raadiorežiim.",
+                    "name": "Luba raadiorežiim"
                 },
                 "username": {
                     "name": "Kasutajanimi"
@@ -433,14 +432,14 @@
             "name": "Esita sisu"
         },
         "search": {
-            "description": "Teeb otsingu Music Assistanti teegis ja k\u00f5igis pakkujates.",
+            "description": "Teeb otsingu Music Assistanti teegis ja kõigis pakkujates.",
             "fields": {
                 "album": {
-                    "description": "Loo nime m\u00e4\u00e4ramisel nimev\u00e4ljal saad valikuliselt piirata tulemusi selle albumi nimega.",
+                    "description": "Loo nime määramisel nimeväljal saad valikuliselt piirata tulemusi selle albumi nimega.",
                     "name": "Albumi nimi"
                 },
                 "artist": {
-                    "description": "Loo v\u00f5i albumi nime m\u00e4\u00e4ramisel nimev\u00e4ljal saad valikuliselt piirata tulemusi selle esitaja nimega.",
+                    "description": "Loo või albumi nime määramisel nimeväljal saad valikuliselt piirata tulemusi selle esitaja nimega.",
                     "name": "Esitaja nimi"
                 },
                 "config_entry_id": {
@@ -449,15 +448,15 @@
                 },
                 "library_only": {
                     "description": "Kaasa ainult teegis olevad tulemused.",
-                    "name": "Ainult muusikateegis \u00fcksused"
+                    "name": "Ainult muusikateegis üksused"
                 },
                 "limit": {
-                    "description": "Tagastatavate elementide maksimaalne arv (iga meediat\u00fc\u00fcbi kohta).",
+                    "description": "Tagastatavate elementide maksimaalne arv (iga meediatüübi kohta).",
                     "name": "Piirang"
                 },
                 "media_type": {
-                    "description": "Otsitava sisu t\u00fc\u00fcp. N\u00e4iteks esitaja, album, lugu, raadiojaam v\u00f5i esitusloend. K\u00f5ik t\u00fc\u00fcbid kui need on v\u00e4lja j\u00e4etud.",
-                    "name": "Meedia t\u00fc\u00fcbid"
+                    "description": "Otsitava sisu tüüp. Näiteks esitaja, album, lugu, raadiojaam või esitusloend. Kõik tüübid kui need on välja jäetud.",
+                    "name": "Meedia tüübid"
                 },
                 "name": {
                     "description": "Nimi/pealkiri mida otsida.",
@@ -475,18 +474,15 @@
             }
         },
         "transfer_queue": {
-            "description": "Edastab m\u00e4ngija j\u00e4rjekorra teisele m\u00e4ngijale.",
             "fields": {
                 "auto_play": {
-                    "description": "Alusta j\u00e4rjekorra m\u00e4ngimist sihtm\u00e4ngijal. J\u00e4ta vaikek\u00e4itumine kasutamata.",
+                    "description": "Alusta järjekorra mängimist sihtmängijal. Jäta vaikekäitumine kasutamata.",
                     "name": "Automaatne esitus"
                 },
                 "source_player": {
-                    "description": "L\u00e4htemeediumipleier, millel on j\u00e4rjekord, mida soovid \u00fcle kanda. V\u00e4ljaj\u00e4tmisel kasutatakse esimesena m\u00e4ngivat m\u00e4ngijat.",
-                    "name": "Vali meediam\u00e4ngija"
+                    "name": "Vali meediamängija"
                 }
-            },
-            "name": "\u00dclekande j\u00e4rjekord"
+            }
         }
     }
 }

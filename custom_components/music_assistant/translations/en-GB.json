@@ -348,9 +348,6 @@
             },
             "name": "Get library items"
         },
-        "get_queue": {
-            "description": "Retrieves the details of the currently active queue of a Music Assistant player."
-        },
         "play_announcement": {
             "description": "Plays an announcement on a Music Assistant player with more fine-grained control options.",
             "fields": {
@@ -437,18 +434,15 @@
             "name": "Search Music Assistant"
         },
         "transfer_queue": {
-            "description": "Transfers a player's queue to another player.",
             "fields": {
                 "auto_play": {
                     "description": "Start playing the queue on the target player. Omit to use the default behaviour.",
                     "name": "Autoplay"
                 },
                 "source_player": {
-                    "description": "The source media player which has the queue you want to transfer. When omitted, the first playing player will be used.",
                     "name": "Source media player"
                 }
-            },
-            "name": "Transfer queue"
+            }
         }
     }
 }
