@@ -31,7 +31,7 @@ read [Following Home Assistant](docs/following-home-assistant.md) before touchin
 - **Keep the fork's changes small and in `extended.py`**; don't change upstream-synced code beyond what the fork
   needs, so each release merges with as little conflict as possible. The pure functions there (`queue_page()`,
   `episode_page()`) are tested without a server.
-- The code is written to Home Assistant core's Ruff settings (`pyproject.toml`, core's at 2026.11.2: docstrings,
+- The code is written to Home Assistant core's Ruff settings (`pyproject.toml`, core's at 2026.12.3: docstrings,
   Google convention, import order within sections, `probatio` rather than `voluptuous`). It uses relative imports
   within the integration, as core does.
 - Music Assistant's name and logo are its project's: keep the not-affiliated notes in the README and docs.
@@ -43,10 +43,10 @@ read [Following Home Assistant](docs/following-home-assistant.md) before touchin
   ([docs/development.md](docs/development.md)). CI (`test.yaml`, the workflow named `Test`) runs the same;
   `validate.yaml` runs hassfest and HACS validation, weekly too.
 - **A release is a version bump:** set `version` in `custom_components/music_assistant/manifest.json` (the followed
-  Home Assistant release plus a revision, like `2026.11.2.3`, never 1.0), add a `CHANGELOG.md` entry, and merge to
+  Home Assistant release plus a revision, like `2026.12.3.1`, never 1.0), add a `CHANGELOG.md` entry, and merge to
   `master`. `release.yaml` then publishes `v<version>` once `Test` passes; a push that doesn't change the version
   releases nothing.
-- **Dependency exception:** `manifest.json` requires `music-assistant-client>=1.6.0`, a range, on purpose. Home
+- **Dependency exception:** `manifest.json` requires `music-assistant-client>=1.8.1`, a range, on purpose. Home
   Assistant's own requirements already pin that package, and hassfest fails an exact `==` pin of one ("pins a package
   Home Assistant depends on"), so a minimum is the only form that passes `validate.yaml`. Raise the minimum with the
   followed release.

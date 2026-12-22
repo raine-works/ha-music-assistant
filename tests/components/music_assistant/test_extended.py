@@ -9,13 +9,16 @@ from unittest.mock import AsyncMock, MagicMock, call
 
 import pytest
 
-from custom_components.music_assistant.const import ATTR_MEDIA_ID, DOMAIN
+from custom_components.music_assistant.const import DOMAIN
 from custom_components.music_assistant.extended import (
     episode_page,
     may_search_by_name,
     queue_page,
 )
-from custom_components.music_assistant.services import SERVICE_PLAY_MEDIA_ADVANCED
+from custom_components.music_assistant.services import (
+    MusicAssistantService,
+    MusicAssistantServiceArgument,
+)
 from homeassistant.const import ATTR_CONFIG_ENTRY_ID, ATTR_ENTITY_ID
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
@@ -82,8 +85,12 @@ def test_a_queue_page() -> None:
         },
         "shuffle": True,
         "repeat": "off",
+        "autoplay": True,
         "dont_stop_the_music": True,
     }
+    renamed = {"autoplay_enabled": True, "dont_stop_the_music_enabled": False}
+    page = queue_page(renamed, [], 0)
+    assert page["autoplay"] is page["dont_stop_the_music"] is True
     assert queue_page({}, [], 0)["source"] is None
 
 
@@ -167,20 +174,40 @@ async def test_an_edit_needs_its_item(
         )
 
 
-async def test_dont_stop_the_music(hass: HomeAssistant, music_assistant_client: MagicMock) -> None:
+@pytest.mark.parametrize(
+    ("schema", "command", "setting"),
+    [
+        (100, "player_queues/dont_stop_the_music", "dont_stop_the_music_enabled"),
+        (101, "player_queues/autoplay", "autoplay_enabled"),
+    ],
+)
+async def test_dont_stop_the_music(
+    hass: HomeAssistant,
+    music_assistant_client: MagicMock,
+    schema: int,
+    command: str,
+    setting: str,
+) -> None:
+    """The command the server knows: Autoplay, from Music Assistant 2.11."""
+    music_assistant_client.server_info.schema_version = schema
     await setup_integration_from_fixtures(hass, music_assistant_client)
     await hass.services.async_call(
         DOMAIN, "set_dont_stop_the_music", {ATTR_ENTITY_ID: PLAYER, "enabled": False}, blocking=True
     )
     sent = music_assistant_client.send_command.call_args
-    assert sent.args == ("player_queues/dont_stop_the_music",)
-    assert sent.kwargs["dont_stop_the_music_enabled"] is False
+    assert sent.args == (command,)
+    assert {k: v for k, v in sent.kwargs.items() if k != "queue_id"} == {setting: False}
 
 
+@pytest.mark.parametrize(("schema", "everything"), [(85, {}), (86, {"limit": 0})])
 async def test_podcast_episodes_and_the_party_link(
-    hass: HomeAssistant, music_assistant_client: MagicMock
+    hass: HomeAssistant,
+    music_assistant_client: MagicMock,
+    schema: int,
+    everything: dict[str, int],
 ) -> None:
-    """On the only server when none is named."""
+    """On the only server when none is named, with every episode of a server that pages them."""
+    music_assistant_client.server_info.schema_version = schema
     await setup_integration_from_fixtures(hass, music_assistant_client)
     music_assistant_client.send_command.side_effect = [
         [{"uri": "spotify://podcast_episode/9", "name": "Ep"}],
@@ -197,6 +224,7 @@ async def test_podcast_episodes_and_the_party_link(
         "music/podcasts/podcast_episodes",
         item_id="abc",
         provider_instance_id_or_domain="spotify",
+        **everything,
     )
     assert episodes["episodes"][0]["name"] == "Ep"
     link = await hass.services.async_call(DOMAIN, "get_party_url", {}, blocking=True, return_response=True)
@@ -272,10 +300,10 @@ async def test_an_unplayable_uri_is_not_searched_for(
     with pytest.raises(HomeAssistantError, match="Could not resolve"):
         await hass.services.async_call(
             DOMAIN,
-            SERVICE_PLAY_MEDIA_ADVANCED,
+            MusicAssistantService.PLAY_MEDIA,
             {
                 ATTR_ENTITY_ID: PLAYER,
-                ATTR_MEDIA_ID: "sendspin_source://audio_source/gone",
+                MusicAssistantServiceArgument.MEDIA_ID: "sendspin_source://audio_source/gone",
             },
             blocking=True,
         )

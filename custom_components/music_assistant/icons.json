@@ -4,14 +4,27 @@
       "favorite_now_playing": {
         "default": "mdi:heart-plus"
       }
+    },
+    "switch": {
+      "queue_autoplay": {
+        "default": "mdi:infinity"
+      },
+      "queue_crossfade": {
+        "default": "mdi:set-center"
+      }
     }
   },
   "services": {
+    "edit_queue": { "service": "mdi:playlist-edit" },
     "get_library": { "service": "mdi:music-box-multiple" },
+    "get_party_url": { "service": "mdi:party-popper" },
+    "get_podcast_episodes": { "service": "mdi:podcast" },
     "get_queue": { "service": "mdi:playlist-music" },
+    "get_queue_items": { "service": "mdi:playlist-music" },
     "play_announcement": { "service": "mdi:bullhorn" },
     "play_media": { "service": "mdi:play" },
     "search": { "service": "mdi:magnify" },
+    "set_dont_stop_the_music": { "service": "mdi:infinity" },
     "transfer_queue": { "service": "mdi:transfer" }
   }
 }

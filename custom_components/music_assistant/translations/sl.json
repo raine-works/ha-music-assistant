@@ -1,11 +1,11 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Naprava je \u017ee konfigurirana"
+            "already_configured": "Naprava je že konfigurirana"
         },
         "error": {
             "cannot_connect": "Povezava ni uspela",
-            "unknown": "Nepri\u010dakovana napaka"
+            "unknown": "Nepričakovana napaka"
         }
     },
     "services": {

@@ -1,50 +1,50 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Za\u0159\u00edzen\u00ed je ji\u017e nastaveno",
-            "already_in_progress": "Nastaven\u00ed ji\u017e prob\u00edh\u00e1. P\u0159ed op\u011btovn\u00fdm spu\u0161t\u011bn\u00edm dokon\u010dete st\u00e1vaj\u00edc\u00ed nastaven\u00ed.",
-            "app_get_discovery_info_failed": "Nepoda\u0159ilo se z\u00edskat informace o zji\u0161\u0165ov\u00e1n\u00ed v aplikaci Music Assistant.",
-            "app_info_failed": "Nepoda\u0159ilo se na\u010d\u00edst informace o aplikaci Hudebn\u00ed asistent.",
-            "app_install_failed": "Instalace aplikace Music Assistant se nezda\u0159ila.",
-            "app_start_failed": "Nepoda\u0159ilo se spustit aplikaci Music Assistant.",
-            "auth_error": "Chyba ov\u011b\u0159ov\u00e1n\u00ed, zkuste to znovu.",
-            "auth_failed": "Ov\u011b\u0159en\u00ed se nezda\u0159ilo, zkuste to znovu",
-            "cannot_connect": "Nepoda\u0159ilo se p\u0159ipojit",
-            "invalid_server_version": "Server Music Assistant nem\u00e1 spr\u00e1vnou verzi",
-            "no_url_available": "Nen\u00ed dostupn\u00e1 \u017e\u00e1dn\u00e1 URL. Informace o t\u00e9to chyb\u011b naleznete [v sekci n\u00e1pov\u011bdy]({docs_url})",
-            "unique_id_mismatch": "Zadan\u00e1 adresa URL pat\u0159\u00ed k jin\u00e9mu serveru Music Assistant.",
-            "unknown": "Neo\u010dek\u00e1van\u00e1 chyba"
+            "already_configured": "Zařízení je již nastaveno",
+            "already_in_progress": "Nastavení již probíhá. Před opětovným spuštěním dokončete stávající nastavení.",
+            "app_get_discovery_info_failed": "Nepodařilo se získat informace o zjišťování v aplikaci Music Assistant.",
+            "app_info_failed": "Nepodařilo se načíst informace o aplikaci Hudební asistent.",
+            "app_install_failed": "Instalace aplikace Music Assistant se nezdařila.",
+            "app_start_failed": "Nepodařilo se spustit aplikaci Music Assistant.",
+            "auth_error": "Chyba ověřování, zkuste to znovu.",
+            "auth_failed": "Ověření se nezdařilo, zkuste to znovu",
+            "cannot_connect": "Nepodařilo se připojit",
+            "invalid_server_version": "Server Music Assistant nemá správnou verzi",
+            "no_url_available": "Není dostupná žádná URL. Informace o této chybě naleznete [v sekci nápovědy]({docs_url})",
+            "unique_id_mismatch": "Zadaná adresa URL patří k jinému serveru Music Assistant.",
+            "unknown": "Neočekávaná chyba"
         },
         "error": {
-            "auth_failed": "Ov\u011b\u0159en\u00ed se nezda\u0159ilo, zkuste to znovu",
-            "cannot_connect": "Nepoda\u0159ilo se p\u0159ipojit",
-            "invalid_server_version": "Server Music Assistant nem\u00e1 spr\u00e1vnou verzi",
-            "unknown": "Neo\u010dek\u00e1van\u00e1 chyba"
+            "auth_failed": "Ověření se nezdařilo, zkuste to znovu",
+            "cannot_connect": "Nepodařilo se připojit",
+            "invalid_server_version": "Server Music Assistant nemá správnou verzi",
+            "unknown": "Neočekávaná chyba"
         },
         "progress": {
-            "install_app": "Po\u010dkejte na dokon\u010den\u00ed instalace aplikace Music Assistant. M\u016f\u017ee to trvat n\u011bkolik minut.",
-            "start_app": "Po\u010dkejte, ne\u017e se spust\u00ed aplikace Music Assistant. M\u016f\u017ee to trvat n\u011bkolik sekund."
+            "install_app": "Počkejte na dokončení instalace aplikace Music Assistant. Může to trvat několik minut.",
+            "start_app": "Počkejte, než se spustí aplikace Music Assistant. Může to trvat několik sekund."
         },
         "step": {
             "auth_manual": {
                 "data": {
-                    "token": "Dlouhodob\u00fd p\u0159\u00edstupov\u00fd token"
+                    "token": "Dlouhodobý přístupový token"
                 },
                 "data_description": {
-                    "token": "V nastaven\u00ed serveru Music Assistant si vytvo\u0159te dlouhodob\u00fd p\u0159\u00edstupov\u00fd token a vlo\u017ete ho sem."
+                    "token": "V nastavení serveru Music Assistant si vytvořte dlouhodobý přístupový token a vložte ho sem."
                 },
-                "title": "Zadejte dlouhodob\u00fd p\u0159\u00edstupov\u00fd token"
+                "title": "Zadejte dlouhodobý přístupový token"
             },
             "discovery_confirm": {
-                "description": "Chcete p\u0159idat server Music Assistant \"{url}\" do Home Assistanta?",
-                "title": "Zji\u0161t\u011bn\u00fd server Music Assistant"
+                "description": "Chcete přidat server Music Assistant \"{url}\" do Home Assistanta?",
+                "title": "Zjištěný server Music Assistant"
             },
             "hassio_confirm": {
-                "description": "Chcete p\u0159idat server Music Assistant do Home Assistanta?",
-                "title": "Zji\u0161t\u011bna aplikace Music Assistant"
+                "description": "Chcete přidat server Music Assistant do Home Assistanta?",
+                "title": "Zjištěna aplikace Music Assistant"
             },
             "install_app": {
-                "title": "Instalace aplikace byla zah\u00e1jena"
+                "title": "Instalace aplikace byla zahájena"
             },
             "manual": {
                 "data": {
@@ -56,21 +56,21 @@
             },
             "on_supervisor": {
                 "data": {
-                    "use_app": "Pou\u017e\u00edt ofici\u00e1ln\u00ed aplikaci Music Assistant"
+                    "use_app": "Použít oficiální aplikaci Music Assistant"
                 },
                 "data_description": {
-                    "use_app": "Home Assistant v p\u0159\u00edpad\u011b pot\u0159eby aplikaci nainstaluje a spust\u00ed za v\u00e1s."
+                    "use_app": "Home Assistant v případě potřeby aplikaci nainstaluje a spustí za vás."
                 },
-                "description": "Chcete pou\u017e\u00edvat ofici\u00e1ln\u00ed aplikaci Music Assistant?\n\nPokud ji\u017e pou\u017e\u00edv\u00e1te Music Assistant v jin\u00e9 aplikaci, ve vlastn\u00edm kontejneru, nativn\u011b atd., pak tuto volbu nevyb\u00edrejte.",
-                "title": "Vybrat zp\u016fsob p\u0159ipojen\u00ed"
+                "description": "Chcete používat oficiální aplikaci Music Assistant?\n\nPokud již používáte Music Assistant v jiné aplikaci, ve vlastním kontejneru, nativně atd., pak tuto volbu nevybírejte.",
+                "title": "Vybrat způsob připojení"
             },
             "onboarding": {
-                "description": "Otev\u0159ete aplikaci Music Assistant a dokon\u010dete jej\u00ed po\u010d\u00e1te\u010dn\u00ed nastaven\u00ed. Po dokon\u010den\u00ed nastaven\u00ed bude Home Assistant automaticky pokra\u010dovat.",
-                "title": "Dokon\u010dit nastaven\u00ed aplikace Music Assistant"
+                "description": "Otevřete aplikaci Music Assistant a dokončete její počáteční nastavení. Po dokončení nastavení bude Home Assistant automaticky pokračovat.",
+                "title": "Dokončit nastavení aplikace Music Assistant"
             },
             "reauth_confirm": {
-                "description": "Ov\u011b\u0159ovac\u00ed token pro server Music Assistant \"{url}\" ji\u017e nen\u00ed platn\u00fd. Chcete-li pokra\u010dovat v pou\u017e\u00edv\u00e1n\u00ed integrace, prove\u010fte op\u011btovn\u00e9 ov\u011b\u0159en\u00ed.",
-                "title": "Vy\u017eadov\u00e1no op\u011btovn\u00e9 ov\u011b\u0159en\u00ed"
+                "description": "Ověřovací token pro server Music Assistant \"{url}\" již není platný. Chcete-li pokračovat v používání integrace, proveďte opětovné ověření.",
+                "title": "Vyžadováno opětovné ověření"
             },
             "reconfigure": {
                 "data": {
@@ -81,14 +81,14 @@
                 }
             },
             "start_app": {
-                "title": "Spou\u0161t\u011bn\u00ed aplikace"
+                "title": "Spouštění aplikace"
             }
         }
     },
     "entity": {
         "button": {
             "favorite_now_playing": {
-                "name": "Obl\u00edben\u00e1 aktu\u00e1ln\u00ed skladba"
+                "name": "Oblíbená aktuální skladba"
             }
         },
         "media_player": {
@@ -96,57 +96,57 @@
                 "state_attributes": {
                     "sound_mode": {
                         "state": {
-                            "11ch_stereo": "11kan\u00e1lov\u00e9 stereo",
-                            "2ch_stereo": "2kan\u00e1lov\u00e9 stereo",
-                            "5ch_stereo": "5kan\u00e1lov\u00e9 stereo",
-                            "7ch_stereo": "7kan\u00e1lov\u00e9 stereo",
-                            "9ch_stereo": "9kan\u00e1lov\u00e9 stereo",
-                            "action_game": "Ak\u010dn\u00ed hra",
-                            "adventure": "Dobrodru\u017estv\u00ed",
-                            "all_ch_stereo": "V\u0161echny kan\u00e1ly stereo",
+                            "11ch_stereo": "11kanálové stereo",
+                            "2ch_stereo": "2kanálové stereo",
+                            "5ch_stereo": "5kanálové stereo",
+                            "7ch_stereo": "7kanálové stereo",
+                            "9ch_stereo": "9kanálové stereo",
+                            "action_game": "Akční hra",
+                            "adventure": "Dobrodružství",
+                            "all_ch_stereo": "Všechny kanály stereo",
                             "amsterdam": "Hala v Amsterdamu",
-                            "arena": "Ar\u00e9na",
-                            "bass_booster": "Zesilova\u010d bas\u016f",
-                            "bottom_line": "Se\u010dteno a podtr\u017eeno",
-                            "cellar_club": "Sklepn\u00ed klub",
+                            "arena": "Aréna",
+                            "bass_booster": "Zesilovač basů",
+                            "bottom_line": "Sečteno a podtrženo",
+                            "cellar_club": "Sklepní klub",
                             "chamber": "Komora",
-                            "concert": "\u017div\u00fd koncert",
+                            "concert": "Živý koncert",
                             "disco": "Disko",
                             "drama": "Drama",
-                            "enhanced": "Vylep\u0161en\u00e9",
+                            "enhanced": "Vylepšené",
                             "frankfurt": "Hala ve Frankfurtu",
                             "freiburg": "Kostel ve Freiburgu",
                             "game": "Hra",
-                            "jazz_club": "Jazzov\u00fd klub",
-                            "mono_movie": "Monofonn\u00ed film",
+                            "jazz_club": "Jazzový klub",
+                            "mono_movie": "Monofonní film",
                             "movie": "Film",
-                            "munich": "Hala v Mnichov\u011b",
-                            "munich_a": "Hala v Mnichov\u011b A",
-                            "munich_b": "Hala v Mnichov\u011b B",
+                            "munich": "Hala v Mnichově",
+                            "munich_a": "Hala v Mnichově A",
+                            "munich_b": "Hala v Mnichově B",
                             "music": "Hudba",
-                            "music_video": "Hudebn\u00ed video",
-                            "my_surround": "Moje okol\u00ed",
+                            "music_video": "Hudební video",
+                            "my_surround": "Moje okolí",
                             "off": "Vypnuto",
                             "pavilion": "Pavilon",
-                            "recital_opera": "Recit\u00e1l/Opera",
+                            "recital_opera": "Recitál/Opera",
                             "roleplaying_game": "Hra na hrdiny",
                             "roxy_theatre": "Divadlo Roxy",
                             "royaumont": "Kostel v Royaumontu",
                             "sci-fi": "Sci-fi",
-                            "spectacle": "Pod\u00edvan\u00e1",
+                            "spectacle": "Podívaná",
                             "sports": "Sporty",
-                            "standard": "Standardn\u00ed",
+                            "standard": "Standardní",
                             "stereo": "Stereo",
-                            "straight": "P\u0159\u00edm\u00e9",
+                            "straight": "Přímé",
                             "stuttgart": "Hala ve Stuttgartu",
-                            "surr_decoder": "Dekod\u00e9r prostorov\u00e9ho zvuku",
+                            "surr_decoder": "Dekodér prostorového zvuku",
                             "talk_show": "Talkshow",
-                            "target": "C\u00edl",
+                            "target": "Cíl",
                             "tokyo": "Kostel v Tokiu",
                             "tv_program": "TV program",
                             "usa_a": "Hala v USA A",
                             "usa_b": "Hall v USA B",
-                            "vienna": "Hala ve V\u00eddni",
+                            "vienna": "Hala ve Vídni",
                             "village_gate": "Village Gate",
                             "village_vanguard": "Village Vanguard",
                             "warehouse_loft": "Loft ve skladu"
@@ -156,76 +156,91 @@
             }
         },
         "number": {
+            "audio_delay": {
+                "name": "Zpoždění zvuku"
+            },
+            "balance": {
+                "name": "Vyvážení"
+            },
             "bass": {
                 "name": "Basy"
             },
             "dialogue_level": {
-                "name": "\u00darove\u0148 dialogu"
+                "name": "Úroveň dialogu"
             },
             "dialogue_lift": {
-                "name": "Pozvednut\u00ed dialogu"
+                "name": "Pozvednutí dialogu"
             },
             "dts_dialogue_control": {
-                "name": "Ovl\u00e1d\u00e1n\u00ed dialog\u016f DTS"
+                "name": "Ovládání dialogů DTS"
             },
             "equalizer_high": {
-                "name": "Ekvaliz\u00e9r - vysok\u00e9"
+                "name": "Ekvalizér - vysoké"
             },
             "equalizer_low": {
-                "name": "Ekvaliz\u00e9r - n\u00edzk\u00e9"
+                "name": "Ekvalizér - nízké"
             },
             "equalizer_mid": {
-                "name": "Ekvaliz\u00e9r - st\u0159edn\u00ed"
+                "name": "Ekvalizér - střední"
+            },
+            "music_surround_level": {
+                "name": "Úroveň prostorového zvuku (hudba)"
+            },
+            "sub_crossover": {
+                "name": "Výhybka subwooferu"
             },
             "subwoofer_volume": {
                 "name": "Hlasitost subwooferu"
             },
+            "surround_level": {
+                "name": "Úroveň prostorového zvuku (TV)"
+            },
             "treble": {
-                "name": "V\u00fd\u0161ky"
+                "name": "Výšky"
             }
         },
         "select": {
             "dimmer": {
-                "name": "Stm\u00edva\u010d",
+                "name": "Stmívač",
                 "state": {
                     "auto": "Automaticky"
                 }
             },
             "equalizer_mode": {
-                "name": "Re\u017eim ekvaliz\u00e9ru",
+                "name": "Režim ekvalizéru",
                 "state": {
                     "auto": "Automaticky",
-                    "bypass": "Obejit\u00ed",
-                    "manual": "Ru\u010dn\u011b"
+                    "bypass": "Obejití",
+                    "manual": "Ručně"
                 }
             },
             "link_audio_delay": {
-                "name": "Zpo\u017ed\u011bn\u00ed zvuku propojen\u00ed",
+                "name": "Zpoždění zvuku propojení",
                 "state": {
                     "audio_sync": "Synchronizace zvuku",
                     "audio_sync_off": "Synchronizace zvuku vypnuta",
                     "audio_sync_on": "Synchronizace zvuku zapnuta",
-                    "balanced": "Vyv\u00e1\u017een\u00e9",
-                    "lip_sync": "Synchronizace rt\u016f"
+                    "balanced": "Vyvážené",
+                    "lip_sync": "Synchronizace rtů"
                 }
             },
             "link_audio_quality": {
-                "name": "Kvalita zvuku propojen\u00ed",
+                "name": "Kvalita zvuku propojení",
                 "state": {
-                    "compressed": "Komprimovan\u00fd",
-                    "uncompressed": "Nekomprimovan\u00fd"
+                    "compressed": "Komprimovaný",
+                    "uncompressed": "Nekomprimovaný"
                 }
             },
             "link_control": {
-                "name": "Ovl\u00e1d\u00e1n\u00ed propojen\u00ed",
+                "name": "Ovládání propojení",
                 "state": {
                     "speed": "Rychlost",
                     "stability": "Stabilita",
-                    "standard": "Standardn\u00ed"
+                    "standard": "Standardní"
                 }
             },
             "sleep": {
-                "name": "\u010casova\u010d sp\u00e1nku",
+                "name": "Časovač spánku",
                 "state": {
                     "0": "Vypnuto",
                     "120": "120 minut",
@@ -235,7 +250,7 @@
                 }
             },
             "surround_decoder_type": {
-                "name": "Typ dekod\u00e9ru Surround",
+                "name": "Typ dekodéru Surround",
                 "state": {
                     "auto": "Automaticky",
                     "dolby_pl": "Dolby ProLogic",
@@ -246,27 +261,27 @@
                     "dts_neo6_cinema": "DTS Neo:6 - Kino",
                     "dts_neo6_music": "DTS Neo:6 - Hudba",
                     "dts_neural_x": "DTS Neural:X",
-                    "toggle": "P\u0159epnout"
+                    "toggle": "Přepnout"
                 }
             },
             "tone_control_mode": {
-                "name": "Re\u017eim ovl\u00e1d\u00e1n\u00ed t\u00f3n\u016f",
+                "name": "Režim ovládání tónů",
                 "state": {
                     "auto": "Automaticky",
-                    "bypass": "Obejit\u00ed",
-                    "manual": "Ru\u010dn\u011b"
+                    "bypass": "Obejití",
+                    "manual": "Ručně"
                 }
             }
         },
         "switch": {
             "adaptive_drc": {
-                "name": "Adaptivn\u00ed DRC"
+                "name": "Adaptivní DRC"
             },
             "bass_extension": {
-                "name": "Roz\u0161\u00ed\u0159it basy"
+                "name": "Rozšířit basy"
             },
             "clear_voice": {
-                "name": "Jasn\u00fd hlas"
+                "name": "Jasný hlas"
             },
             "enhancer": {
                 "name": "Enhancer"
@@ -274,11 +289,29 @@
             "extra_bass": {
                 "name": "Extra basy"
             },
+            "ir_repeater": {
+                "name": "IR opakovač"
+            },
+            "ir_signal_light": {
+                "name": "IR signální světlo"
+            },
+            "loudness": {
+                "name": "Hlasitost"
+            },
+            "night_mode": {
+                "name": "Noční režim"
+            },
             "party_mode": {
-                "name": "P\u00e1rty re\u017eim"
+                "name": "Párty režim"
             },
             "pure_direct": {
-                "name": "\u010cist\u011b p\u0159\u00edm\u00e9"
+                "name": "Čistě přímé"
+            },
+            "queue_autoplay": {
+                "name": "Automatické přehrávání"
+            },
+            "queue_crossfade": {
+                "name": "Prolínání"
             },
             "speaker_a": {
                 "name": "Reproduktor A"
@@ -286,52 +319,82 @@
             "speaker_b": {
                 "name": "Reproduktor B"
             },
+            "speech_enhancement": {
+                "name": "Vylepšení řeči"
+            },
+            "status_light": {
+                "name": "Stavové světlo"
+            },
+            "sub_enabled": {
+                "name": "Subwoofer"
+            },
             "surround_3d": {
-                "name": "Prostorov\u00fd 3D zvuk"
+                "name": "Prostorový 3D zvuk"
+            },
+            "surround_enabled": {
+                "name": "Prostorové reproduktory"
+            },
+            "surround_mode": {
+                "name": "Prostorový zvuk v plném rozsahu pro poslech hudby"
+            },
+            "touch_controls": {
+                "name": "Dotykové ovládání"
+            },
+            "trueplay": {
+                "name": "Trueplay"
             }
         },
         "text": {
             "network_name": {
-                "name": "N\u00e1zev s\u00edt\u011b"
+                "name": "Název sítě"
             }
         }
     },
     "exceptions": {
         "app_not_running": {
-            "message": "Aplikace {app} je\u0161t\u011b nen\u00ed spu\u0161t\u011bna."
+            "message": "Aplikace {app} ještě není spuštěna."
         },
         "dashboard_display_not_available": {
-            "message": "Displej {display} nen\u00ed dostupn\u00fd."
+            "message": "Displej {display} není dostupný."
         },
         "dashboard_invalid_media_type": {
-            "message": "Displej ovl\u00e1dac\u00edho panelu p\u0159ij\u00edm\u00e1 jen typ medi\u00e1ln\u00edho obsahu {expected}, dostal {media_type}."
+            "message": "Displej ovládacího panelu přijímá jen typ mediálního obsahu {expected}, dostal {media_type}."
         },
         "dashboard_media_not_found": {
-            "message": "M\u00e9dia {media_content_id} nebyla nalezena."
+            "message": "Média {media_content_id} nebyla nalezena."
         },
         "dashboard_now_playing_requires_player": {
-            "message": "Ovl\u00e1dac\u00ed panel {dashboard} vy\u017eaduje p\u0159ehr\u00e1va\u010d, o\u010dek\u00e1v\u00e1 se {expected}."
+            "message": "Ovládací panel {dashboard} vyžaduje přehrávač, očekává se {expected}."
         },
         "dashboard_player_not_available": {
-            "message": "P\u0159ehr\u00e1va\u010d {player_id} nen\u00ed zn\u00e1m\u00fd nebo nen\u00ed propojen s Home Assistantem."
+            "message": "Přehrávač {player_id} není známý nebo není propojen s Home Assistantem."
         },
         "dashboard_type_not_supported": {
-            "message": "Displej {display} nepodporuje ovl\u00e1dac\u00ed panel {dashboard}, o\u010dek\u00e1val se jeden z: {valid_ids}."
+            "message": "Displej {display} nepodporuje ovládací panel {dashboard}, očekával se jeden z: {valid_ids}."
         },
         "dashboard_unknown_type": {
-            "message": "Ovl\u00e1dac\u00ed panel {dashboard} je nezn\u00e1m\u00fd, o\u010dek\u00e1val se jeden z: {valid_ids}."
+            "message": "Ovládací panel {dashboard} je neznámý, očekával se jeden z: {valid_ids}."
         },
         "invalid_username": {
-            "message": "U\u017eivatelsk\u00e9 jm\u00e9no {username} na serveru Music Assistanta neexistuje."
+            "message": "Uživatelské jméno {username} na serveru Music Assistanta neexistuje."
+        },
+        "no_active_queue": {
+            "message": "Přehrávač nepřehrává z fronty Music Assistanta."
+        },
+        "offset_needs_limit": {
+            "message": "Posun vyžaduje limit větší než 0."
+        },
+        "server_too_old": {
+            "message": "Tato akce vyžaduje novější verzi serveru Music Assistant."
         },
         "tts_entity_not_available": {
-            "message": "Entita pro p\u0159evod textu na \u0159e\u010d {entity_id} nen\u00ed k dispozici."
+            "message": "Entita pro převod textu na řeč {entity_id} není k dispozici."
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "Zkontroluje, zda jsou dostupn\u00e9 aktualizace pro server Music Assistant a/nebo integraci.",
-            "title": "Server Music Assistant nen\u00ed spr\u00e1vn\u00e1 verze"
+            "description": "Zkontroluje, zda jsou dostupné aktualizace pro server Music Assistant a/nebo integraci.",
+            "title": "Server Music Assistant není správná verze"
         }
     },
     "selector": {
@@ -341,233 +404,251 @@
                 "compilation": "Kompilace",
                 "ep": "EP",
                 "single": "Single",
-                "unknown": "Nezn\u00e1m\u00e9"
+                "unknown": "Neznámé"
             }
         },
         "enqueue": {
             "options": {
-                "add": "P\u0159idat do fronty",
-                "next": "P\u0159ehr\u00e1t dal\u0161\u00ed",
-                "play": "P\u0159ehr\u00e1t",
-                "replace": "P\u0159ehr\u00e1t nyn\u00ed a vymazat frontu",
-                "replace_next": "P\u0159ehr\u00e1t nyn\u00ed a vymazat frontu"
+                "add": "Přidat do fronty",
+                "next": "Přehrát další",
+                "play": "Přehrát",
+                "replace": "Přehrát nyní a vymazat frontu",
+                "replace_next": "Přehrát nyní a vymazat frontu"
             }
         },
         "media_type": {
             "options": {
                 "album": "Album",
-                "artist": "Um\u011blec",
+                "artist": "Umělec",
                 "audiobook": "Audiokniha",
-                "folder": "Slo\u017eka",
+                "folder": "Složka",
                 "playlist": "Playlist",
                 "podcast": "Podcast",
-                "radio": "R\u00e1dio",
+                "radio": "Rádio",
                 "track": "Stopa"
             }
         },
         "order_by": {
             "options": {
-                "artist_name": "Jm\u00e9no um\u011blce",
-                "artist_name_desc": "Jm\u00e9no um\u011blce (sestupn\u011b)",
-                "last_played": "Naposledy hr\u00e1no",
-                "last_played_desc": "Naposledy hr\u00e1no (sestupn\u011b)",
-                "name": "N\u00e1zev",
-                "name_desc": "N\u00e1zev (sestupn\u011b)",
-                "play_count": "Po\u010det p\u0159ehr\u00e1n\u00ed",
-                "play_count_desc": "Po\u010det p\u0159ehr\u00e1n\u00ed (sestupn\u011b)",
+                "artist_name": "Jméno umělce",
+                "artist_name_desc": "Jméno umělce (sestupně)",
+                "last_played": "Naposledy hráno",
+                "last_played_desc": "Naposledy hráno (sestupně)",
+                "name": "Název",
+                "name_desc": "Název (sestupně)",
+                "play_count": "Počet přehrání",
+                "play_count_desc": "Počet přehrání (sestupně)",
                 "position": "Pozice",
-                "position_desc": "Pozice (sestupn\u011b)",
-                "random": "N\u00e1hodn\u011b",
-                "random_play_count": "N\u00e1hodn\u00e9 + Nejm\u00e9n\u011b hran\u00e9",
-                "sort_name": "\u0158adit n\u00e1zev",
-                "sort_name_desc": "\u0158adit n\u00e1zev (sestupn\u011b)",
-                "timestamp_added": "P\u0159id\u00e1no",
-                "timestamp_added_desc": "P\u0159id\u00e1no (sestupn\u011b)",
+                "position_desc": "Pozice (sestupně)",
+                "random": "Náhodně",
+                "random_play_count": "Náhodné + Nejméně hrané",
+                "sort_name": "Řadit název",
+                "sort_name_desc": "Řadit název (sestupně)",
+                "timestamp_added": "Přidáno",
+                "timestamp_added_desc": "Přidáno (sestupně)",
                 "year": "Rok",
-                "year_desc": "Rok (sestupn\u011b)"
+                "year_desc": "Rok (sestupně)"
             }
         }
     },
     "services": {
         "get_library": {
-            "description": "Z\u00edsk\u00e1 polo\u017eky z knihovny Music Assistant.",
+            "description": "Získá položky z knihovny Music Assistant.",
             "fields": {
                 "album_artists_only": {
-                    "description": "P\u0159i v\u00fdpisu polo\u017eek knihovny um\u011blc\u016f vracet jen um\u011blce alba.",
-                    "name": "Povolit filtr interpret\u016f alb (jen pro knihovnu um\u011blc\u016f)"
+                    "description": "Při výpisu položek knihovny umělců vracet jen umělce alba.",
+                    "name": "Povolit filtr interpretů alb (jen pro knihovnu umělců)"
                 },
                 "album_type": {
                     "description": "Filtrujte alba podle typu.",
                     "name": "Filtr typu alba (jen knihovna alb)"
                 },
                 "config_entry_id": {
-                    "description": "Vyberte instanci Music Assistanta, ve kter\u00e9 chcete prov\u00e9st vyhled\u00e1v\u00e1n\u00ed.",
+                    "description": "Vyberte instanci Music Assistanta, ve které chcete provést vyhledávání.",
                     "name": "Instance Music Assistanta"
                 },
                 "favorite": {
-                    "description": "Filtrovat podle stavu obl\u00edben\u00fdch. Povolte, pokud chcete zobrazit jen polo\u017eky, kter\u00e9 se v\u00e1m l\u00edb\u00ed, zaka\u017ete, pokud chcete zobrazit jen polo\u017eky, kter\u00e9 se v\u00e1m nel\u00edb\u00ed, nebo pole ponechte nevypln\u011bn\u00e9, pokud chcete zobrazit v\u0161echny polo\u017eky.",
-                    "name": "Obl\u00edben\u00fd stav"
+                    "description": "Filtrovat podle stavu oblíbených. Povolte, pokud chcete zobrazit jen položky, které se vám líbí, zakažte, pokud chcete zobrazit jen položky, které se vám nelíbí, nebo pole ponechte nevyplněné, pokud chcete zobrazit všechny položky.",
+                    "name": "Oblíbený stav"
                 },
                 "limit": {
-                    "description": "Maxim\u00e1ln\u00ed po\u010det polo\u017eek k vr\u00e1cen\u00ed.",
+                    "description": "Maximální počet položek k vrácení.",
                     "name": "Limit"
                 },
                 "media_type": {
-                    "description": "Typ m\u00e9dia, pro kter\u00fd se maj\u00ed po\u017eadovat podrobnosti.",
-                    "name": "Typ m\u00e9dia"
+                    "description": "Typ média, pro který se mají požadovat podrobnosti.",
+                    "name": "Typ média"
                 },
                 "offset": {
-                    "description": "Posun pro za\u010d\u00e1tek seznamu.",
+                    "description": "Posun pro začátek seznamu.",
                     "name": "Posun"
                 },
                 "order_by": {
-                    "description": "Se\u0159ad\u00ed seznam podle tohoto pole.",
-                    "name": "Se\u0159adit podle"
+                    "description": "Seřadí seznam podle tohoto pole.",
+                    "name": "Seřadit podle"
                 },
                 "search": {
-                    "description": "Voliteln\u00fd vyhled\u00e1vac\u00ed \u0159et\u011bzec pro prohled\u00e1v\u00e1n\u00ed t\u00e9to knihovny.",
+                    "description": "Volitelný vyhledávací řetězec pro prohledávání této knihovny.",
                     "name": "Hledat"
                 },
                 "username": {
-                    "description": "U\u017eivatelsk\u00e9 jm\u00e9no pro Music Assistant pou\u017eit\u00e9 pro tento po\u017eadavek. Zad\u00e1n\u00edm u\u017eivatelsk\u00e9ho jm\u00e9na budou respektov\u00e1ny filtry poskytovatel\u016f nastaven\u00e9 u\u017eivatelem.",
-                    "name": "U\u017eivatelsk\u00e9 jm\u00e9no"
+                    "description": "Uživatelské jméno pro Music Assistant použité pro tento požadavek. Zadáním uživatelského jména budou respektovány filtry poskytovatelů nastavené uživatelem.",
+                    "name": "Uživatelské jméno"
                 }
             },
-            "name": "Z\u00edskat polo\u017eky knihovny",
+            "name": "Získat položky knihovny",
             "sections": {
                 "pagination": {
-                    "name": "Str\u00e1nkov\u00e1n\u00ed"
+                    "name": "Stránkování"
                 }
             }
         },
         "get_queue": {
-            "description": "Z\u00edsk\u00e1 podrobnosti o aktu\u00e1ln\u011b aktivn\u00ed front\u011b p\u0159ehr\u00e1va\u010de Music Assistanta.",
-            "name": "Z\u00edskat podrobnosti playerQueue"
+            "description": "Načte podrobnosti a položky aktuálně aktivní fronty přehrávače Music Assistant.",
+            "fields": {
+                "limit": {
+                    "description": "Maximální počet položek fronty, které se mají vrátit. Ponechte hodnotu 0, pokud chcete vrátit jen podrobnosti o frontě.",
+                    "name": "Limit"
+                },
+                "offset": {
+                    "description": "Počet položek fronty, které mají být přeskočeny. Vyžaduje limit.",
+                    "name": "Posun"
+                },
+                "username": {
+                    "description": "Uživatelské jméno služby Music Assistant použité k vyžádání položek fronty. Požadavek selže, pokud tento uživatel nemá přístup k přehrávači. Výchozím účtem je uživatel služby Music Assistant propojený s uživatelem Home Assistanta, který požadavek zadává. Pokud neexistuje žádný propojený uživatel, požadavek se spustí jako výchozí účet.",
+                    "name": "Uživatelské jméno"
+                }
+            },
+            "name": "Získat podrobnosti playerQueue"
         },
         "play_announcement": {
-            "description": "P\u0159ehraje ozn\u00e1men\u00ed na p\u0159ehr\u00e1va\u010di Music Assistant s jemn\u011bj\u0161\u00edmi volbami ovl\u00e1d\u00e1n\u00ed.",
+            "description": "Přehraje oznámení na přehrávači Music Assistant s jemnějšími volbami ovládání.",
             "fields": {
                 "announce_volume": {
-                    "description": "Pro ozn\u00e1men\u00ed pou\u017eije vynucenou \u00farove\u0148 hlasitosti. Vynechejte pro pou\u017eit\u00ed v\u00fdchoz\u00edho p\u0159ehr\u00e1va\u010de.",
-                    "name": "Hlasitost ozn\u00e1men\u00ed"
+                    "description": "Pro oznámení použije vynucenou úroveň hlasitosti. Vynechejte pro použití výchozího přehrávače.",
+                    "name": "Hlasitost oznámení"
                 },
                 "message": {
-                    "description": "Text k ozn\u00e1men\u00ed, namluven\u00fd vybranou entitou p\u0159evodu textu na \u0159e\u010d. Zadejte bu\u010f zpr\u00e1vu, nebo URL.",
-                    "name": "Zpr\u00e1va"
+                    "description": "Text k oznámení, namluvený vybranou entitou převodu textu na řeč. Zadejte buď zprávu, nebo URL.",
+                    "name": "Zpráva"
                 },
                 "pre_announce_url": {
-                    "description": "URL adresa zvuku p\u0159edb\u011b\u017en\u00e9ho ozn\u00e1men\u00ed.",
-                    "name": "URL adresa pro p\u0159edb\u011b\u017en\u00e9 ozn\u00e1men\u00ed"
+                    "description": "URL adresa zvuku předběžného oznámení.",
+                    "name": "URL adresa pro předběžné oznámení"
                 },
                 "tts_entity_id": {
-                    "description": "Entita p\u0159evodu textu na \u0159e\u010d, kter\u00e1 zpr\u00e1vu p\u0159e\u010dte. Povinn\u00e9 p\u0159i odes\u00edl\u00e1n\u00ed zpr\u00e1vy.",
-                    "name": "Entita p\u0159evodu textu na \u0159e\u010d"
+                    "description": "Entita převodu textu na řeč, která zprávu přečte. Povinné při odesílání zprávy.",
+                    "name": "Entita převodu textu na řeč"
                 },
                 "url": {
-                    "description": "URL adresa zvuku ozn\u00e1men\u00ed. Zadejte bu\u010f zpr\u00e1vu, nebo URL adresu.",
+                    "description": "URL adresa zvuku oznámení. Zadejte buď zprávu, nebo URL adresu.",
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "Pro ozn\u00e1men\u00ed pou\u017eijte zvuk p\u0159ed ozn\u00e1men\u00edm. Vynechejte pro pou\u017eit\u00ed v\u00fdchoz\u00edho nastaven\u00ed p\u0159ehr\u00e1va\u010de.",
-                    "name": "Pou\u017e\u00edt p\u0159edb\u011b\u017en\u00e9 ozn\u00e1men\u00ed"
+                    "description": "Pro oznámení použijte zvuk před oznámením. Vynechejte pro použití výchozího nastavení přehrávače.",
+                    "name": "Použít předběžné oznámení"
                 }
             },
-            "name": "P\u0159ehr\u00e1t ozn\u00e1men\u00ed"
+            "name": "Přehrát oznámení"
         },
         "play_media": {
-            "description": "P\u0159ehraje m\u00e9dia na p\u0159ehr\u00e1va\u010di Music Assistant s jemn\u011bj\u0161\u00edmi volbami ovl\u00e1d\u00e1n\u00ed.",
+            "description": "Přehraje média na přehrávači Music Assistant s jemnějšími volbami ovládání.",
             "fields": {
                 "album": {
-                    "description": "P\u0159i zad\u00e1v\u00e1n\u00ed skladby podle n\u00e1zvu v poli ID m\u00e9dia m\u016f\u017eete voliteln\u011b omezit v\u00fdsledky podle tohoto n\u00e1zvu alba.",
-                    "name": "N\u00e1zev alba"
+                    "description": "Při zadávání skladby podle názvu v poli ID média můžete volitelně omezit výsledky podle tohoto názvu alba.",
+                    "name": "Název alba"
                 },
                 "artist": {
-                    "description": "P\u0159i zad\u00e1v\u00e1n\u00ed skladby nebo alba podle n\u00e1zvu v poli ID m\u00e9dia m\u016f\u017eete voliteln\u011b omezit v\u00fdsledky podle tohoto jm\u00e9na um\u011blce.",
-                    "name": "Jm\u00e9no um\u011blce"
+                    "description": "Při zadávání skladby nebo alba podle názvu v poli ID média můžete volitelně omezit výsledky podle tohoto jména umělce.",
+                    "name": "Jméno umělce"
                 },
                 "enqueue": {
-                    "description": "Zda m\u00e1 b\u00fdt obsah p\u0159ehr\u00e1n nyn\u00ed nebo p\u0159id\u00e1n do fronty.",
-                    "name": "Za\u0159adit do fronty"
+                    "description": "Zda má být obsah přehrán nyní nebo přidán do fronty.",
+                    "name": "Zařadit do fronty"
                 },
                 "media_id": {
-                    "description": "URI nebo n\u00e1zev polo\u017eky, kterou chcete p\u0159ehr\u00e1t. Pokud chcete p\u0159ehr\u00e1t/za\u0159adit v\u00edce polo\u017eek, zadejte seznam.",
-                    "name": "ID m\u00e9di\u00ed"
+                    "description": "URI nebo název položky, kterou chcete přehrát. Pokud chcete přehrát/zařadit více položek, zadejte seznam.",
+                    "name": "ID médií"
                 },
                 "media_type": {
-                    "description": "Typ obsahu, kter\u00fd se m\u00e1 p\u0159ehr\u00e1t. Nap\u0159\u00edklad um\u011blec, album, skladba nebo seznam skladeb. V p\u0159\u00edpad\u011b vynech\u00e1n\u00ed se ur\u010d\u00ed automaticky.",
-                    "name": "Typ m\u00e9dia"
+                    "description": "Typ obsahu, který se má přehrát. Například umělec, album, skladba nebo seznam skladeb. V případě vynechání se určí automaticky.",
+                    "name": "Typ média"
                 },
                 "radio_mode": {
-                    "description": "Povol\u00ed re\u017eim r\u00e1dia, aby se na z\u00e1klad\u011b v\u00fdb\u011bru automaticky vygeneroval seznam skladeb.",
-                    "name": "Povolit re\u017eim r\u00e1dia"
+                    "description": "Povolí režim rádia, aby se na základě výběru automaticky vygeneroval seznam skladeb.",
+                    "name": "Povolit režim rádia"
+                },
+                "shuffle": {
+                    "description": "Zda se má obsah přehrávat v náhodném pořadí. Platí jen v případě, že se obsah začne přehrávat ihned. Pokud se toto políčko vynechá, určí se nastavení náhodného přehrávání fronty a typ obsahu.",
+                    "name": "Míchat"
                 },
                 "start_item": {
-                    "description": "Polo\u017eka, od kter\u00e9 se m\u00e1 spustit p\u0159ehr\u00e1v\u00e1n\u00ed, nam\u00edsto prvn\u00ed. Pro p\u0159ehr\u00e1n\u00ed podcastu od jeho nejnov\u011bj\u0161\u00edho d\u00edlu pou\u017eijte atribut \"latest\" nebo zadejte URI, ID nebo \u010d\u00e1st n\u00e1zvu (alespo\u0148 3 znaky) stopy nebo d\u00edlu, od kter\u00e9 se m\u00e1 za\u010d\u00edt p\u0159ehr\u00e1vat.",
-                    "name": "Po\u010d\u00e1te\u010dn\u00ed polo\u017eka"
+                    "description": "Položka, od které se má spustit přehrávání, namísto první. Pro přehrání podcastu od jeho nejnovějšího dílu použijte atribut \"latest\" nebo zadejte URI, ID nebo část názvu (alespoň 3 znaky) stopy nebo dílu, od které se má začít přehrávat.",
+                    "name": "Počáteční položka"
                 },
                 "username": {
-                    "description": "U\u017eivatelsk\u00e9 jm\u00e9no slu\u017eby Music Assistant pou\u017eit\u00e9 pro po\u017eadavek na p\u0159ehr\u00e1n\u00ed m\u00e9di\u00ed. Toto jm\u00e9no ovliv\u0148uje polo\u017eku v protokolu p\u0159ehr\u00e1v\u00e1n\u00ed a zohled\u0148uje filtry poskytovatel\u016f u\u017eivatele. V\u00fdchoz\u00ed nastaven\u00ed je u\u017eivatel slu\u017eby Music Assistant propojen\u00fd s u\u017eivatelem Home Assistanta, kter\u00fd po\u017eadavek zad\u00e1v\u00e1. Pokud neexistuje \u017e\u00e1dn\u00fd propojen\u00fd u\u017eivatel, po\u017eadavek se spust\u00ed jako v\u00fdchoz\u00ed \u00fa\u010det.",
-                    "name": "U\u017eivatelsk\u00e9 jm\u00e9no"
+                    "description": "Uživatelské jméno služby Music Assistant použité pro požadavek na přehrání médií. Toto jméno ovlivňuje položku v protokolu přehrávání a zohledňuje filtry poskytovatelů uživatele. Výchozí nastavení je uživatel služby Music Assistant propojený s uživatelem Home Assistanta, který požadavek zadává. Pokud neexistuje žádný propojený uživatel, požadavek se spustí jako výchozí účet.",
+                    "name": "Uživatelské jméno"
                 }
             },
-            "name": "P\u0159ehr\u00e1t m\u00e9dia"
+            "name": "Přehrát média"
         },
         "search": {
-            "description": "Provede glob\u00e1ln\u00ed vyhled\u00e1v\u00e1n\u00ed v knihovn\u011b Music Assistanta a u v\u0161ech poskytovatel\u016f.",
+            "description": "Provede globální vyhledávání v knihovně Music Assistanta a u všech poskytovatelů.",
             "fields": {
                 "album": {
-                    "description": "P\u0159i zad\u00e1v\u00e1n\u00ed n\u00e1zvu skladby do pole n\u00e1zvu m\u016f\u017eete voliteln\u011b omezit v\u00fdsledky podle tohoto n\u00e1zvu alba.",
-                    "name": "N\u00e1zev alba"
+                    "description": "Při zadávání názvu skladby do pole názvu můžete volitelně omezit výsledky podle tohoto názvu alba.",
+                    "name": "Název alba"
                 },
                 "artist": {
-                    "description": "P\u0159i zad\u00e1v\u00e1n\u00ed n\u00e1zvu skladby nebo alba do pole n\u00e1zvu m\u016f\u017eete voliteln\u011b omezit v\u00fdsledky podle tohoto jm\u00e9na interpreta.",
-                    "name": "Jm\u00e9no um\u011blce"
+                    "description": "Při zadávání názvu skladby nebo alba do pole názvu můžete volitelně omezit výsledky podle tohoto jména interpreta.",
+                    "name": "Jméno umělce"
                 },
                 "config_entry_id": {
-                    "description": "Vyberte instanci Music Assistanta, ve kter\u00e9 chcete prov\u00e9st vyhled\u00e1v\u00e1n\u00ed.",
+                    "description": "Vyberte instanci Music Assistanta, ve které chcete provést vyhledávání.",
                     "name": "Instance Music Assistanta"
                 },
                 "library_only": {
-                    "description": "Zahrnout jen v\u00fdsledky, kter\u00e9 jsou v knihovn\u011b.",
-                    "name": "Jen polo\u017eky knihovny"
+                    "description": "Zahrnout jen výsledky, které jsou v knihovně.",
+                    "name": "Jen položky knihovny"
                 },
                 "limit": {
-                    "description": "Maxim\u00e1ln\u00ed po\u010det polo\u017eek k vr\u00e1cen\u00ed (na typ m\u00e9dia).",
+                    "description": "Maximální počet položek k vrácení (na typ média).",
                     "name": "Limit"
                 },
                 "media_type": {
-                    "description": "Typ obsahu k vyhled\u00e1v\u00e1n\u00ed. Nap\u0159\u00edklad um\u011blec, album, skladba, r\u00e1dio nebo playlist. V\u0161echny typy, pokud jsou vynech\u00e1ny.",
-                    "name": "Typy m\u00e9di\u00ed"
+                    "description": "Typ obsahu k vyhledávání. Například umělec, album, skladba, rádio nebo playlist. Všechny typy, pokud jsou vynechány.",
+                    "name": "Typy médií"
                 },
                 "name": {
-                    "description": "N\u00e1zev/Titul, kter\u00fd chcete vyhledat.",
-                    "name": "Hledat n\u00e1zev"
+                    "description": "Název/Titul, který chcete vyhledat.",
+                    "name": "Hledat název"
                 },
                 "username": {
-                    "description": "U\u017eivatelsk\u00e9 jm\u00e9no slu\u017eby Music Assistant pou\u017eit\u00e9 pro vyhled\u00e1v\u00e1n\u00ed. Vyhled\u00e1v\u00e1n\u00ed respektuje nastaven\u00e9 filtry poskytovatel\u016f u\u017eivatele. V\u00fdchoz\u00edm \u00fa\u010dtem je u\u017eivatel slu\u017eby Music Assistant propojen\u00fd s u\u017eivatelem Home Assistanta, kter\u00fd po\u017eadavek zad\u00e1v\u00e1. Pokud neexistuje \u017e\u00e1dn\u00fd propojen\u00fd u\u017eivatel, po\u017eadavek se spust\u00ed jako v\u00fdchoz\u00ed \u00fa\u010det.",
-                    "name": "U\u017eivatelsk\u00e9 jm\u00e9no"
+                    "description": "Uživatelské jméno služby Music Assistant použité pro vyhledávání. Vyhledávání respektuje nastavené filtry poskytovatelů uživatele. Výchozím účtem je uživatel služby Music Assistant propojený s uživatelem Home Assistanta, který požadavek zadává. Pokud neexistuje žádný propojený uživatel, požadavek se spustí jako výchozí účet.",
+                    "name": "Uživatelské jméno"
                 }
             },
             "name": "Hledat v Music Assistantovi",
             "sections": {
                 "search_options": {
-                    "name": "Volby hled\u00e1n\u00ed"
+                    "name": "Volby hledání"
                 }
             }
         },
         "transfer_queue": {
-            "description": "P\u0159enese frontu p\u0159ehr\u00e1va\u010de do jin\u00e9ho p\u0159ehr\u00e1va\u010de.",
+            "description": "Přenese frontu zdrojového přehrávače do cílového přehrávače.",
             "fields": {
                 "auto_play": {
-                    "description": "Za\u010dne p\u0159ehr\u00e1t frontu na c\u00edlov\u00e9m p\u0159ehr\u00e1va\u010di. Vynechejte pro pou\u017eit\u00ed v\u00fdchoz\u00edho chov\u00e1n\u00ed.",
-                    "name": "Automatick\u00e9 p\u0159ehr\u00e1v\u00e1n\u00ed"
+                    "description": "Začne přehrát frontu na cílovém přehrávači. Vynechejte pro použití výchozího chování.",
+                    "name": "Automatické přehrávání"
                 },
                 "source_player": {
-                    "description": "Zdrojov\u00fd p\u0159ehr\u00e1va\u010d m\u00e9di\u00ed s frontou, kterou chcete p\u0159en\u00e9st. P\u0159i vynech\u00e1n\u00ed bude pou\u017eit prvn\u00ed hraj\u00edc\u00ed p\u0159ehr\u00e1va\u010d.",
-                    "name": "Zdrojov\u00fd p\u0159ehr\u00e1va\u010d m\u00e9di\u00ed"
+                    "description": "Zdrojový přehrávač médií s frontou, kterou chcete přenést. Při vynechání bude použit první hrající přehrávač.",
+                    "name": "Zdrojový přehrávač médií"
                 }
             },
-            "name": "P\u0159en\u00e9st frontu"
+            "name": "Přenést frontu"
         }
     }
 }

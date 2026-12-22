@@ -1,38 +1,38 @@
 {
     "config": {
         "abort": {
-            "already_configured": "O dispositivo j\u00e1 est\u00e1 configurado",
-            "already_in_progress": "Isso j\u00e1 est\u00e1 sendo configurado. Conclua a configura\u00e7\u00e3o existente antes de iniciar novamente.",
-            "app_get_discovery_info_failed": "Falha ao obter informa\u00e7\u00f5es de descoberta do aplicativo Music Assistant.",
-            "app_info_failed": "Falha ao obter informa\u00e7\u00f5es do aplicativo Music Assistant.",
+            "already_configured": "O dispositivo já está configurado",
+            "already_in_progress": "Isso já está sendo configurado. Conclua a configuração existente antes de iniciar novamente.",
+            "app_get_discovery_info_failed": "Falha ao obter informações de descoberta do aplicativo Music Assistant.",
+            "app_info_failed": "Falha ao obter informações do aplicativo Music Assistant.",
             "app_install_failed": "Falha ao instalar o aplicativo Music Assistant.",
             "app_start_failed": "Falha ao iniciar o aplicativo Music Assistant.",
-            "auth_error": "Erro de autentica\u00e7\u00e3o, tente novamente",
-            "auth_failed": "A autentica\u00e7\u00e3o falhou, tente novamente",
-            "invalid_server_version": "O servidor do Music Assistant n\u00e3o est\u00e1 na vers\u00e3o correta",
-            "no_url_available": "Nenhuma URL dispon\u00edvel. Para obter informa\u00e7\u00f5es sobre este erro, [consulte a se\u00e7\u00e3o de ajuda]({docs_url})",
+            "auth_error": "Erro de autenticação, tente novamente",
+            "auth_failed": "A autenticação falhou, tente novamente",
+            "invalid_server_version": "O servidor do Music Assistant não está na versão correta",
+            "no_url_available": "Nenhuma URL disponível. Para obter informações sobre este erro, [consulte a seção de ajuda]({docs_url})",
             "unique_id_mismatch": "A URL fornecida pertence a um servidor Music Assistant diferente.",
             "unknown": "Erro inesperado"
         },
         "error": {
-            "auth_failed": "A autentica\u00e7\u00e3o falhou, tente novamente",
+            "auth_failed": "A autenticação falhou, tente novamente",
             "cannot_connect": "Falha ao conectar",
-            "invalid_server_version": "O servidor do Music Assistant n\u00e3o est\u00e1 na vers\u00e3o correta",
+            "invalid_server_version": "O servidor do Music Assistant não está na versão correta",
             "unknown": "Erro inesperado"
         },
         "progress": {
-            "install_app": "Aguarde enquanto a instala\u00e7\u00e3o do aplicativo Music Assistant \u00e9 conclu\u00edda. Isso pode levar v\u00e1rios minutos.",
-            "start_app": "Aguarde enquanto o aplicativo Music Assistant \u00e9 iniciado. Isso pode levar alguns segundos."
+            "install_app": "Aguarde enquanto a instalação do aplicativo Music Assistant é concluída. Isso pode levar vários minutos.",
+            "start_app": "Aguarde enquanto o aplicativo Music Assistant é iniciado. Isso pode levar alguns segundos."
         },
         "step": {
             "auth_manual": {
                 "data": {
-                    "token": "Token de acesso de longa dura\u00e7\u00e3o"
+                    "token": "Token de acesso de longa duração"
                 },
                 "data_description": {
-                    "token": "Crie um token de acesso de longa dura\u00e7\u00e3o nas configura\u00e7\u00f5es do servidor do Music Assistant e cole-o aqui"
+                    "token": "Crie um token de acesso de longa duração nas configurações do servidor do Music Assistant e cole-o aqui"
                 },
-                "title": "Insira o token de acesso de longa dura\u00e7\u00e3o"
+                "title": "Insira o token de acesso de longa duração"
             },
             "discovery_confirm": {
                 "description": "Deseja adicionar o servidor do Music Assistant `{url}` ao Home Assistant?"
@@ -42,7 +42,7 @@
                 "title": "Aplicativo Music Assistant descoberto"
             },
             "install_app": {
-                "title": "A instala\u00e7\u00e3o do aplicativo foi iniciada"
+                "title": "A instalação do aplicativo foi iniciada"
             },
             "manual": {
                 "data": {
@@ -57,18 +57,18 @@
                     "use_app": "Usar o aplicativo oficial do Music Assistant"
                 },
                 "data_description": {
-                    "use_app": "O Home Assistant instala e inicia o aplicativo para voc\u00ea, se necess\u00e1rio."
+                    "use_app": "O Home Assistant instala e inicia o aplicativo para você, se necessário."
                 },
-                "description": "Deseja usar o aplicativo oficial do Music Assistant?\n\nSe voc\u00ea j\u00e1 estiver executando o Music Assistant em outro aplicativo, em um cont\u00eainer personalizado, de forma nativa etc., n\u00e3o selecione esta op\u00e7\u00e3o.",
-                "title": "Selecionar m\u00e9todo de conex\u00e3o"
+                "description": "Deseja usar o aplicativo oficial do Music Assistant?\n\nSe você já estiver executando o Music Assistant em outro aplicativo, em um contêiner personalizado, de forma nativa etc., não selecione esta opção.",
+                "title": "Selecionar método de conexão"
             },
             "onboarding": {
-                "description": "Abra o Music Assistant e conclua a configura\u00e7\u00e3o inicial. O Home Assistant continuar\u00e1 automaticamente quando a configura\u00e7\u00e3o for conclu\u00edda.",
-                "title": "Concluir a configura\u00e7\u00e3o do Music Assistant"
+                "description": "Abra o Music Assistant e conclua a configuração inicial. O Home Assistant continuará automaticamente quando a configuração for concluída.",
+                "title": "Concluir a configuração do Music Assistant"
             },
             "reauth_confirm": {
-                "description": "O token de autentica\u00e7\u00e3o para o servidor do Music Assistant `{url}` n\u00e3o \u00e9 mais v\u00e1lido. Autentique-se novamente para continuar usando a integra\u00e7\u00e3o.",
-                "title": "Reautentica\u00e7\u00e3o necess\u00e1ria"
+                "description": "O token de autenticação para o servidor do Music Assistant `{url}` não é mais válido. Autentique-se novamente para continuar usando a integração.",
+                "title": "Reautenticação necessária"
             },
             "reconfigure": {
                 "data": {
@@ -86,7 +86,7 @@
     "entity": {
         "button": {
             "favorite_now_playing": {
-                "name": "Favoritar m\u00fasica atual"
+                "name": "Favoritar música atual"
             }
         },
         "media_player": {
@@ -99,7 +99,7 @@
                             "5ch_stereo": "5ch stereo",
                             "7ch_stereo": "7ch stereo",
                             "9ch_stereo": "9ch stereo",
-                            "action_game": "Jogo de a\u00e7\u00e3o",
+                            "action_game": "Jogo de ação",
                             "adventure": "Adventure",
                             "all_ch_stereo": "All ch stereo",
                             "amsterdam": "Hall in Amsterdam",
@@ -121,20 +121,20 @@
                             "munich": "Hall in Munich",
                             "munich_a": "Hall in Munich A",
                             "munich_b": "Hall in Munich B",
-                            "music": "M\u00fasica",
-                            "music_video": "V\u00eddeo musical",
+                            "music": "Música",
+                            "music_video": "Vídeo musical",
                             "my_surround": "My surround",
                             "off": "Desligado",
                             "pavilion": "Pavilion",
-                            "recital_opera": "Recital/\u00f3pera",
+                            "recital_opera": "Recital/ópera",
                             "roleplaying_game": "Roleplaying game",
                             "roxy_theatre": "The Roxy Theatre",
                             "royaumont": "Church in Royaumont",
-                            "sci-fi": "Fic\u00e7\u00e3o cient\u00edfica",
-                            "spectacle": "Espet\u00e1culo",
+                            "sci-fi": "Ficção científica",
+                            "spectacle": "Espetáculo",
                             "sports": "Esportes",
-                            "standard": "Padr\u00e3o",
-                            "stereo": "Est\u00e9reo",
+                            "standard": "Padrão",
+                            "stereo": "Estéreo",
                             "straight": "Straight",
                             "stuttgart": "Hall in Stuttgart",
                             "surr_decoder": "Decodificador surround",
@@ -154,17 +154,23 @@
             }
         },
         "number": {
+            "audio_delay": {
+                "name": "Atraso de áudio"
+            },
+            "balance": {
+                "name": "Balanço"
+            },
             "bass": {
                 "name": "Graves"
             },
             "dialogue_level": {
-                "name": "N\u00edvel de di\u00e1logo"
+                "name": "Nível de diálogo"
             },
             "dialogue_lift": {
-                "name": "Realce de di\u00e1logo"
+                "name": "Realce de diálogo"
             },
             "dts_dialogue_control": {
-                "name": "Controle de di\u00e1logo DTS"
+                "name": "Controle de diálogo DTS"
             },
             "equalizer_high": {
                 "name": "Equalizador de agudos"
@@ -173,10 +179,19 @@
                 "name": "Equalizador de graves"
             },
             "equalizer_mid": {
-                "name": "Equalizador m\u00e9dio"
+                "name": "Equalizador médio"
+            },
+            "music_surround_level": {
+                "name": "Nível de surround (música)"
+            },
+            "sub_crossover": {
+                "name": "Crossover do subwoofer"
             },
             "subwoofer_volume": {
                 "name": "Volume do subwoofer"
+            },
+            "surround_level": {
+                "name": "Nível de surround (TV)"
             },
             "treble": {
                 "name": "Agudos"
@@ -198,17 +213,17 @@
                 }
             },
             "link_audio_delay": {
-                "name": "Atraso de \u00e1udio do link",
+                "name": "Atraso de áudio do link",
                 "state": {
-                    "audio_sync": "Sincroniza\u00e7\u00e3o de \u00e1udio",
-                    "audio_sync_off": "Sincroniza\u00e7\u00e3o de \u00e1udio desligada",
-                    "audio_sync_on": "Sincroniza\u00e7\u00e3o de \u00e1udio ativada",
+                    "audio_sync": "Sincronização de áudio",
+                    "audio_sync_off": "Sincronização de áudio desligada",
+                    "audio_sync_on": "Sincronização de áudio ativada",
                     "balanced": "Equilibrado",
-                    "lip_sync": "Sincroniza\u00e7\u00e3o labial"
+                    "lip_sync": "Sincronização labial"
                 }
             },
             "link_audio_quality": {
-                "name": "Qualidade de \u00e1udio do link",
+                "name": "Qualidade de áudio do link",
                 "state": {
                     "compressed": "Comprimido",
                     "uncompressed": "Descomprimido"
@@ -219,7 +234,7 @@
                 "state": {
                     "speed": "Velocidade",
                     "stability": "Estabilidade",
-                    "standard": "Padr\u00e3o"
+                    "standard": "Padrão"
                 }
             },
             "sleep": {
@@ -261,7 +276,7 @@
                 "name": "Adaptive DRC"
             },
             "bass_extension": {
-                "name": "Extens\u00e3o de graves"
+                "name": "Extensão de graves"
             },
             "clear_voice": {
                 "name": "Clear voice"
@@ -272,11 +287,29 @@
             "extra_bass": {
                 "name": "Extra bass"
             },
+            "ir_repeater": {
+                "name": "Repetidor IR"
+            },
+            "ir_signal_light": {
+                "name": "Luz de sinal IR"
+            },
+            "loudness": {
+                "name": "Loudness"
+            },
+            "night_mode": {
+                "name": "Modo noturno"
+            },
             "party_mode": {
                 "name": "Modo festa"
             },
             "pure_direct": {
                 "name": "Pure direct"
+            },
+            "queue_autoplay": {
+                "name": "Reprodução automática"
+            },
+            "queue_crossfade": {
+                "name": "Crossfade"
             },
             "speaker_a": {
                 "name": "Speaker A"
@@ -284,8 +317,29 @@
             "speaker_b": {
                 "name": "Speaker B"
             },
+            "speech_enhancement": {
+                "name": "Realce de voz"
+            },
+            "status_light": {
+                "name": "Luz de status"
+            },
+            "sub_enabled": {
+                "name": "Subwoofer"
+            },
             "surround_3d": {
                 "name": "3D envolvente"
+            },
+            "surround_enabled": {
+                "name": "Alto-falantes surround"
+            },
+            "surround_mode": {
+                "name": "Surround em volume total para música"
+            },
+            "touch_controls": {
+                "name": "Controles de toque"
+            },
+            "trueplay": {
+                "name": "Trueplay"
             }
         },
         "text": {
@@ -296,70 +350,79 @@
     },
     "exceptions": {
         "app_not_running": {
-            "message": "O aplicativo {app} ainda n\u00e3o est\u00e1 em execu\u00e7\u00e3o."
+            "message": "O aplicativo {app} ainda não está em execução."
         },
         "dashboard_display_not_available": {
-            "message": "A tela {display} n\u00e3o est\u00e1 dispon\u00edvel."
+            "message": "A tela {display} não está disponível."
         },
         "dashboard_invalid_media_type": {
-            "message": "As telas de dashboard aceitam apenas o tipo de conte\u00fado de m\u00eddia {expected}, mas foi recebido {media_type}."
+            "message": "As telas de dashboard aceitam apenas o tipo de conteúdo de mídia {expected}, mas foi recebido {media_type}."
         },
         "dashboard_media_not_found": {
-            "message": "A m\u00eddia {media_content_id} n\u00e3o foi encontrada."
+            "message": "A mídia {media_content_id} não foi encontrada."
         },
         "dashboard_now_playing_requires_player": {
             "message": "O dashboard {dashboard} requer um reprodutor; esperado {expected}."
         },
         "dashboard_player_not_available": {
-            "message": "O reprodutor {player_id} \u00e9 desconhecido ou n\u00e3o est\u00e1 exposto ao Home Assistant."
+            "message": "O reprodutor {player_id} é desconhecido ou não está exposto ao Home Assistant."
         },
         "dashboard_type_not_supported": {
-            "message": "A tela {display} n\u00e3o \u00e9 compat\u00edvel com o dashboard {dashboard}; esperado um destes: {valid_ids}."
+            "message": "A tela {display} não é compatível com o dashboard {dashboard}; esperado um destes: {valid_ids}."
         },
         "dashboard_unknown_type": {
-            "message": "O dashboard {dashboard} \u00e9 desconhecido; esperado um destes: {valid_ids}."
+            "message": "O dashboard {dashboard} é desconhecido; esperado um destes: {valid_ids}."
         },
         "invalid_username": {
-            "message": "O nome de usu\u00e1rio {username} n\u00e3o existe no servidor do Music Assistant."
+            "message": "O nome de usuário {username} não existe no servidor do Music Assistant."
+        },
+        "no_active_queue": {
+            "message": "O player não está reproduzindo a partir de uma fila do Music Assistant."
+        },
+        "offset_needs_limit": {
+            "message": "Um deslocamento requer um limite maior que 0."
+        },
+        "server_too_old": {
+            "message": "Esta ação requer uma versão mais recente do servidor Music Assistant."
         },
         "tts_entity_not_available": {
-            "message": "A entidade de convers\u00e3o de texto em fala {entity_id} n\u00e3o est\u00e1 dispon\u00edvel."
+            "message": "A entidade de conversão de texto em fala {entity_id} não está disponível."
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "Verifique se h\u00e1 atualiza\u00e7\u00f5es dispon\u00edveis para o servidor e/ou a integra\u00e7\u00e3o do Music Assistant.",
-            "title": "O servidor do Music Assistant n\u00e3o est\u00e1 na vers\u00e3o correta"
+            "description": "Verifique se há atualizações disponíveis para o servidor e/ou a integração do Music Assistant.",
+            "title": "O servidor do Music Assistant não está na versão correta"
         }
     },
     "selector": {
         "album_type": {
             "options": {
-                "album": "\u00c1lbum",
-                "compilation": "Compila\u00e7\u00e3o",
+                "album": "Álbum",
+                "compilation": "Compilação",
                 "ep": "EP",
-                "single": "\u00danico",
+                "single": "Único",
                 "unknown": "Desconhecido"
             }
         },
         "enqueue": {
             "options": {
-                "add": "Adicionar \u00e0 fila",
-                "next": "Reproduzir pr\u00f3ximo",
+                "add": "Adicionar à fila",
+                "next": "Reproduzir próximo",
                 "play": "Reproduzir",
                 "replace": "Toque agora e limpe a fila",
-                "replace_next": "Reproduzir pr\u00f3ximo e limpar fila"
+                "replace_next": "Reproduzir próximo e limpar fila"
             }
         },
         "media_type": {
             "options": {
-                "album": "\u00c1lbum",
+                "album": "Álbum",
                 "artist": "Artista",
                 "audiobook": "Audiobook",
                 "folder": "Pasta",
-                "playlist": "Lista de reprodu\u00e7\u00e3o",
+                "playlist": "Lista de reprodução",
                 "podcast": "Podcast",
-                "radio": "R\u00e1dio",
+                "radio": "Rádio",
                 "track": "Faixa"
             }
         },
@@ -367,16 +430,16 @@
             "options": {
                 "artist_name": "Nome do artista",
                 "artist_name_desc": "Nome do artista (desc)",
-                "last_played": "Reproduzido pela \u00faltima vez",
-                "last_played_desc": "\u00daltima reprodu\u00e7\u00e3o (desc)",
+                "last_played": "Reproduzido pela última vez",
+                "last_played_desc": "Última reprodução (desc)",
                 "name": "Nome",
                 "name_desc": "Nome (desc)",
-                "play_count": "Contagem de reprodu\u00e7\u00f5es",
-                "play_count_desc": "Contagem de reprodu\u00e7\u00f5es (desc)",
-                "position": "Posi\u00e7\u00e3o",
-                "position_desc": "Posi\u00e7\u00e3o (desc)",
-                "random": "Aleat\u00f3rio",
-                "random_play_count": "Aleat\u00f3rio + menos tocado",
+                "play_count": "Contagem de reproduções",
+                "play_count_desc": "Contagem de reproduções (desc)",
+                "position": "Posição",
+                "position_desc": "Posição (desc)",
+                "random": "Aleatório",
+                "random_play_count": "Aleatório + menos tocado",
                 "sort_name": "Ordenar por nome",
                 "sort_name_desc": "Ordenar por nome (desc)",
                 "timestamp_added": "Adicionado",
@@ -391,27 +454,27 @@
             "description": "Recupera itens de uma biblioteca do Music Assistant.",
             "fields": {
                 "album_artists_only": {
-                    "name": "Habilitar filtro de artistas do \u00e1lbum (somente para biblioteca de artistas)"
+                    "name": "Habilitar filtro de artistas do álbum (somente para biblioteca de artistas)"
                 },
                 "album_type": {
-                    "description": "Filtrar \u00e1lbuns por tipo.",
-                    "name": "Filtro de tipo de \u00e1lbum (somente biblioteca de \u00e1lbuns)"
+                    "description": "Filtrar álbuns por tipo.",
+                    "name": "Filtro de tipo de álbum (somente biblioteca de álbuns)"
                 },
                 "config_entry_id": {
-                    "description": "Selecione a inst\u00e2ncia do Music Assistant para realizar a pesquisa.",
-                    "name": "Inst\u00e2ncia do Music Assistant"
+                    "description": "Selecione a instância do Music Assistant para realizar a pesquisa.",
+                    "name": "Instância do Music Assistant"
                 },
                 "favorite": {
-                    "description": "Filtra por estado de favorito. Habilite para retornar apenas os itens curtidos, desabilite para retornar apenas os itens n\u00e3o curtidos ou omita o campo para retornar todos os itens.",
+                    "description": "Filtra por estado de favorito. Habilite para retornar apenas os itens curtidos, desabilite para retornar apenas os itens não curtidos ou omita o campo para retornar todos os itens.",
                     "name": "Estado de favorito"
                 },
                 "limit": {
-                    "description": "N\u00famero m\u00e1ximo de itens a serem retornados.",
+                    "description": "Número máximo de itens a serem retornados.",
                     "name": "Limite"
                 },
                 "media_type": {
-                    "description": "O tipo de m\u00eddia para o qual deseja solicitar detalhes.",
-                    "name": "Tipo de m\u00eddia"
+                    "description": "O tipo de mídia para o qual deseja solicitar detalhes.",
+                    "name": "Tipo de mídia"
                 },
                 "offset": {
                     "description": "Offset a partir do qual iniciar a lista.",
@@ -425,144 +488,162 @@
                     "name": "Pesquisar"
                 },
                 "username": {
-                    "description": "Nome de usu\u00e1rio do Music Assistant usado para esta solicita\u00e7\u00e3o. Fornecer o nome de usu\u00e1rio far\u00e1 com que os filtros de provedor configurados pelo usu\u00e1rio sejam respeitados.",
-                    "name": "Usu\u00e1rio"
+                    "description": "Nome de usuário do Music Assistant usado para esta solicitação. Fornecer o nome de usuário fará com que os filtros de provedor configurados pelo usuário sejam respeitados.",
+                    "name": "Usuário"
                 }
             },
             "sections": {
                 "pagination": {
-                    "name": "Pagina\u00e7\u00e3o"
+                    "name": "Paginação"
                 }
             }
         },
         "get_queue": {
-            "description": "Recupera os detalhes da fila atualmente ativa de um player do Music Assistant.",
+            "description": "Recupera os detalhes e os itens da fila atualmente ativa de um player do Music Assistant.",
+            "fields": {
+                "limit": {
+                    "description": "Número máximo de itens da fila a serem retornados. Deixe em 0 para retornar apenas os detalhes da fila.",
+                    "name": "Limite"
+                },
+                "offset": {
+                    "description": "Número de itens da fila a serem ignorados. Requer um limite.",
+                    "name": "Deslocamento"
+                },
+                "username": {
+                    "description": "Nome de usuário do Music Assistant usado para solicitar os itens da fila. A solicitação falha quando esse usuário não tem permissão para acessar o player. Por padrão, é usado o usuário do Music Assistant vinculado ao usuário do Home Assistant que faz a solicitação. Se não houver usuário vinculado, a solicitação é executada com a conta padrão.",
+                    "name": "Nome de usuário"
+                }
+            },
             "name": "Obter detalhes do playerQueue"
         },
         "play_announcement": {
-            "description": "Reproduz um an\u00fancio em um reprodutor do Music Assistant com op\u00e7\u00f5es de controle mais detalhadas.",
+            "description": "Reproduz um anúncio em um reprodutor do Music Assistant com opções de controle mais detalhadas.",
             "fields": {
                 "announce_volume": {
-                    "description": "Usar um n\u00edvel de volume for\u00e7ado para o an\u00fancio. Omita para usar o padr\u00e3o do reprodutor.",
-                    "name": "Volume do an\u00fancio"
+                    "description": "Usar um nível de volume forçado para o anúncio. Omita para usar o padrão do reprodutor.",
+                    "name": "Volume do anúncio"
                 },
                 "message": {
-                    "description": "Texto a ser anunciado, falado pela entidade de convers\u00e3o de texto em fala selecionada. Forne\u00e7a uma mensagem ou uma URL.",
+                    "description": "Texto a ser anunciado, falado pela entidade de conversão de texto em fala selecionada. Forneça uma mensagem ou uma URL.",
                     "name": "Mensagem"
                 },
                 "pre_announce_url": {
-                    "description": "URL do som de pr\u00e9-an\u00fancio.",
-                    "name": "URL de pr\u00e9-aviso"
+                    "description": "URL do som de pré-anúncio.",
+                    "name": "URL de pré-aviso"
                 },
                 "tts_entity_id": {
-                    "description": "Entidade de convers\u00e3o de texto em fala que pronuncia a mensagem. Obrigat\u00f3ria quando uma mensagem \u00e9 fornecida.",
-                    "name": "Entidade de convers\u00e3o de texto em fala"
+                    "description": "Entidade de conversão de texto em fala que pronuncia a mensagem. Obrigatória quando uma mensagem é fornecida.",
+                    "name": "Entidade de conversão de texto em fala"
                 },
                 "url": {
-                    "description": "URL do som de notifica\u00e7\u00e3o. Forne\u00e7a uma mensagem ou uma URL.",
+                    "description": "URL do som de notificação. Forneça uma mensagem ou uma URL.",
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "Usar o som de pr\u00e9-an\u00fancio para o an\u00fancio. Omita para usar o padr\u00e3o do reprodutor.",
-                    "name": "Usar pr\u00e9-aviso"
+                    "description": "Usar o som de pré-anúncio para o anúncio. Omita para usar o padrão do reprodutor.",
+                    "name": "Usar pré-aviso"
                 }
             },
-            "name": "Reproduzir an\u00fancio"
+            "name": "Reproduzir anúncio"
         },
         "play_media": {
-            "description": "Reproduz m\u00eddia em um reprodutor Music Assistant com op\u00e7\u00f5es de controle mais detalhadas.",
+            "description": "Reproduz mídia em um reprodutor Music Assistant com opções de controle mais detalhadas.",
             "fields": {
                 "album": {
-                    "description": "Ao especificar uma faixa por nome no campo ID de m\u00eddia, voc\u00ea pode opcionalmente restringir os resultados por este nome de \u00e1lbum.",
-                    "name": "Nome do \u00e1lbum"
+                    "description": "Ao especificar uma faixa por nome no campo ID de mídia, você pode opcionalmente restringir os resultados por este nome de álbum.",
+                    "name": "Nome do álbum"
                 },
                 "artist": {
-                    "description": "Ao especificar uma faixa ou \u00e1lbum pelo nome no campo ID de m\u00eddia, voc\u00ea pode opcionalmente restringir os resultados por este nome de artista.",
+                    "description": "Ao especificar uma faixa ou álbum pelo nome no campo ID de mídia, você pode opcionalmente restringir os resultados por este nome de artista.",
                     "name": "Nome do artista"
                 },
                 "enqueue": {
-                    "description": "Se o conte\u00fado deve ser reproduzido agora ou adicionado \u00e0 fila.",
+                    "description": "Se o conteúdo deve ser reproduzido agora ou adicionado à fila.",
                     "name": "Enfileirar"
                 },
                 "media_id": {
-                    "description": "URI ou nome do item que voc\u00ea deseja reproduzir. Especifique uma lista se quiser reproduzir/enfileirar v\u00e1rios itens.",
-                    "name": "ID(s) de m\u00eddia"
+                    "description": "URI ou nome do item que você deseja reproduzir. Especifique uma lista se quiser reproduzir/enfileirar vários itens.",
+                    "name": "ID(s) de mídia"
                 },
                 "media_type": {
-                    "description": "O tipo de conte\u00fado a ser reproduzido, como artista, \u00e1lbum, faixa ou playlist. Ser\u00e1 determinado automaticamente se omitido.",
-                    "name": "Tipo de m\u00eddia"
+                    "description": "O tipo de conteúdo a ser reproduzido, como artista, álbum, faixa ou playlist. Será determinado automaticamente se omitido.",
+                    "name": "Tipo de mídia"
                 },
                 "radio_mode": {
-                    "description": "Habilite o modo r\u00e1dio para gerar automaticamente uma playlist com base na sele\u00e7\u00e3o.",
-                    "name": "Habilitar o modo r\u00e1dio"
+                    "description": "Habilite o modo rádio para gerar automaticamente uma playlist com base na seleção.",
+                    "name": "Habilitar o modo rádio"
+                },
+                "shuffle": {
+                    "description": "Se o conteúdo deve ser reproduzido em ordem aleatória. Só se aplica quando o conteúdo começa a ser reproduzido imediatamente. Se omitido, a configuração de reprodução aleatória da fila e o tipo de conteúdo determinam.",
+                    "name": "Aleatório"
                 },
                 "start_item": {
-                    "description": "Item a partir do qual iniciar a reprodu\u00e7\u00e3o, em vez do primeiro. Use `latest` para reproduzir um podcast a partir do epis\u00f3dio mais recente, ou informe o URI, o ID ou parte do nome (pelo menos 3 caracteres) da faixa ou do epis\u00f3dio a partir do qual iniciar.",
+                    "description": "Item a partir do qual iniciar a reprodução, em vez do primeiro. Use `latest` para reproduzir um podcast a partir do episódio mais recente, ou informe o URI, o ID ou parte do nome (pelo menos 3 caracteres) da faixa ou do episódio a partir do qual iniciar.",
                     "name": "Item inicial"
                 },
                 "username": {
-                    "description": "Nome de usu\u00e1rio do Music Assistant usado para a solicita\u00e7\u00e3o de reprodu\u00e7\u00e3o de m\u00eddia. Isso afeta a entrada do log de reprodu\u00e7\u00e3o e leva em conta os filtros de provedor do usu\u00e1rio. O padr\u00e3o \u00e9 o usu\u00e1rio do Music Assistant vinculado ao usu\u00e1rio do Home Assistant que faz a solicita\u00e7\u00e3o. Se n\u00e3o houver usu\u00e1rio vinculado, a solicita\u00e7\u00e3o \u00e9 executada com a conta padr\u00e3o.",
-                    "name": "Usu\u00e1rio"
+                    "description": "Nome de usuário do Music Assistant usado para a solicitação de reprodução de mídia. Isso afeta a entrada do log de reprodução e leva em conta os filtros de provedor do usuário. O padrão é o usuário do Music Assistant vinculado ao usuário do Home Assistant que faz a solicitação. Se não houver usuário vinculado, a solicitação é executada com a conta padrão.",
+                    "name": "Usuário"
                 }
             },
-            "name": "Reproduzir m\u00eddia"
+            "name": "Reproduzir mídia"
         },
         "search": {
             "description": "Executa uma pesquisa global na biblioteca do Music Assistant e em todos os provedores.",
             "fields": {
                 "album": {
-                    "description": "Ao especificar um nome de faixa no campo de nome, voc\u00ea pode, opcionalmente, restringir os resultados pelo nome deste \u00e1lbum.",
-                    "name": "Nome do \u00e1lbum"
+                    "description": "Ao especificar um nome de faixa no campo de nome, você pode, opcionalmente, restringir os resultados pelo nome deste álbum.",
+                    "name": "Nome do álbum"
                 },
                 "artist": {
-                    "description": "Ao especificar o nome de uma faixa ou \u00e1lbum no campo de nome, voc\u00ea pode restringir os resultados pelo nome do artista.",
+                    "description": "Ao especificar o nome de uma faixa ou álbum no campo de nome, você pode restringir os resultados pelo nome do artista.",
                     "name": "Nome do artista"
                 },
                 "config_entry_id": {
-                    "description": "Selecione a inst\u00e2ncia do Music Assistant para realizar a pesquisa.",
-                    "name": "Inst\u00e2ncia do Music Assistant"
+                    "description": "Selecione a instância do Music Assistant para realizar a pesquisa.",
+                    "name": "Instância do Music Assistant"
                 },
                 "library_only": {
                     "description": "Inclua apenas resultados que estejam na biblioteca.",
                     "name": "Somente itens da biblioteca"
                 },
                 "limit": {
-                    "description": "N\u00famero m\u00e1ximo de itens a serem devolvidos (por tipo de m\u00eddia).",
+                    "description": "Número máximo de itens a serem devolvidos (por tipo de mídia).",
                     "name": "Limite"
                 },
                 "media_type": {
-                    "description": "O tipo de conte\u00fado a ser pesquisado, como artista, \u00e1lbum, faixa, r\u00e1dio ou playlist. Todos os tipos se omitido.",
-                    "name": "Tipo(s) de m\u00eddia"
+                    "description": "O tipo de conteúdo a ser pesquisado, como artista, álbum, faixa, rádio ou playlist. Todos os tipos se omitido.",
+                    "name": "Tipo(s) de mídia"
                 },
                 "name": {
-                    "description": "O nome/t\u00edtulo a ser pesquisado.",
+                    "description": "O nome/título a ser pesquisado.",
                     "name": "Nome a pesquisar"
                 },
                 "username": {
-                    "description": "Nome de usu\u00e1rio do Music Assistant usado para pesquisar. As pesquisas respeitam os filtros de provedor configurados pelo usu\u00e1rio. O padr\u00e3o \u00e9 o usu\u00e1rio do Music Assistant vinculado ao usu\u00e1rio do Home Assistant que faz a solicita\u00e7\u00e3o. Se n\u00e3o houver usu\u00e1rio vinculado, a solicita\u00e7\u00e3o \u00e9 executada com a conta padr\u00e3o.",
-                    "name": "Usu\u00e1rio"
+                    "description": "Nome de usuário do Music Assistant usado para pesquisar. As pesquisas respeitam os filtros de provedor configurados pelo usuário. O padrão é o usuário do Music Assistant vinculado ao usuário do Home Assistant que faz a solicitação. Se não houver usuário vinculado, a solicitação é executada com a conta padrão.",
+                    "name": "Usuário"
                 }
             },
             "name": "Pesquisar no Music Assistant",
             "sections": {
                 "search_options": {
-                    "name": "Op\u00e7\u00f5es de pesquisa"
+                    "name": "Opções de pesquisa"
                 }
             }
         },
         "transfer_queue": {
-            "description": "Transfere a fila de um reprodutor para outro reprodutor.",
+            "description": "Move a fila de um reprodutor de origem para o reprodutor de destino.",
             "fields": {
                 "auto_play": {
-                    "description": "Come\u00e7a a reproduzir a fila no reprodutor de destino. Omita para usar o comportamento padr\u00e3o.",
-                    "name": "Reprodu\u00e7\u00e3o autom\u00e1tica"
+                    "description": "Começa a reproduzir a fila no reprodutor de destino. Omita para usar o comportamento padrão.",
+                    "name": "Reprodução automática"
                 },
                 "source_player": {
-                    "description": "O reprodutor de m\u00eddia de origem que tem a fila que voc\u00ea deseja transferir. Se omitido, o primeiro reprodutor em reprodu\u00e7\u00e3o ser\u00e1 usado.",
-                    "name": "Reprodutor de m\u00eddia de origem"
+                    "description": "O reprodutor de mídia de origem que tem a fila que você deseja mover. Se omitido, o primeiro reprodutor em reprodução será usado.",
+                    "name": "Reprodutor de mídia de origem"
                 }
             },
-            "name": "Transferir fila"
+            "name": "Mover fila"
         }
     }
 }

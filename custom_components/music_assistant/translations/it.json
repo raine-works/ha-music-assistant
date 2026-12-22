@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Il dispositivo \u00e8 gi\u00e0 configurato",
+            "already_configured": "Il dispositivo è già configurato",
             "auth_error": "Errore di autenticazione, riprova.",
             "auth_failed": "Autenticazione fallita, riprovare",
-            "invalid_server_version": "La versione del server Music Assistant non \u00e8 corretta",
+            "invalid_server_version": "La versione del server Music Assistant non è corretta",
             "unknown": "Errore imprevisto"
         },
         "error": {
@@ -26,8 +26,8 @@
                 "description": "Vuoi aggiungere il server Music Assistant a Home Assistant?"
             },
             "reauth_confirm": {
-                "description": "Il token di autenticazione per il server Music Assistant `{url}` non \u00e8 pi\u00f9 valido. Si prega di autenticarsi nuovamente per continuare a utilizzare l'integrazione.",
-                "title": "\u00c8 richiesta la riautenticazione"
+                "description": "Il token di autenticazione per il server Music Assistant `{url}` non è più valido. Si prega di autenticarsi nuovamente per continuare a utilizzare l'integrazione.",
+                "title": "È richiesta la riautenticazione"
             }
         }
     },
@@ -56,7 +56,7 @@
         "get_library": {
             "fields": {
                 "username": {
-                    "description": "Nome utente di Music Assistant utilizzato per questa richiesta. Fornire il nome utente rispetter\u00e0 i filtri del provider configurati dall'utente.",
+                    "description": "Nome utente di Music Assistant utilizzato per questa richiesta. Fornire il nome utente rispetterà i filtri del provider configurati dall'utente.",
                     "name": "Nome utente"
                 }
             }
@@ -91,9 +91,6 @@
                     "name": "Nome utente"
                 }
             }
-        },
-        "transfer_queue": {
-            "name": "Coda di trasferimento"
         }
     }
 }

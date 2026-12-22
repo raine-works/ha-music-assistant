@@ -1,37 +1,37 @@
 {
     "config": {
         "abort": {
-            "already_configured": "\u0397 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae \u03ad\u03c7\u03b5\u03b9 \u03ae\u03b4\u03b7 \u03b4\u03b9\u03b1\u03bc\u03bf\u03c1\u03c6\u03c9\u03b8\u03b5\u03af",
-            "auth_error": "\u03a3\u03c6\u03ac\u03bb\u03bc\u03b1 \u03b5\u03bb\u03ad\u03b3\u03c7\u03bf\u03c5 \u03c4\u03b1\u03c5\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2, \u03c0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce \u03b4\u03bf\u03ba\u03b9\u03bc\u03ac\u03c3\u03c4\u03b5 \u03be\u03b1\u03bd\u03ac",
-            "auth_failed": "\u039f \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf\u03c2 \u03c4\u03b1\u03c5\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2 \u03b1\u03c0\u03ad\u03c4\u03c5\u03c7\u03b5. \u03a0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce \u03b4\u03bf\u03ba\u03b9\u03bc\u03ac\u03c3\u03c4\u03b5 \u03be\u03b1\u03bd\u03ac.",
-            "cannot_connect": "\u0391\u03c0\u03bf\u03c4\u03c5\u03c7\u03af\u03b1 \u03c3\u03cd\u03bd\u03b4\u03b5\u03c3\u03b7\u03c2",
-            "invalid_server_version": "\u039f Music Assistant server \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03c3\u03c4\u03b7 \u03c3\u03c9\u03c3\u03c4\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7",
-            "no_url_available": "\u0394\u03b5\u03bd \u03c5\u03c0\u03ac\u03c1\u03c7\u03b5\u03b9 \u03b4\u03b9\u03b1\u03b8\u03ad\u03c3\u03b9\u03bc\u03b7 \u03b4\u03b9\u03b5\u03cd\u03b8\u03c5\u03bd\u03c3\u03b7 URL. \u0393\u03b9\u03b1 \u03c0\u03bb\u03b7\u03c1\u03bf\u03c6\u03bf\u03c1\u03af\u03b5\u03c2 \u03c3\u03c7\u03b5\u03c4\u03b9\u03ba\u03ac \u03bc\u03b5 \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03c3\u03c6\u03ac\u03bb\u03bc\u03b1, [\u03b5\u03bb\u03ad\u03b3\u03be\u03c4\u03b5 \u03c4\u03b7\u03bd \u03b5\u03bd\u03cc\u03c4\u03b7\u03c4\u03b1 \u03b2\u03bf\u03ae\u03b8\u03b5\u03b9\u03b1\u03c2]({docs_url})",
-            "unknown": "\u039c\u03b7 \u03b1\u03bd\u03b1\u03bc\u03b5\u03bd\u03cc\u03bc\u03b5\u03bd\u03bf \u03c3\u03c6\u03ac\u03bb\u03bc\u03b1"
+            "already_configured": "Η συσκευή έχει ήδη διαμορφωθεί",
+            "auth_error": "Σφάλμα ελέγχου ταυτότητας, παρακαλώ δοκιμάστε ξανά",
+            "auth_failed": "Ο έλεγχος ταυτότητας απέτυχε. Παρακαλώ δοκιμάστε ξανά.",
+            "cannot_connect": "Αποτυχία σύνδεσης",
+            "invalid_server_version": "Ο Music Assistant server δεν είναι στη σωστή έκδοση",
+            "no_url_available": "Δεν υπάρχει διαθέσιμη διεύθυνση URL. Για πληροφορίες σχετικά με αυτό το σφάλμα, [ελέγξτε την ενότητα βοήθειας]({docs_url})",
+            "unknown": "Μη αναμενόμενο σφάλμα"
         },
         "error": {
-            "auth_failed": "\u039f \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf\u03c2 \u03c4\u03b1\u03c5\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2 \u03b1\u03c0\u03ad\u03c4\u03c5\u03c7\u03b5. \u03a0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce \u03b4\u03bf\u03ba\u03b9\u03bc\u03ac\u03c3\u03c4\u03b5 \u03be\u03b1\u03bd\u03ac.",
-            "cannot_connect": "\u0391\u03c0\u03bf\u03c4\u03c5\u03c7\u03af\u03b1 \u03c3\u03cd\u03bd\u03b4\u03b5\u03c3\u03b7\u03c2",
-            "invalid_server_version": "\u039f Music Assistant server \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03c3\u03c4\u03b7 \u03c3\u03c9\u03c3\u03c4\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7",
-            "unknown": "\u039c\u03b7 \u03b1\u03bd\u03b1\u03bc\u03b5\u03bd\u03cc\u03bc\u03b5\u03bd\u03bf \u03c3\u03c6\u03ac\u03bb\u03bc\u03b1"
+            "auth_failed": "Ο έλεγχος ταυτότητας απέτυχε. Παρακαλώ δοκιμάστε ξανά.",
+            "cannot_connect": "Αποτυχία σύνδεσης",
+            "invalid_server_version": "Ο Music Assistant server δεν είναι στη σωστή έκδοση",
+            "unknown": "Μη αναμενόμενο σφάλμα"
         },
         "step": {
             "auth_manual": {
                 "data": {
-                    "token": "Token \u03c0\u03c1\u03cc\u03c3\u03b2\u03b1\u03c3\u03b7\u03c2 \u03bc\u03b1\u03ba\u03c1\u03ac\u03c2 \u03b4\u03b9\u03ac\u03c1\u03ba\u03b5\u03b9\u03b1\u03c2"
+                    "token": "Token πρόσβασης μακράς διάρκειας"
                 },
                 "data_description": {
-                    "token": "\u0394\u03b7\u03bc\u03b9\u03bf\u03c5\u03c1\u03b3\u03ae\u03c3\u03c4\u03b5 \u03ad\u03bd\u03b1 token \u03c0\u03c1\u03cc\u03c3\u03b2\u03b1\u03c3\u03b7\u03c2 \u03bc\u03b1\u03ba\u03c1\u03ac\u03c2 \u03b4\u03b9\u03b1\u03c1\u03ba\u03b5\u03af\u03b1\u03c2 \u03c3\u03c4\u03b9\u03c2 \u03c1\u03c5\u03b8\u03bc\u03af\u03c3\u03b5\u03b9\u03c2 \u03c4\u03bf\u03c5 \u03b4\u03b9\u03b1\u03ba\u03bf\u03bc\u03b9\u03c3\u03c4\u03ae \u03c4\u03bf\u03c5 Music Assistant server \u03c3\u03b1\u03c2 \u03ba\u03b1\u03b9 \u03b5\u03c0\u03b9\u03ba\u03bf\u03bb\u03bb\u03ae\u03c3\u03c4\u03b5 \u03c4\u03bf \u03b5\u03b4\u03ce"
+                    "token": "Δημιουργήστε ένα token πρόσβασης μακράς διαρκείας στις ρυθμίσεις του διακομιστή του Music Assistant server σας και επικολλήστε το εδώ"
                 },
-                "title": "\u0395\u03b9\u03c3\u03ac\u03b3\u03b5\u03c4\u03b5 token \u03c0\u03c1\u03cc\u03c3\u03b2\u03b1\u03c3\u03b7\u03c2 \u03bc\u03b1\u03ba\u03c1\u03ac\u03c2 \u03b4\u03b9\u03ac\u03c1\u03ba\u03b5\u03b9\u03b1\u03c2"
+                "title": "Εισάγετε token πρόσβασης μακράς διάρκειας"
             },
             "discovery_confirm": {
-                "description": "\u0398\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03c0\u03c1\u03bf\u03c3\u03b8\u03ad\u03c3\u03b5\u03c4\u03b5 \u03c4\u03bf\u03bd Music Assistant server `{url}` \u03c3\u03c4\u03bf Home Assistant",
-                "title": "\u0391\u03bd\u03b1\u03ba\u03b1\u03bb\u03cd\u03c6\u03b8\u03b7\u03ba\u03b5 Music Assistant server"
+                "description": "Θέλετε να προσθέσετε τον Music Assistant server `{url}` στο Home Assistant",
+                "title": "Ανακαλύφθηκε Music Assistant server"
             },
             "hassio_confirm": {
-                "description": "\u0398\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03c0\u03c1\u03bf\u03c3\u03b8\u03ad\u03c3\u03b5\u03c4\u03b5 \u03c4\u03bf\u03bd Music Assistant server \u03c3\u03c4\u03bf Home Assistant",
-                "title": "\u0391\u03bd\u03b1\u03ba\u03b1\u03bb\u03cd\u03c6\u03b8\u03b7\u03ba\u03b5 \u03b7 \u03b5\u03c6\u03b1\u03c1\u03bc\u03bf\u03b3\u03ae Music Assistant"
+                "description": "Θέλετε να προσθέσετε τον Music Assistant server στο Home Assistant",
+                "title": "Ανακαλύφθηκε η εφαρμογή Music Assistant"
             },
             "manual": {
                 "data": {
@@ -39,8 +39,8 @@
                 }
             },
             "reauth_confirm": {
-                "description": "\u03a4\u03bf token \u03b5\u03bb\u03ad\u03b3\u03c7\u03bf\u03c5 \u03c4\u03b1\u03c5\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2 \u03b3\u03b9\u03b1 \u03c4\u03bf\u03bd Music Assistant server `{url}` \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03c0\u03bb\u03ad\u03bf\u03bd \u03ad\u03b3\u03ba\u03c5\u03c1\u03bf. \u03a0\u03b1\u03c1\u03b1\u03ba\u03b1\u03bb\u03ce \u03b5\u03c0\u03b1\u03bd\u03b1\u03bb\u03ac\u03b2\u03b5\u03c4\u03b5 \u03c4\u03bf\u03bd \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf \u03c4\u03b1\u03c5\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03c3\u03c5\u03bd\u03b5\u03c7\u03af\u03c3\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03c7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03b5\u03af\u03c4\u03b5 \u03c4\u03b7\u03bd \u03b5\u03bd\u03c3\u03c9\u03bc\u03ac\u03c4\u03c9\u03c3\u03b7.",
-                "title": "\u0391\u03c0\u03b1\u03b9\u03c4\u03b5\u03af\u03c4\u03b1\u03b9 \u03b5\u03ba \u03bd\u03ad\u03bf\u03c5 \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf\u03c2 \u03c4\u03b1\u03c5\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2"
+                "description": "Το token ελέγχου ταυτότητας για τον Music Assistant server `{url}` δεν είναι πλέον έγκυρο. Παρακαλώ επαναλάβετε τον έλεγχο ταυτότητας για να συνεχίσετε να χρησιμοποιείτε την ενσωμάτωση.",
+                "title": "Απαιτείται εκ νέου έλεγχος ταυτότητας"
             },
             "reconfigure": {
                 "data": {
@@ -52,7 +52,7 @@
     "entity": {
         "button": {
             "favorite_now_playing": {
-                "name": "\u0391\u03b3\u03b1\u03c0\u03b7\u03bc\u03ad\u03bd\u03bf \u03c4\u03c1\u03ad\u03c7\u03bf\u03bd \u03c4\u03c1\u03b1\u03b3\u03bf\u03cd\u03b4\u03b9"
+                "name": "Αγαπημένο τρέχον τραγούδι"
             }
         },
         "media_player": {
@@ -60,7 +60,7 @@
                 "state_attributes": {
                     "sound_mode": {
                         "state": {
-                            "off": "\u0391\u03bd\u03b5\u03bd\u03b5\u03c1\u03b3\u03cc"
+                            "off": "Ανενεργό"
                         }
                     }
                 }
@@ -69,235 +69,229 @@
         "select": {
             "dimmer": {
                 "state": {
-                    "auto": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03bf"
+                    "auto": "Αυτόματο"
                 }
             },
             "equalizer_mode": {
                 "state": {
-                    "auto": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03bf",
-                    "manual": "\u03a7\u03b5\u03b9\u03c1\u03bf\u03ba\u03af\u03bd\u03b7\u03c4\u03bf"
+                    "auto": "Αυτόματο",
+                    "manual": "Χειροκίνητο"
                 }
             },
             "sleep": {
-                "name": "\u03a7\u03c1\u03bf\u03bd\u03bf\u03b4\u03b9\u03b1\u03ba\u03cc\u03c0\u03c4\u03b7\u03c2 \u03b1\u03bd\u03b1\u03c3\u03c4\u03bf\u03bb\u03ae\u03c2 \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03af\u03b1\u03c2",
+                "name": "Χρονοδιακόπτης αναστολής λειτουργίας",
                 "state": {
-                    "0": "\u0391\u03bd\u03b5\u03bd\u03b5\u03c1\u03b3\u03cc"
+                    "0": "Ανενεργό"
                 }
             },
             "surround_decoder_type": {
                 "state": {
-                    "auto": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03bf",
-                    "toggle": "\u0394\u03b9\u03b1\u03ba\u03cc\u03c0\u03c4\u03b7\u03c2"
+                    "auto": "Αυτόματο",
+                    "toggle": "Διακόπτης"
                 }
             },
             "tone_control_mode": {
                 "state": {
-                    "auto": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03bf",
-                    "manual": "\u03a7\u03b5\u03b9\u03c1\u03bf\u03ba\u03af\u03bd\u03b7\u03c4\u03bf"
+                    "auto": "Αυτόματο",
+                    "manual": "Χειροκίνητο"
                 }
             }
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "\u0395\u03bb\u03ad\u03b3\u03be\u03c4\u03b5 \u03b1\u03bd \u03c5\u03c0\u03ac\u03c1\u03c7\u03bf\u03c5\u03bd \u03b4\u03b9\u03b1\u03b8\u03ad\u03c3\u03b9\u03bc\u03b5\u03c2 \u03b5\u03bd\u03b7\u03bc\u03b5\u03c1\u03ce\u03c3\u03b5\u03b9\u03c2 \u03b3\u03b9\u03b1 \u03c4\u03bf\u03bd server \u03ae/\u03ba\u03b1\u03b9 \u03c4\u03b7\u03bd \u03b5\u03bd\u03c3\u03c9\u03bc\u03ac\u03c4\u03c9\u03c3\u03b7 \u03c4\u03bf\u03c5 Music Assistant.",
-            "title": "\u039f Music Assistant server \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03c3\u03c4\u03b7 \u03c3\u03c9\u03c3\u03c4\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7"
+            "description": "Ελέγξτε αν υπάρχουν διαθέσιμες ενημερώσεις για τον server ή/και την ενσωμάτωση του Music Assistant.",
+            "title": "Ο Music Assistant server δεν είναι στη σωστή έκδοση"
         }
     },
     "selector": {
         "album_type": {
             "options": {
-                "album": "\u0391\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc",
-                "compilation": "\u03a3\u03c5\u03bb\u03bb\u03bf\u03b3\u03ae",
+                "album": "Αλμπουμ",
+                "compilation": "Συλλογή",
                 "ep": "EP",
                 "single": "Single",
-                "unknown": "\u0391\u03b3\u03bd\u03c9\u03c3\u03c4\u03bf"
+                "unknown": "Αγνωστο"
             }
         },
         "enqueue": {
             "options": {
-                "add": "\u03a0\u03c1\u03bf\u03c3\u03b8\u03ae\u03ba\u03b7 \u03c3\u03c4\u03b7\u03bd \u03bf\u03c5\u03c1\u03ac",
-                "next": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03b5\u03c0\u03cc\u03bc\u03b5\u03bd\u03bf\u03c5",
-                "play": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae",
-                "replace": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03c4\u03ce\u03c1\u03b1 \u03ba\u03b1\u03b9 \u03b5\u03ba\u03ba\u03b1\u03b8\u03ac\u03c1\u03b9\u03c3\u03b7 \u03bf\u03c5\u03c1\u03ac\u03c2",
-                "replace_next": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03b5\u03c0\u03cc\u03bc\u03b5\u03bd\u03bf\u03c5 \u03ba\u03b1\u03b9 \u03b5\u03ba\u03ba\u03b1\u03b8\u03ac\u03c1\u03b9\u03c3\u03b7 \u03bf\u03c5\u03c1\u03ac\u03c2"
+                "add": "Προσθήκη στην ουρά",
+                "next": "Αναπαραγωγή επόμενου",
+                "play": "Αναπαραγωγή",
+                "replace": "Αναπαραγωγή τώρα και εκκαθάριση ουράς",
+                "replace_next": "Αναπαραγωγή επόμενου και εκκαθάριση ουράς"
             }
         },
         "media_type": {
             "options": {
-                "album": "\u0391\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc",
-                "artist": "\u039a\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7\u03c2",
-                "audiobook": "\u0397\u03c7\u03b7\u03c4\u03b9\u03ba\u03cc \u03b2\u03b9\u03b2\u03bb\u03af\u03bf",
-                "folder": "\u03a6\u03ac\u03ba\u03b5\u03bb\u03bf\u03c2",
-                "playlist": "\u039b\u03af\u03c3\u03c4\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2",
+                "album": "Αλμπουμ",
+                "artist": "Καλλιτέχνης",
+                "audiobook": "Ηχητικό βιβλίο",
+                "folder": "Φάκελος",
+                "playlist": "Λίστα αναπαραγωγής",
                 "podcast": "Podcast",
-                "radio": "\u03a0\u03bf\u03bc\u03c0\u03bf\u03b4\u03ad\u03ba\u03c4\u03b7\u03c2",
-                "track": "\u039a\u03bf\u03bc\u03bc\u03ac\u03c4\u03b9"
+                "radio": "Πομποδέκτης",
+                "track": "Κομμάτι"
             }
         },
         "order_by": {
             "options": {
-                "artist_name": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7",
-                "artist_name_desc": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7 (\u03c6\u03b8\u03b9\u03bd)",
-                "last_played": "\u03a4\u03b5\u03bb\u03b5\u03c5\u03c4\u03b1\u03af\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae",
-                "last_played_desc": "\u03a4\u03b5\u03bb\u03b5\u03c5\u03c4\u03b1\u03af\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae (\u03c6\u03b8\u03b9\u03bd)",
-                "name": "\u039f\u03bd\u03bf\u03bc\u03b1",
-                "name_desc": "\u039f\u03bd\u03bf\u03bc\u03b1 (\u03c6\u03b8\u03b9\u03bd)",
-                "play_count": "\u0391\u03c1\u03b9\u03b8\u03bc\u03cc\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ce\u03bd",
-                "play_count_desc": "\u0391\u03c1\u03b9\u03b8\u03bc\u03cc\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 (\u03c6\u03b8\u03b9\u03bd)",
-                "position": "\u0398\u03ad\u03c3\u03b7",
-                "position_desc": "\u0398\u03ad\u03c3\u03b7 (\u03c6\u03b8\u03b9\u03bd)",
-                "random": "\u03a4\u03c5\u03c7\u03b1\u03af\u03bf",
-                "random_play_count": "\u03a4\u03c5\u03c7\u03b1\u03af\u03b1 + \u03c0\u03bf\u03c5 \u03ad\u03c7\u03b5\u03b9 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03c7\u03b8\u03b5\u03af \u03bb\u03b9\u03b3\u03cc\u03c4\u03b5\u03c1\u03b5\u03c2 \u03c6\u03bf\u03c1\u03ad\u03c2",
-                "sort_name": "\u03a4\u03b1\u03be\u03b9\u03bd\u03cc\u03bc\u03b7\u03c3\u03b7 \u03ba\u03b1\u03c4\u03ac \u03cc\u03bd\u03bf\u03bc\u03b1",
-                "sort_name_desc": "\u03a4\u03b1\u03be\u03b9\u03bd\u03cc\u03bc\u03b7\u03c3\u03b7 \u03ba\u03b1\u03c4\u03ac \u03cc\u03bd\u03bf\u03bc\u03b1 (\u03c6\u03b8\u03b9\u03bd)",
-                "timestamp_added": "\u03a0\u03c1\u03bf\u03c3\u03c4\u03ad\u03b8\u03b7\u03ba\u03b5",
-                "timestamp_added_desc": "\u03a0\u03c1\u03bf\u03c3\u03c4\u03ad\u03b8\u03b7\u03ba\u03b5 (\u03c6\u03b8\u03b9\u03bd)",
-                "year": "\u0395\u03c4\u03bf\u03c2",
-                "year_desc": "\u0395\u03c4\u03bf\u03c2 (\u03c0\u03b5\u03c1\u03b9\u03b3\u03c1\u03b1\u03c6\u03ae)"
+                "artist_name": "Ονομα καλλιτέχνη",
+                "artist_name_desc": "Ονομα καλλιτέχνη (φθιν)",
+                "last_played": "Τελευταία αναπαραγωγή",
+                "last_played_desc": "Τελευταία αναπαραγωγή (φθιν)",
+                "name": "Ονομα",
+                "name_desc": "Ονομα (φθιν)",
+                "play_count": "Αριθμός αναπαραγωγών",
+                "play_count_desc": "Αριθμός αναπαραγωγής (φθιν)",
+                "position": "Θέση",
+                "position_desc": "Θέση (φθιν)",
+                "random": "Τυχαίο",
+                "random_play_count": "Τυχαία + που έχει αναπαραχθεί λιγότερες φορές",
+                "sort_name": "Ταξινόμηση κατά όνομα",
+                "sort_name_desc": "Ταξινόμηση κατά όνομα (φθιν)",
+                "timestamp_added": "Προστέθηκε",
+                "timestamp_added_desc": "Προστέθηκε (φθιν)",
+                "year": "Ετος",
+                "year_desc": "Ετος (περιγραφή)"
             }
         }
     },
     "services": {
         "get_library": {
-            "description": "\u0391\u03bd\u03b1\u03ba\u03c4\u03ac \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03b1 \u03b1\u03c0\u03cc \u03bc\u03b9\u03b1 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7 \u03c4\u03bf\u03c5 Music Assistant.",
+            "description": "Ανακτά στοιχεία από μια βιβλιοθήκη του Music Assistant.",
             "fields": {
                 "album_artists_only": {
-                    "description": "\u0395\u03c0\u03b9\u03c3\u03c4\u03c1\u03ad\u03c6\u03b5\u03b9 \u03bc\u03cc\u03bd\u03bf \u03c4\u03c9\u03bd \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03b5\u03c7\u03bd\u03ce\u03bd \u03c4\u03c9\u03bd \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc \u03cc\u03c4\u03b1\u03bd \u03c0\u03b1\u03c1\u03b1\u03c4\u03af\u03b8\u03b5\u03bd\u03c4\u03b1\u03b9 \u03c4\u03b1 \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03b1 \u03c4\u03b7\u03c2 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7\u03c2 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03b5\u03c7\u03bd\u03ce\u03bd.",
-                    "name": "\u0395\u03bd\u03b5\u03c1\u03b3\u03bf\u03c0\u03bf\u03af\u03b7\u03c3\u03b7 \u03c6\u03af\u03bb\u03c4\u03c1\u03bf\u03c5 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03b5\u03c7\u03bd\u03ce\u03bd \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc (\u03bc\u03cc\u03bd\u03bf \u03b3\u03b9\u03b1 \u03c4\u03b7 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03b5\u03c7\u03bd\u03ce\u03bd)"
+                    "description": "Επιστρέφει μόνο των καλλιτεχνών των άλμπουμ όταν παρατίθενται τα στοιχεία της βιβλιοθήκης καλλιτεχνών.",
+                    "name": "Ενεργοποίηση φίλτρου καλλιτεχνών άλμπουμ (μόνο για τη βιβλιοθήκη καλλιτεχνών)"
                 },
                 "album_type": {
-                    "description": "\u03a6\u03b9\u03bb\u03c4\u03c1\u03ac\u03c1\u03b9\u03c3\u03bc\u03b1 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc \u03ba\u03b1\u03c4\u03ac \u03c4\u03cd\u03c0\u03bf.",
-                    "name": "\u03a6\u03af\u03bb\u03c4\u03c1\u03bf \u03c4\u03cd\u03c0\u03bf\u03c5 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc (\u03bc\u03cc\u03bd\u03bf \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc)"
+                    "description": "Φιλτράρισμα άλμπουμ κατά τύπο.",
+                    "name": "Φίλτρο τύπου άλμπουμ (μόνο βιβλιοθήκη άλμπουμ)"
                 },
                 "config_entry_id": {
-                    "description": "\u0395\u03c0\u03b9\u03bb\u03ad\u03be\u03c4\u03b5 \u03c4\u03b7\u03bd \u03c5\u03c0\u03cc\u03c3\u03c4\u03b1\u03c3\u03b7 \u03c4\u03bf\u03c5 Music Assistant \u03c3\u03c4\u03b7\u03bd \u03bf\u03c0\u03bf\u03af\u03b1 \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03b5\u03ba\u03c4\u03b5\u03bb\u03ad\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7.",
-                    "name": "\u03a5\u03c0\u03cc\u03c3\u03c4\u03b1\u03c3\u03b7 Music Assistant"
+                    "description": "Επιλέξτε την υπόσταση του Music Assistant στην οποία θέλετε να εκτελέσετε την αναζήτηση.",
+                    "name": "Υπόσταση Music Assistant"
                 },
                 "limit": {
-                    "description": "\u039c\u03ad\u03b3\u03b9\u03c3\u03c4\u03bf\u03c2 \u03b1\u03c1\u03b9\u03b8\u03bc\u03cc\u03c2 \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03c9\u03bd \u03c0\u03c1\u03bf\u03c2 \u03b5\u03c0\u03b9\u03c3\u03c4\u03c1\u03bf\u03c6\u03ae.",
-                    "name": "\u039f\u03c1\u03b9\u03bf"
+                    "description": "Μέγιστος αριθμός στοιχείων προς επιστροφή.",
+                    "name": "Οριο"
                 },
                 "media_type": {
-                    "description": "\u039f \u03c4\u03cd\u03c0\u03bf\u03c2 \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5 \u03b3\u03b9\u03b1 \u03c4\u03bf\u03bd \u03bf\u03c0\u03bf\u03af\u03bf \u03b8\u03b1 \u03b6\u03b7\u03c4\u03b7\u03b8\u03bf\u03cd\u03bd \u03bb\u03b5\u03c0\u03c4\u03bf\u03bc\u03ad\u03c1\u03b5\u03b9\u03b5\u03c2.",
-                    "name": "\u03a4\u03cd\u03c0\u03bf\u03c2 \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5"
+                    "description": "Ο τύπος πολυμέσου για τον οποίο θα ζητηθούν λεπτομέρειες.",
+                    "name": "Τύπος πολυμέσου"
                 },
                 "offset": {
-                    "description": "\u039c\u03b5\u03c4\u03b1\u03c4\u03cc\u03c0\u03b9\u03c3\u03b7 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03bf\u03c0\u03bf\u03af\u03b1 \u03b8\u03b1 \u03be\u03b5\u03ba\u03b9\u03bd\u03ae\u03c3\u03b5\u03b9 \u03b7 \u03bb\u03af\u03c3\u03c4\u03b1.",
-                    "name": "\u039c\u03b5\u03c4\u03b1\u03c4\u03cc\u03c0\u03b9\u03c3\u03b7"
+                    "description": "Μετατόπιση από την οποία θα ξεκινήσει η λίστα.",
+                    "name": "Μετατόπιση"
                 },
                 "order_by": {
-                    "description": "\u03a4\u03b1\u03be\u03b9\u03bd\u03cc\u03bc\u03b7\u03c3\u03b7 \u03c4\u03b7\u03c2 \u03bb\u03af\u03c3\u03c4\u03b1\u03c2 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03c0\u03b5\u03b4\u03af\u03bf.",
-                    "name": "\u03a4\u03b1\u03be\u03b9\u03bd\u03cc\u03bc\u03b7\u03c3\u03b7 \u03ba\u03b1\u03c4\u03ac"
+                    "description": "Ταξινόμηση της λίστας με βάση αυτό το πεδίο.",
+                    "name": "Ταξινόμηση κατά"
                 },
                 "search": {
-                    "description": "\u03a0\u03c1\u03bf\u03b1\u03b9\u03c1\u03b5\u03c4\u03b9\u03ba\u03ae \u03c3\u03c5\u03bc\u03b2\u03bf\u03bb\u03bf\u03c3\u03b5\u03b9\u03c1\u03ac \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7\u03c2 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7.",
-                    "name": "\u0391\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7"
+                    "description": "Προαιρετική συμβολοσειρά αναζήτησης για την αναζήτηση σε αυτή τη βιβλιοθήκη.",
+                    "name": "Αναζήτηση"
                 }
             },
-            "name": "\u039b\u03ae\u03c8\u03b7 \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03c9\u03bd \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7\u03c2"
-        },
-        "get_queue": {
-            "description": "\u0391\u03bd\u03b1\u03ba\u03c4\u03ac \u03c4\u03b1 \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03b1 \u03c4\u03b7\u03c2 \u03c4\u03c1\u03ad\u03c7\u03bf\u03c5\u03c3\u03b1\u03c2 \u03b5\u03bd\u03b5\u03c1\u03b3\u03ae\u03c2 \u03bf\u03c5\u03c1\u03ac\u03c2 \u03b1\u03bd\u03b1\u03bc\u03bf\u03bd\u03ae\u03c2 \u03bc\u03b9\u03b1\u03c2 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 Music Assistant."
+            "name": "Λήψη στοιχείων βιβλιοθήκης"
         },
         "play_announcement": {
-            "description": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03ac\u03b3\u03b5\u03b9 \u03bc\u03b9\u03b1 \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7 \u03c3\u03b5 \u03bc\u03b9\u03b1 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 Music Assistant \u03bc\u03b5 \u03c0\u03b9\u03bf \u03bb\u03b5\u03c0\u03c4\u03bf\u03bc\u03b5\u03c1\u03b5\u03af\u03c2 \u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ad\u03c2 \u03b5\u03bb\u03ad\u03b3\u03c7\u03bf\u03c5.",
+            "description": "Αναπαράγει μια ανακοίνωση σε μια συσκευή αναπαραγωγής Music Assistant με πιο λεπτομερείς επιλογές ελέγχου.",
             "fields": {
                 "announce_volume": {
-                    "description": "\u03a7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03ae\u03c3\u03c4\u03b5 \u03ad\u03bd\u03b1 \u03c5\u03c0\u03bf\u03c7\u03c1\u03b5\u03c9\u03c4\u03b9\u03ba\u03cc \u03b5\u03c0\u03af\u03c0\u03b5\u03b4\u03bf \u03ad\u03bd\u03c4\u03b1\u03c3\u03b7\u03c2 \u03ae\u03c7\u03bf\u03c5 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7. \u03a0\u03b1\u03c1\u03b1\u03bb\u03b5\u03af\u03c8\u03c4\u03b5 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03c7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03ae\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b7\u03bd \u03c0\u03c1\u03bf\u03b5\u03c0\u03b9\u03bb\u03b5\u03b3\u03bc\u03ad\u03bd\u03b7 \u03c1\u03cd\u03b8\u03bc\u03b9\u03c3\u03b7 \u03c4\u03b7\u03c2 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2.",
-                    "name": "\u0395\u03bd\u03c4\u03b1\u03c3\u03b7 \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7\u03c2"
+                    "description": "Χρησιμοποιήστε ένα υποχρεωτικό επίπεδο έντασης ήχου για την ανακοίνωση. Παραλείψτε για να χρησιμοποιήσετε την προεπιλεγμένη ρύθμιση της συσκευής αναπαραγωγής.",
+                    "name": "Ενταση ανακοίνωσης"
                 },
                 "pre_announce_url": {
-                    "description": "URL \u03c0\u03c1\u03bf\u03c2 \u03c4\u03bf\u03bd \u03ae\u03c7\u03bf \u03c0\u03c1\u03b9\u03bd \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7.",
-                    "name": "URL \u03c0\u03c1\u03bf-\u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7\u03c2"
+                    "description": "URL προς τον ήχο πριν από την ανακοίνωση.",
+                    "name": "URL προ-ανακοίνωσης"
                 },
                 "url": {
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03ae\u03c7\u03bf\u03c5 \u03c0\u03c1\u03b9\u03bd \u03b1\u03c0\u03cc \u03bc\u03b9\u03b1 \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7. \u03a0\u03b1\u03c1\u03b1\u03bb\u03b5\u03af\u03c8\u03c4\u03b5 \u03c4\u03b7\u03bd \u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03c7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03ae\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b7\u03bd \u03c0\u03c1\u03bf\u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae \u03c4\u03b7\u03c2 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2.",
-                    "name": "\u03a7\u03c1\u03ae\u03c3\u03b7 \u03c0\u03c1\u03bf\u03b1\u03bd\u03b1\u03b3\u03b3\u03b5\u03bb\u03af\u03b1\u03c2"
+                    "description": "Αναπαραγωγή ήχου πριν από μια ανακοίνωση. Παραλείψτε την επιλογή για να χρησιμοποιήσετε την προεπιλογή της συσκευής αναπαραγωγής.",
+                    "name": "Χρήση προαναγγελίας"
                 }
             },
-            "name": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03b1\u03bd\u03b1\u03ba\u03bf\u03af\u03bd\u03c9\u03c3\u03b7\u03c2"
+            "name": "Αναπαραγωγή ανακοίνωσης"
         },
         "play_media": {
-            "description": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03ac\u03b3\u03b5\u03b9 \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03b1 \u03c3\u03b5 \u03bc\u03b9\u03b1 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 Music Assistant \u03bc\u03b5 \u03c0\u03b9\u03bf \u03bb\u03b5\u03c0\u03c4\u03bf\u03bc\u03b5\u03c1\u03b5\u03af\u03c2 \u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ad\u03c2 \u03b5\u03bb\u03ad\u03b3\u03c7\u03bf\u03c5.",
+            "description": "Αναπαράγει πολυμέσα σε μια συσκευή αναπαραγωγής Music Assistant με πιο λεπτομερείς επιλογές ελέγχου.",
             "fields": {
                 "album": {
-                    "description": "\u039f\u03c4\u03b1\u03bd \u03ba\u03b1\u03b8\u03bf\u03c1\u03af\u03b6\u03b5\u03c4\u03b5 \u03ad\u03bd\u03b1 \u03ba\u03bf\u03bc\u03bc\u03ac\u03c4\u03b9 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1 \u03c3\u03c4\u03bf \u03c0\u03b5\u03b4\u03af\u03bf ID \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5, \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03c0\u03c1\u03bf\u03b1\u03b9\u03c1\u03b5\u03c4\u03b9\u03ba\u03ac \u03bd\u03b1 \u03c0\u03b5\u03c1\u03b9\u03bf\u03c1\u03af\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b1 \u03b1\u03c0\u03bf\u03c4\u03b5\u03bb\u03ad\u03c3\u03bc\u03b1\u03c4\u03b1 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1 \u03c4\u03bf\u03c5 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc.",
-                    "name": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc"
+                    "description": "Οταν καθορίζετε ένα κομμάτι με βάση το όνομα στο πεδίο ID πολυμέσου, μπορείτε προαιρετικά να περιορίσετε τα αποτελέσματα με βάση το όνομα του άλμπουμ.",
+                    "name": "Ονομα άλμπουμ"
                 },
                 "artist": {
-                    "description": "\u039f\u03c4\u03b1\u03bd \u03ba\u03b1\u03b8\u03bf\u03c1\u03af\u03b6\u03b5\u03c4\u03b5 \u03ad\u03bd\u03b1 \u03ba\u03bf\u03bc\u03bc\u03ac\u03c4\u03b9 \u03ae \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc \u03bc\u03b5 \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03ac \u03c4\u03bf\u03c5 \u03c3\u03c4\u03bf \u03c0\u03b5\u03b4\u03af\u03bf ID \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5, \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03c0\u03c1\u03bf\u03b1\u03b9\u03c1\u03b5\u03c4\u03b9\u03ba\u03ac \u03bd\u03b1 \u03c0\u03b5\u03c1\u03b9\u03bf\u03c1\u03af\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b1 \u03b1\u03c0\u03bf\u03c4\u03b5\u03bb\u03ad\u03c3\u03bc\u03b1\u03c4\u03b1 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1 \u03b1\u03c5\u03c4\u03bf\u03cd \u03c4\u03bf\u03c5 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7.",
-                    "name": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7"
+                    "description": "Οταν καθορίζετε ένα κομμάτι ή άλμπουμ με το όνομά του στο πεδίο ID πολυμέσου, μπορείτε προαιρετικά να περιορίσετε τα αποτελέσματα με βάση το όνομα αυτού του καλλιτέχνη.",
+                    "name": "Ονομα καλλιτέχνη"
                 },
                 "enqueue": {
-                    "description": "\u0395\u03ac\u03bd \u03c4\u03bf \u03c0\u03b5\u03c1\u03b9\u03b5\u03c7\u03cc\u03bc\u03b5\u03bd\u03bf \u03c0\u03c1\u03ad\u03c0\u03b5\u03b9 \u03bd\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03c7\u03b8\u03b5\u03af \u03c4\u03ce\u03c1\u03b1 \u03ae \u03bd\u03b1 \u03c0\u03c1\u03bf\u03c3\u03c4\u03b5\u03b8\u03b5\u03af \u03c3\u03c4\u03b7\u03bd \u03bf\u03c5\u03c1\u03ac.",
-                    "name": "\u03a0\u03c1\u03bf\u03c3\u03b8\u03ae\u03ba\u03b7 \u03c3\u03c4\u03b7\u03bd \u03bf\u03c5\u03c1\u03ac"
+                    "description": "Εάν το περιεχόμενο πρέπει να αναπαραχθεί τώρα ή να προστεθεί στην ουρά.",
+                    "name": "Προσθήκη στην ουρά"
                 },
                 "media_id": {
-                    "description": "URI \u03ae \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1 \u03c4\u03bf\u03c5 \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03bf\u03c5 \u03c0\u03bf\u03c5 \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03ac\u03b3\u03b5\u03c4\u03b5. \u039a\u03b1\u03b8\u03bf\u03c1\u03af\u03c3\u03c4\u03b5 \u03bc\u03b9\u03b1 \u03bb\u03af\u03c3\u03c4\u03b1 \u03b1\u03bd \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03ac\u03b3\u03b5\u03c4\u03b5/\u03c0\u03c1\u03bf\u03c3\u03b8\u03ad\u03c3\u03b5\u03c4\u03b5 \u03c3\u03c4\u03b7\u03bd \u03bf\u03c5\u03c1\u03ac \u03c0\u03bf\u03bb\u03bb\u03ac \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03b1.",
-                    "name": "ID \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03c9\u03bd"
+                    "description": "URI ή το όνομα του στοιχείου που θέλετε να αναπαράγετε. Καθορίστε μια λίστα αν θέλετε να αναπαράγετε/προσθέσετε στην ουρά πολλά στοιχεία.",
+                    "name": "ID πολυμέσων"
                 },
                 "media_type": {
-                    "description": "\u039f \u03c4\u03cd\u03c0\u03bf\u03c2 \u03c4\u03bf\u03c5 \u03c0\u03b5\u03c1\u03b9\u03b5\u03c7\u03bf\u03bc\u03ad\u03bd\u03bf\u03c5 \u03c0\u03bf\u03c5 \u03b8\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03c7\u03b8\u03b5\u03af. \u039f\u03c0\u03c9\u03c2 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7\u03c2, \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc, \u03ba\u03bf\u03bc\u03bc\u03ac\u03c4\u03b9 \u03ae \u03bb\u03af\u03c3\u03c4\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2. \u0398\u03b1 \u03ba\u03b1\u03b8\u03bf\u03c1\u03af\u03b6\u03b5\u03c4\u03b1\u03b9 \u03b1\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03b1 \u03b5\u03ac\u03bd \u03c0\u03b1\u03c1\u03b1\u03bb\u03b5\u03b9\u03c6\u03b8\u03b5\u03af.",
-                    "name": "\u03a4\u03cd\u03c0\u03bf\u03c2 \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5"
+                    "description": "Ο τύπος του περιεχομένου που θα αναπαραχθεί. Οπως καλλιτέχνης, άλμπουμ, κομμάτι ή λίστα αναπαραγωγής. Θα καθορίζεται αυτόματα εάν παραλειφθεί.",
+                    "name": "Τύπος πολυμέσου"
                 },
                 "radio_mode": {
-                    "description": "\u0395\u03bd\u03b5\u03c1\u03b3\u03bf\u03c0\u03bf\u03b9\u03ae\u03c3\u03c4\u03b5 \u03c4\u03b7 \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03af\u03b1 \u03c1\u03b1\u03b4\u03b9\u03bf\u03c6\u03ce\u03bd\u03bf\u03c5 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03b1\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03b7 \u03b4\u03b7\u03bc\u03b9\u03bf\u03c5\u03c1\u03b3\u03af\u03b1 \u03bc\u03b9\u03b1\u03c2 \u03bb\u03af\u03c3\u03c4\u03b1\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03c4\u03b7\u03bd \u03b5\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae.",
-                    "name": "\u0395\u03bd\u03b5\u03c1\u03b3\u03bf\u03c0\u03bf\u03af\u03b7\u03c3\u03b7 \u03bb\u03b5\u03b9\u03c4\u03bf\u03c5\u03c1\u03b3\u03af\u03b1\u03c2 \u03c0\u03bf\u03bc\u03c0\u03bf\u03b4\u03ad\u03ba\u03c4\u03b7"
+                    "description": "Ενεργοποιήστε τη λειτουργία ραδιοφώνου για την αυτόματη δημιουργία μιας λίστας αναπαραγωγής με βάση την επιλογή.",
+                    "name": "Ενεργοποίηση λειτουργίας πομποδέκτη"
                 }
             },
-            "name": "\u0391\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03c9\u03bd"
+            "name": "Αναπαραγωγή πολυμέσων"
         },
         "search": {
-            "description": "\u03a0\u03c1\u03b1\u03b3\u03bc\u03b1\u03c4\u03bf\u03c0\u03bf\u03b9\u03b5\u03af \u03bc\u03b9\u03b1 \u03c3\u03c5\u03bd\u03bf\u03bb\u03b9\u03ba\u03ae \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 \u03c3\u03c4\u03b7 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7 \u03c4\u03bf\u03c5 Music Assistant \u03ba\u03b1\u03b9 \u03c3\u03b5 \u03cc\u03bb\u03bf\u03c5\u03c2 \u03c4\u03bf\u03c5\u03c2 \u03c0\u03b1\u03c1\u03cc\u03c7\u03bf\u03c5\u03c2.",
+            "description": "Πραγματοποιεί μια συνολική αναζήτηση στη βιβλιοθήκη του Music Assistant και σε όλους τους παρόχους.",
             "fields": {
                 "album": {
-                    "description": "\u039f\u03c4\u03b1\u03bd \u03ba\u03b1\u03b8\u03bf\u03c1\u03af\u03b6\u03b5\u03c4\u03b5 \u03ad\u03bd\u03b1 \u03cc\u03bd\u03bf\u03bc\u03b1 \u03ba\u03bf\u03bc\u03bc\u03b1\u03c4\u03b9\u03bf\u03cd \u03c3\u03c4\u03bf \u03c0\u03b5\u03b4\u03af\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1, \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03c0\u03c1\u03bf\u03b1\u03b9\u03c1\u03b5\u03c4\u03b9\u03ba\u03ac \u03bd\u03b1 \u03c0\u03b5\u03c1\u03b9\u03bf\u03c1\u03af\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b1 \u03b1\u03c0\u03bf\u03c4\u03b5\u03bb\u03ad\u03c3\u03bc\u03b1\u03c4\u03b1 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc.",
-                    "name": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc"
+                    "description": "Οταν καθορίζετε ένα όνομα κομματιού στο πεδίο όνομα, μπορείτε προαιρετικά να περιορίσετε τα αποτελέσματα με βάση αυτό το όνομα άλμπουμ.",
+                    "name": "Ονομα άλμπουμ"
                 },
                 "artist": {
-                    "description": "\u039f\u03c4\u03b1\u03bd \u03ba\u03b1\u03b8\u03bf\u03c1\u03af\u03b6\u03b5\u03c4\u03b5 \u03ad\u03bd\u03b1 \u03cc\u03bd\u03bf\u03bc\u03b1 \u03ba\u03bf\u03bc\u03bc\u03b1\u03c4\u03b9\u03bf\u03cd \u03ae \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc \u03c3\u03c4\u03bf \u03c0\u03b5\u03b4\u03af\u03bf \u03bf\u03bd\u03cc\u03bc\u03b1\u03c4\u03bf\u03c2, \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03c0\u03c1\u03bf\u03b1\u03b9\u03c1\u03b5\u03c4\u03b9\u03ba\u03ac \u03bd\u03b1 \u03c0\u03b5\u03c1\u03b9\u03bf\u03c1\u03af\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b1 \u03b1\u03c0\u03bf\u03c4\u03b5\u03bb\u03ad\u03c3\u03bc\u03b1\u03c4\u03b1 \u03bc\u03b5 \u03b2\u03ac\u03c3\u03b7 \u03c4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1 \u03b1\u03c5\u03c4\u03bf\u03cd \u03c4\u03bf\u03c5 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7.",
-                    "name": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7"
+                    "description": "Οταν καθορίζετε ένα όνομα κομματιού ή άλμπουμ στο πεδίο ονόματος, μπορείτε προαιρετικά να περιορίσετε τα αποτελέσματα με βάση το όνομα αυτού του καλλιτέχνη.",
+                    "name": "Ονομα καλλιτέχνη"
                 },
                 "config_entry_id": {
-                    "description": "\u0395\u03c0\u03b9\u03bb\u03ad\u03be\u03c4\u03b5 \u03c4\u03b7\u03bd \u03c5\u03c0\u03cc\u03c3\u03c4\u03b1\u03c3\u03b7 \u03c4\u03bf\u03c5 Music Assistant \u03c3\u03c4\u03b7\u03bd \u03bf\u03c0\u03bf\u03af\u03b1 \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03b5\u03ba\u03c4\u03b5\u03bb\u03ad\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7.",
-                    "name": "\u03a5\u03c0\u03cc\u03c3\u03c4\u03b1\u03c3\u03b7 Music Assistant"
+                    "description": "Επιλέξτε την υπόσταση του Music Assistant στην οποία θέλετε να εκτελέσετε την αναζήτηση.",
+                    "name": "Υπόσταση Music Assistant"
                 },
                 "library_only": {
-                    "description": "\u03a3\u03c5\u03bc\u03c0\u03b5\u03c1\u03af\u03bb\u03b7\u03c8\u03b7 \u03bc\u03cc\u03bd\u03bf \u03c4\u03c9\u03bd \u03b1\u03c0\u03bf\u03c4\u03b5\u03bb\u03b5\u03c3\u03bc\u03ac\u03c4\u03c9\u03bd \u03c0\u03bf\u03c5 \u03b2\u03c1\u03af\u03c3\u03ba\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03b7 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7.",
-                    "name": "\u039c\u03cc\u03bd\u03bf \u03b1\u03bd\u03c4\u03b9\u03ba\u03b5\u03af\u03bc\u03b5\u03bd\u03b1 \u03b2\u03b9\u03b2\u03bb\u03b9\u03bf\u03b8\u03ae\u03ba\u03b7\u03c2"
+                    "description": "Συμπερίληψη μόνο των αποτελεσμάτων που βρίσκονται στη βιβλιοθήκη.",
+                    "name": "Μόνο αντικείμενα βιβλιοθήκης"
                 },
                 "limit": {
-                    "description": "\u039c\u03ad\u03b3\u03b9\u03c3\u03c4\u03bf\u03c2 \u03b1\u03c1\u03b9\u03b8\u03bc\u03cc\u03c2 \u03c3\u03c4\u03bf\u03b9\u03c7\u03b5\u03af\u03c9\u03bd \u03c0\u03c1\u03bf\u03c2 \u03b5\u03c0\u03b9\u03c3\u03c4\u03c1\u03bf\u03c6\u03ae (\u03b1\u03bd\u03ac \u03c4\u03cd\u03c0\u03bf \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5).",
-                    "name": "\u039f\u03c1\u03b9\u03bf"
+                    "description": "Μέγιστος αριθμός στοιχείων προς επιστροφή (ανά τύπο πολυμέσου).",
+                    "name": "Οριο"
                 },
                 "media_type": {
-                    "description": "\u039f \u03c4\u03cd\u03c0\u03bf\u03c2 \u03c4\u03bf\u03c5 \u03c0\u03b5\u03c1\u03b9\u03b5\u03c7\u03bf\u03bc\u03ad\u03bd\u03bf\u03c5 \u03b3\u03b9\u03b1 \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7. \u039f\u03c0\u03c9\u03c2 \u03ba\u03b1\u03bb\u03bb\u03b9\u03c4\u03ad\u03c7\u03bd\u03b7\u03c2, \u03ac\u03bb\u03bc\u03c0\u03bf\u03c5\u03bc, \u03ba\u03bf\u03bc\u03bc\u03ac\u03c4\u03b9, \u03c1\u03b1\u03b4\u03b9\u03cc\u03c6\u03c9\u03bd\u03bf \u03ae \u03bb\u03af\u03c3\u03c4\u03b1 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2. \u039f\u03bb\u03bf\u03b9 \u03bf\u03b9 \u03c4\u03cd\u03c0\u03bf\u03b9 \u03b1\u03bd \u03c0\u03b1\u03c1\u03b1\u03bb\u03b5\u03b9\u03c6\u03b8\u03b5\u03af.",
-                    "name": "\u03a4\u03cd\u03c0\u03bf\u03c2(-\u03bf\u03b9) \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03bf\u03c5(-\u03c9\u03bd)"
+                    "description": "Ο τύπος του περιεχομένου για αναζήτηση. Οπως καλλιτέχνης, άλμπουμ, κομμάτι, ραδιόφωνο ή λίστα αναπαραγωγής. Ολοι οι τύποι αν παραλειφθεί.",
+                    "name": "Τύπος(-οι) πολυμέσου(-ων)"
                 },
                 "name": {
-                    "description": "\u03a4\u03bf \u03cc\u03bd\u03bf\u03bc\u03b1/\u03c4\u03af\u03c4\u03bb\u03bf\u03c2 \u03c0\u03bf\u03c5 \u03b8\u03b1 \u03b1\u03bd\u03b1\u03b6\u03b7\u03c4\u03ae\u03c3\u03b5\u03c4\u03b5.",
-                    "name": "\u039f\u03bd\u03bf\u03bc\u03b1 \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7\u03c2"
+                    "description": "Το όνομα/τίτλος που θα αναζητήσετε.",
+                    "name": "Ονομα αναζήτησης"
                 }
             },
-            "name": "\u0391\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 \u03c3\u03c4\u03bf Music Assistant"
+            "name": "Αναζήτηση στο Music Assistant"
         },
         "transfer_queue": {
-            "description": "\u039c\u03b5\u03c4\u03b1\u03c6\u03ad\u03c1\u03b5\u03b9 \u03c4\u03b7\u03bd \u03bf\u03c5\u03c1\u03ac \u03bc\u03b9\u03b1\u03c2 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae\u03c2 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 \u03c3\u03b5 \u03bc\u03b9\u03b1 \u03ac\u03bb\u03bb\u03b7.",
             "fields": {
                 "auto_play": {
-                    "description": "\u039e\u03b5\u03ba\u03b9\u03bd\u03ae\u03c3\u03c4\u03b5 \u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae \u03c4\u03b7\u03c2 \u03bf\u03c5\u03c1\u03ac\u03c2 \u03c3\u03c4\u03b7 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae-\u03c3\u03c4\u03cc\u03c7\u03bf. \u03a0\u03b1\u03c1\u03b1\u03bb\u03b5\u03af\u03c8\u03c4\u03b5 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03c7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03ae\u03c3\u03b5\u03c4\u03b5 \u03c4\u03b7\u03bd \u03c0\u03c1\u03bf\u03b5\u03c0\u03b9\u03bb\u03b5\u03b3\u03bc\u03ad\u03bd\u03b7 \u03c3\u03c5\u03bc\u03c0\u03b5\u03c1\u03b9\u03c6\u03bf\u03c1\u03ac.",
-                    "name": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03b7 \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae"
+                    "description": "Ξεκινήστε την αναπαραγωγή της ουράς στη συσκευή-στόχο. Παραλείψτε για να χρησιμοποιήσετε την προεπιλεγμένη συμπεριφορά.",
+                    "name": "Αυτόματη αναπαραγωγή"
                 },
                 "source_player": {
-                    "description": "\u0397 \u03c0\u03b7\u03b3\u03b1\u03af\u03b1 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03c9\u03bd \u03c0\u03bf\u03c5 \u03b4\u03b9\u03b1\u03b8\u03ad\u03c4\u03b5\u03b9 \u03c4\u03b7\u03bd \u03bf\u03c5\u03c1\u03ac \u03c0\u03bf\u03c5 \u03b8\u03ad\u03bb\u03b5\u03c4\u03b5 \u03bd\u03b1 \u03bc\u03b5\u03c4\u03b1\u03c6\u03ad\u03c1\u03b5\u03c4\u03b5. \u039f\u03c4\u03b1\u03bd \u03c0\u03b1\u03c1\u03b1\u03bb\u03b5\u03af\u03c0\u03b5\u03c4\u03b1\u03b9, \u03b8\u03b1 \u03c7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03b7\u03b8\u03b5\u03af \u03b7 \u03c0\u03c1\u03ce\u03c4\u03b7 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2.",
-                    "name": "\u03a0\u03b7\u03b3\u03b1\u03af\u03b1 \u03c3\u03c5\u03c3\u03ba\u03b5\u03c5\u03ae \u03b1\u03bd\u03b1\u03c0\u03b1\u03c1\u03b1\u03b3\u03c9\u03b3\u03ae\u03c2 \u03c0\u03bf\u03bb\u03c5\u03bc\u03ad\u03c3\u03c9\u03bd"
+                    "name": "Πηγαία συσκευή αναπαραγωγής πολυμέσων"
                 }
-            },
-            "name": "\u039f\u03c5\u03c1\u03ac \u03bc\u03b5\u03c4\u03b1\u03c6\u03bf\u03c1\u03ac\u03c2"
+            }
         }
     }
 }

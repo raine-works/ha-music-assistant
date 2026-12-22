@@ -6,9 +6,9 @@ The new actions live in one module, [extended.py](../custom_components/music_ass
 
 | Action | Target | What it does |
 | :--- | :--- | :--- |
-| `music_assistant.get_queue_items` | A speaker | The whole queue, a page at a time, with what it came from and its shuffle, repeat and Don't stop the music. The built-in `get_queue` has only the current and next item. |
+| `music_assistant.get_queue_items` | A speaker | The whole queue, a page at a time, with what it came from and its shuffle, repeat and Autoplay. The built-in `get_queue` can list items too (its `limit`), but not what the queue came from. |
 | `music_assistant.edit_queue` | A speaker | Play an item, move it, remove it, or resume the queue after a live input. |
-| `music_assistant.set_dont_stop_the_music` | A speaker | Turns Don't stop the music on or off for the speaker's queue. |
+| `music_assistant.set_dont_stop_the_music` | A speaker | Turns Autoplay (Don't stop the music before Music Assistant 2.11) on or off for the speaker's queue. |
 | `music_assistant.get_podcast_episodes` | A Music Assistant server | A podcast's episodes by URI, newest first, with your progress and short show notes. |
 | `music_assistant.get_party_url` | A Music Assistant server | The Party plugin's guest link. |
 

@@ -1,27 +1,27 @@
 {
     "config": {
         "abort": {
-            "already_configured": "T\u00e1 an gl\u00e9as cumraithe cheana f\u00e9in",
-            "app_get_discovery_info_failed": "Theip ar fh\u00e1il na faisn\u00e9ise maidir le haims\u00fa aipeanna Music Assistant.",
-            "app_info_failed": "Theip ar fh\u00e1il eolais faoin aip Music Assistant.",
-            "app_install_failed": "Theip ar shuite\u00e1il an aip Music Assistant.",
-            "app_start_failed": "Theip ar thos\u00fa an aip Music Assistant.",
-            "auth_error": "Earr\u00e1id f\u00edordheimhnithe, d\u00e9an iarracht ar\u00eds",
-            "auth_failed": "Theip ar fh\u00edordheimhni\u00fa, d\u00e9an iarracht ar\u00eds",
+            "already_configured": "Tá an gléas cumraithe cheana féin",
+            "app_get_discovery_info_failed": "Theip ar fháil na faisnéise maidir le haimsú aipeanna Music Assistant.",
+            "app_info_failed": "Theip ar fháil eolais faoin aip Music Assistant.",
+            "app_install_failed": "Theip ar shuiteáil an aip Music Assistant.",
+            "app_start_failed": "Theip ar thosú an aip Music Assistant.",
+            "auth_error": "Earráid fíordheimhnithe, déan iarracht arís",
+            "auth_failed": "Theip ar fhíordheimhniú, déan iarracht arís",
             "cannot_connect": "Theip ar an nascadh",
-            "invalid_server_version": "N\u00edl an leagan ceart de fhreastala\u00ed an Ch\u00fant\u00f3ra Ceoil",
-            "no_url_available": "N\u00edl aon URL ar f\u00e1il. Chun eolas a fh\u00e1il faoin earr\u00e1id seo, [f\u00e9ach ar an rann\u00f3g chabhrach]({docs_url})",
-            "unique_id_mismatch": "Baineann an URL a sol\u00e1thra\u00edodh le freastala\u00ed Music Assistant eile.",
-            "unknown": "Earr\u00e1id gan choinne"
+            "invalid_server_version": "Níl an leagan ceart de fhreastalaí an Chúntóra Ceoil",
+            "no_url_available": "Níl aon URL ar fáil. Chun eolas a fháil faoin earráid seo, [féach ar an rannóg chabhrach]({docs_url})",
+            "unique_id_mismatch": "Baineann an URL a soláthraíodh le freastalaí Music Assistant eile.",
+            "unknown": "Earráid gan choinne"
         },
         "error": {
-            "auth_failed": "Theip ar fh\u00edordheimhni\u00fa, d\u00e9an iarracht ar\u00eds",
+            "auth_failed": "Theip ar fhíordheimhniú, déan iarracht arís",
             "cannot_connect": "Theip ar an nascadh",
-            "unknown": "Earr\u00e1id gan choinne"
+            "unknown": "Earráid gan choinne"
         },
         "progress": {
-            "install_app": "Fan le do thoil go gcr\u00edochn\u00f3idh suite\u00e1il an aip Music Assistant. D\u2019fh\u00e9adfadh c\u00fapla n\u00f3im\u00e9ad a bheith i gceist leis seo.",
-            "start_app": "Fan le do thoil agus an aip Music Assistant ag tos\u00fa. D\u2019fh\u00e9adfadh c\u00fapla soicind a bheith i gceist leis seo."
+            "install_app": "Fan le do thoil go gcríochnóidh suiteáil an aip Music Assistant. D’fhéadfadh cúpla nóiméad a bheith i gceist leis seo.",
+            "start_app": "Fan le do thoil agus an aip Music Assistant ag tosú. D’fhéadfadh cúpla soicind a bheith i gceist leis seo."
         },
         "step": {
             "auth_manual": {
@@ -29,60 +29,60 @@
                     "token": "Comhartha rochtana fadsaolach"
                 },
                 "data_description": {
-                    "token": "Cruthaigh comhartha rochtana fadsaolach i socruithe do fhreastala\u00ed C\u00fant\u00f3ir Ceoil agus greamaigh anseo \u00e9"
+                    "token": "Cruthaigh comhartha rochtana fadsaolach i socruithe do fhreastalaí Cúntóir Ceoil agus greamaigh anseo é"
                 },
                 "title": "Cuir isteach comhartha rochtana fadsaolach"
             },
             "discovery_confirm": {
-                "description": "Ar mhaith leat freastala\u00ed an Ch\u00fant\u00f3ra Ceoil `{url}` a chur le C\u00fant\u00f3ir Baile?",
-                "title": "Freastala\u00ed C\u00fant\u00f3ir Ceoil a aims\u00edodh"
+                "description": "Ar mhaith leat freastalaí an Chúntóra Ceoil `{url}` a chur le Cúntóir Baile?",
+                "title": "Freastalaí Cúntóir Ceoil a aimsíodh"
             },
             "hassio_confirm": {
-                "description": "Ar mhaith leat freastala\u00ed an Ch\u00fant\u00f3ra Ceoil a chur le Home Assistant?"
+                "description": "Ar mhaith leat freastalaí an Chúntóra Ceoil a chur le Home Assistant?"
             },
             "install_app": {
-                "title": "T\u00e1 suite\u00e1il an aip tosaithe"
+                "title": "Tá suiteáil an aip tosaithe"
             },
             "manual": {
                 "data_description": {
-                    "url": "URL an fhreastala\u00ed Music Assistant"
+                    "url": "URL an fhreastalaí Music Assistant"
                 }
             },
             "on_supervisor": {
                 "data": {
-                    "use_app": "Bain \u00fas\u00e1id as an aip oifigi\u00fail Music Assistant"
+                    "use_app": "Bain úsáid as an aip oifigiúil Music Assistant"
                 },
                 "data_description": {
-                    "use_app": "Suite\u00e1lann agus seolann Home Assistant an aip duit m\u00e1s g\u00e1."
+                    "use_app": "Suiteálann agus seolann Home Assistant an aip duit más gá."
                 },
-                "description": "Ar mhaith leat an aip oifigi\u00fail Music Assistant a \u00fas\u00e1id?\n\nM\u00e1 t\u00e1 Music Assistant \u00e1 rith agat cheana f\u00e9in in aip eile, i gcoime\u00e1d\u00e1n saincheaptha, go d\u00fachais, srl., n\u00e1 roghnaigh an rogha seo.",
+                "description": "Ar mhaith leat an aip oifigiúil Music Assistant a úsáid?\n\nMá tá Music Assistant á rith agat cheana féin in aip eile, i gcoimeádán saincheaptha, go dúchais, srl., ná roghnaigh an rogha seo.",
                 "title": "Roghnaigh an modh ceangail"
             },
             "onboarding": {
-                "description": "Oscail Music Assistant agus cr\u00edochnaigh an socr\u00fa tosaigh. Leanann Home Assistant ar aghaidh go huathoibr\u00edoch nuair a bh\u00edonn an socr\u00fa cr\u00edochnaithe.",
-                "title": "Cr\u00edochnaigh socr\u00fa Music Assistant"
+                "description": "Oscail Music Assistant agus críochnaigh an socrú tosaigh. Leanann Home Assistant ar aghaidh go huathoibríoch nuair a bhíonn an socrú críochnaithe.",
+                "title": "Críochnaigh socrú Music Assistant"
             },
             "reauth_confirm": {
-                "description": "N\u00edl an comhartha f\u00edordheimhnithe don fhreastala\u00ed C\u00fant\u00f3ir Ceoil `{url}` bail\u00ed a thuilleadh. Athfh\u00edordheimhnigh le lean\u00faint ar aghaidh ag baint \u00fas\u00e1ide as an gcomhth\u00e1th\u00fa.",
-                "title": "Athfh\u00edordheimhni\u00fa ag teast\u00e1il"
+                "description": "Níl an comhartha fíordheimhnithe don fhreastalaí Cúntóir Ceoil `{url}` bailí a thuilleadh. Athfhíordheimhnigh le leanúint ar aghaidh ag baint úsáide as an gcomhtháthú.",
+                "title": "Athfhíordheimhniú ag teastáil"
             },
             "reconfigure": {
                 "data": {
                     "url": "URL"
                 },
                 "data_description": {
-                    "url": "URL an fhreastala\u00ed Music Assistant"
+                    "url": "URL an fhreastalaí Music Assistant"
                 }
             },
             "start_app": {
-                "title": "Ag tos\u00fa an aip"
+                "title": "Ag tosú an aip"
             }
         }
     },
     "entity": {
         "button": {
             "favorite_now_playing": {
-                "name": "An t-amhr\u00e1n is fearr leat faoi l\u00e1thair"
+                "name": "An t-amhrán is fearr leat faoi láthair"
             }
         },
         "media_player": {
@@ -90,89 +90,104 @@
                 "state_attributes": {
                     "sound_mode": {
                         "state": {
-                            "11ch_stereo": "Steiri\u00f3 11 chain\u00e9il",
-                            "2ch_stereo": "Steiri\u00f3 2ch",
-                            "5ch_stereo": "Steiri\u00f3 5ch",
-                            "7ch_stereo": "Steiri\u00f3 7 chain\u00e9il",
-                            "9ch_stereo": "Steiri\u00f3 9ch",
-                            "action_game": "Cluiche gn\u00edomha\u00edochta",
-                            "adventure": "Eachtra\u00edochta",
-                            "all_ch_stereo": "Steiri\u00f3 uile-chain",
+                            "11ch_stereo": "Steirió 11 chainéil",
+                            "2ch_stereo": "Steirió 2ch",
+                            "5ch_stereo": "Steirió 5ch",
+                            "7ch_stereo": "Steirió 7 chainéil",
+                            "9ch_stereo": "Steirió 9ch",
+                            "action_game": "Cluiche gníomhaíochta",
+                            "adventure": "Eachtraíochta",
+                            "all_ch_stereo": "Steirió uile-chain",
                             "amsterdam": "Halla in Amsterdam",
-                            "arena": "R\u00e9imse",
-                            "bass_booster": "Teannd\u00e1ileog dord",
-                            "bottom_line": "An Bunl\u00edne",
-                            "cellar_club": "Club an tSeil\u00e9ir",
+                            "arena": "Réimse",
+                            "bass_booster": "Teanndáileog dord",
+                            "bottom_line": "An Bunlíne",
+                            "cellar_club": "Club an tSeiléir",
                             "chamber": "Seomra",
                             "concert": "Ceolchoirm bheo",
-                            "disco": "Diosc\u00f3",
-                            "drama": "Dr\u00e1ma",
+                            "disco": "Dioscó",
+                            "drama": "Dráma",
                             "enhanced": "Feabhsaithe",
                             "frankfurt": "Halla i Frankfurt",
                             "freiburg": "Eaglais i Freiburg",
                             "game": "Cluiche",
                             "jazz_club": "Club snagcheoil",
-                            "mono_movie": "Scann\u00e1n Mono",
-                            "movie": "Scann\u00e1n",
-                            "munich": "Halla i M\u00fcnchen",
-                            "munich_a": "Halla i M\u00fcnchen A",
-                            "munich_b": "Halla i M\u00fcnchen B",
+                            "mono_movie": "Scannán Mono",
+                            "movie": "Scannán",
+                            "munich": "Halla i München",
+                            "munich_a": "Halla i München A",
+                            "munich_b": "Halla i München B",
                             "music": "Ceol",
-                            "music_video": "F\u00edse\u00e1n ceoil",
+                            "music_video": "Físeán ceoil",
                             "my_surround": "Mo thimpeallacht",
                             "off": "As",
-                            "pavilion": "Pailli\u00fan",
-                            "recital_opera": "Ceoldr\u00e1ma/Ceoldr\u00e1ma",
-                            "roleplaying_game": "Cluiche r\u00f3lghlacadh",
+                            "pavilion": "Pailliún",
+                            "recital_opera": "Ceoldráma/Ceoldráma",
+                            "roleplaying_game": "Cluiche rólghlacadh",
                             "roxy_theatre": "Amharclann an Roxy",
                             "royaumont": "Eaglais i Royaumont",
-                            "sci-fi": "Ficsean eola\u00edochta",
-                            "spectacle": "Speict\u00e9al",
-                            "sports": "Sp\u00f3irt",
-                            "standard": "Caighde\u00e1nach",
-                            "stereo": "Steiri\u00f3",
-                            "straight": "D\u00edreach",
+                            "sci-fi": "Ficsean eolaíochta",
+                            "spectacle": "Speictéal",
+                            "sports": "Spóirt",
+                            "standard": "Caighdeánach",
+                            "stereo": "Steirió",
+                            "straight": "Díreach",
                             "stuttgart": "Halla i Stuttgart",
-                            "surr_decoder": "D\u00edch\u00f3d\u00f3ir timpeall",
-                            "talk_show": "Se\u00f3 cainte",
+                            "surr_decoder": "Díchódóir timpeall",
+                            "talk_show": "Seó cainte",
                             "target": "Sprioc",
-                            "tokyo": "Eaglais i dT\u00f3iceo",
-                            "tv_program": "Cl\u00e1r teilif\u00edse",
-                            "usa_a": "Halla sna St\u00e1it Aontaithe A",
-                            "usa_b": "Halla sna St\u00e1it Aontaithe B",
-                            "vienna": "Halla i V\u00edn",
-                            "village_gate": "Geata an tSr\u00e1idbhaile",
-                            "village_vanguard": "Garda Ceannr\u00f3da\u00edoch an tSr\u00e1idbhaile",
-                            "warehouse_loft": "Loft st\u00f3rais"
+                            "tokyo": "Eaglais i dTóiceo",
+                            "tv_program": "Clár teilifíse",
+                            "usa_a": "Halla sna Stáit Aontaithe A",
+                            "usa_b": "Halla sna Stáit Aontaithe B",
+                            "vienna": "Halla i Vín",
+                            "village_gate": "Geata an tSráidbhaile",
+                            "village_vanguard": "Garda Ceannródaíoch an tSráidbhaile",
+                            "warehouse_loft": "Loft stórais"
                         }
                     }
                 }
             }
         },
         "number": {
+            "audio_delay": {
+                "name": "Moill fuaime"
+            },
+            "balance": {
+                "name": "Cothromaíocht"
+            },
             "bass": {
                 "name": "Dord"
             },
             "dialogue_level": {
-                "name": "Leibh\u00e9al idirphl\u00e9"
+                "name": "Leibhéal idirphlé"
             },
             "dialogue_lift": {
-                "name": "Ardaitheoir idirphl\u00e9"
+                "name": "Ardaitheoir idirphlé"
             },
             "dts_dialogue_control": {
-                "name": "Rial\u00fa idirphl\u00e9 DTS"
+                "name": "Rialú idirphlé DTS"
             },
             "equalizer_high": {
-                "name": "Cothrom\u00f3ir ard"
+                "name": "Cothromóir ard"
             },
             "equalizer_low": {
-                "name": "Cothrom\u00f3ir \u00edseal"
+                "name": "Cothromóir íseal"
             },
             "equalizer_mid": {
-                "name": "Cothrom\u00f3ir l\u00e1r"
+                "name": "Cothromóir lár"
+            },
+            "music_surround_level": {
+                "name": "Leibhéal timpeall fuaime (ceol)"
+            },
+            "sub_crossover": {
+                "name": "Tras-minicíocht an fho-woofer"
             },
             "subwoofer_volume": {
                 "name": "Toirt an fho-fhuaimeora"
+            },
+            "surround_level": {
+                "name": "Leibhéal fuaime timpeallaí (teilifís)"
             },
             "treble": {
                 "name": "Tribil"
@@ -186,81 +201,81 @@
                 }
             },
             "equalizer_mode": {
-                "name": "M\u00f3d cothrom\u00f3ra",
+                "name": "Mód cothromóra",
                 "state": {
                     "auto": "Uath",
-                    "bypass": "Seachbh\u00f3thar",
-                    "manual": "L\u00e1mhleabhar"
+                    "bypass": "Seachbhóthar",
+                    "manual": "Lámhleabhar"
                 }
             },
             "link_audio_delay": {
                 "name": "Moill fuaime nasc",
                 "state": {
-                    "audio_sync": "Sioncr\u00f3n\u00fa fuaime",
-                    "audio_sync_off": "Sioncr\u00f3n\u00fa fuaime m\u00fachta",
-                    "audio_sync_on": "Sioncr\u00f3n\u00fa fuaime ar si\u00fal",
+                    "audio_sync": "Sioncrónú fuaime",
+                    "audio_sync_off": "Sioncrónú fuaime múchta",
+                    "audio_sync_on": "Sioncrónú fuaime ar siúl",
                     "balanced": "Cothromaithe",
-                    "lip_sync": "Sioncr\u00f3n\u00fa liopa\u00ed"
+                    "lip_sync": "Sioncrónú liopaí"
                 }
             },
             "link_audio_quality": {
-                "name": "C\u00e1il\u00edocht fuaime an naisc",
+                "name": "Cáilíocht fuaime an naisc",
                 "state": {
-                    "compressed": "Comhbhr\u00faite",
-                    "uncompressed": "Gan chomhbhr\u00fa"
+                    "compressed": "Comhbhrúite",
+                    "uncompressed": "Gan chomhbhrú"
                 }
             },
             "link_control": {
-                "name": "Rial\u00fa nasc",
+                "name": "Rialú nasc",
                 "state": {
                     "speed": "Luas",
-                    "stability": "Cobhsa\u00edocht",
-                    "standard": "Caighde\u00e1nach"
+                    "stability": "Cobhsaíocht",
+                    "standard": "Caighdeánach"
                 }
             },
             "sleep": {
-                "name": "Uainead\u00f3ir codlata",
+                "name": "Uaineadóir codlata",
                 "state": {
                     "0": "As",
-                    "120": "120 n\u00f3im\u00e9ad",
-                    "30": "30 n\u00f3im\u00e9ad",
-                    "60": "60 n\u00f3im\u00e9ad",
-                    "90": "90 n\u00f3im\u00e9ad"
+                    "120": "120 nóiméad",
+                    "30": "30 nóiméad",
+                    "60": "60 nóiméad",
+                    "90": "90 nóiméad"
                 }
             },
             "surround_decoder_type": {
-                "name": "Cine\u00e1l d\u00edch\u00f3d\u00f3ra timpeall",
+                "name": "Cineál díchódóra timpeall",
                 "state": {
                     "auto": "Uath",
                     "dolby_pl": "Dolby ProLogic",
                     "dolby_pl2x_game": "Cluiche Dolby ProLogic 2x",
-                    "dolby_pl2x_movie": "Scann\u00e1n Dolby ProLogic 2x",
+                    "dolby_pl2x_movie": "Scannán Dolby ProLogic 2x",
                     "dolby_pl2x_music": "Ceol Dolby ProLogic 2x",
                     "dolby_surround": "Dolby Surround",
-                    "dts_neo6_cinema": "DTS Neo:6 Picti\u00farlann",
+                    "dts_neo6_cinema": "DTS Neo:6 Pictiúrlann",
                     "dts_neo6_music": "DTS Neo:6 Ceol",
                     "dts_neural_x": "DTS Neural:X",
-                    "toggle": "Scor\u00e1naigh"
+                    "toggle": "Scoránaigh"
                 }
             },
             "tone_control_mode": {
-                "name": "M\u00f3d rialaithe toin",
+                "name": "Mód rialaithe toin",
                 "state": {
                     "auto": "Uath",
-                    "bypass": "Seachbh\u00f3thar",
-                    "manual": "L\u00e1mhleabhar"
+                    "bypass": "Seachbhóthar",
+                    "manual": "Lámhleabhar"
                 }
             }
         },
         "switch": {
             "adaptive_drc": {
-                "name": "DRC Oiri\u00fanaitheach"
+                "name": "DRC Oiriúnaitheach"
             },
             "bass_extension": {
-                "name": "S\u00edneadh dord"
+                "name": "Síneadh dord"
             },
             "clear_voice": {
-                "name": "Guth soil\u00e9ir"
+                "name": "Guth soiléir"
             },
             "enhancer": {
                 "name": "Feabhsaitheoir"
@@ -268,11 +283,29 @@
             "extra_bass": {
                 "name": "Dord breise"
             },
+            "ir_repeater": {
+                "name": "Athamhach IR"
+            },
+            "ir_signal_light": {
+                "name": "Solas comharthaíochta infridhearg"
+            },
+            "loudness": {
+                "name": "Airde fuaime"
+            },
+            "night_mode": {
+                "name": "Mód oíche"
+            },
             "party_mode": {
-                "name": "M\u00f3d c\u00f3isire"
+                "name": "Mód cóisire"
             },
             "pure_direct": {
-                "name": "D\u00edreach \u00edon"
+                "name": "Díreach íon"
+            },
+            "queue_autoplay": {
+                "name": "Uathsheinm"
+            },
+            "queue_crossfade": {
+                "name": "Trasfháedú"
             },
             "speaker_a": {
                 "name": "Cainteoir A"
@@ -280,56 +313,86 @@
             "speaker_b": {
                 "name": "Cainteoir B"
             },
+            "speech_enhancement": {
+                "name": "Feabhsú cainte"
+            },
+            "status_light": {
+                "name": "Solas stádais"
+            },
+            "sub_enabled": {
+                "name": "Fo-dhoordhóir"
+            },
             "surround_3d": {
                 "name": "Timpeall 3D"
+            },
+            "surround_enabled": {
+                "name": "Callairí timpeallachta"
+            },
+            "surround_mode": {
+                "name": "Fuaim thimpeallach lán-toirte don cheol"
+            },
+            "touch_controls": {
+                "name": "Rialuithe tadhaill"
+            },
+            "trueplay": {
+                "name": "Trueplay"
             }
         },
         "text": {
             "network_name": {
-                "name": "Ainm an l\u00edonra"
+                "name": "Ainm an líonra"
             }
         }
     },
     "exceptions": {
         "app_not_running": {
-            "message": "N\u00edl an aip {app} ag rith go f\u00f3ill."
+            "message": "Níl an aip {app} ag rith go fóill."
         },
         "dashboard_display_not_available": {
-            "message": "N\u00edl an taispe\u00e1int {display} ar f\u00e1il."
+            "message": "Níl an taispeáint {display} ar fáil."
         },
         "dashboard_invalid_media_type": {
-            "message": "N\u00ed ghlacann taispe\u00e1ntais deais ach leis an gcine\u00e1l \u00e1bhair mhe\u00e1n {expected}; fuarthas {media_type}."
+            "message": "Ní ghlacann taispeántais deais ach leis an gcineál ábhair mheán {expected}; fuarthas {media_type}."
         },
         "dashboard_media_not_found": {
-            "message": "N\u00edor aims\u00edodh an me\u00e1n {media_content_id}."
+            "message": "Níor aimsíodh an meán {media_content_id}."
         },
         "dashboard_now_playing_requires_player": {
-            "message": "Teasta\u00edonn imreoir \u00f3n deais {dashboard}; bh\u00ed {expected} ag teast\u00e1il."
+            "message": "Teastaíonn imreoir ón deais {dashboard}; bhí {expected} ag teastáil."
         },
         "dashboard_player_not_available": {
-            "message": "N\u00edl an t-imreoir {player_id} ar eolas n\u00f3 n\u00edl s\u00e9 nochta do Home Assistant."
+            "message": "Níl an t-imreoir {player_id} ar eolas nó níl sé nochta do Home Assistant."
         },
         "dashboard_type_not_supported": {
-            "message": "N\u00ed thaca\u00edonn an taispe\u00e1int {display} leis an deais {dashboard}; bh\u00ed ceann de na nithe seo a leanas ag teast\u00e1il: {valid_ids}."
+            "message": "Ní thacaíonn an taispeáint {display} leis an deais {dashboard}; bhí ceann de na nithe seo a leanas ag teastáil: {valid_ids}."
         },
         "dashboard_unknown_type": {
-            "message": "N\u00edl an deais {dashboard} ar eolas; bh\u00ed ceann de na nithe seo a leanas ag teast\u00e1il: {valid_ids}."
+            "message": "Níl an deais {dashboard} ar eolas; bhí ceann de na nithe seo a leanas ag teastáil: {valid_ids}."
+        },
+        "no_active_queue": {
+            "message": "Níl an t-imreoir ag seinm ó scuaine Music Assistant."
+        },
+        "offset_needs_limit": {
+            "message": "Éilíonn fritháireamh teorainn atá níos mó ná 0."
+        },
+        "server_too_old": {
+            "message": "Teastaíonn leagan níos nuaí de fhreastalaí Music Assistant don ghníomh seo."
         },
         "tts_entity_not_available": {
-            "message": "N\u00edl an t-eintiteas t\u00e9acs-go-hurlabhra {entity_id} ar f\u00e1il."
+            "message": "Níl an t-eintiteas téacs-go-hurlabhra {entity_id} ar fáil."
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "Seice\u00e1il an bhfuil nuashonruithe ar f\u00e1il don fhreastala\u00ed agus/n\u00f3 don chomhth\u00e1th\u00fa C\u00fant\u00f3ir Ceoil.",
-            "title": "N\u00edl an leagan ceart de fhreastala\u00ed an Ch\u00fant\u00f3ra Ceoil"
+            "description": "Seiceáil an bhfuil nuashonruithe ar fáil don fhreastalaí agus/nó don chomhtháthú Cúntóir Ceoil.",
+            "title": "Níl an leagan ceart de fhreastalaí an Chúntóra Ceoil"
         }
     },
     "selector": {
         "album_type": {
             "options": {
                 "album": "Albam",
-                "compilation": "Tioms\u00fa",
+                "compilation": "Tiomsú",
                 "ep": "EP",
                 "single": "Singil",
                 "unknown": "Anaithnid"
@@ -341,37 +404,37 @@
                 "next": "Seinn ina dhiaidh sin",
                 "play": "Seinn",
                 "replace": "Seinn anois agus glan an scuaine",
-                "replace_next": "Seinn an ch\u00e9ad cheann eile agus glan an scuaine"
+                "replace_next": "Seinn an chéad cheann eile agus glan an scuaine"
             }
         },
         "media_type": {
             "options": {
                 "album": "Albam",
-                "artist": "Eala\u00edont\u00f3ir",
+                "artist": "Ealaíontóir",
                 "audiobook": "Leabhar fuaime",
-                "folder": "Fillte\u00e1n",
+                "folder": "Fillteán",
                 "playlist": "Seinmliosta",
                 "podcast": "Podchraoladh",
-                "radio": "Raidi\u00f3",
+                "radio": "Raidió",
                 "track": "Rian"
             }
         },
         "order_by": {
             "options": {
-                "artist_name": "Ainm an eala\u00edont\u00f3ra",
-                "artist_name_desc": "Ainm an eala\u00edont\u00f3ra (tuairisc)",
-                "last_played": "Imr\u00edodh an uair dheireanach",
-                "last_played_desc": "Imr\u00edodh an uair dheireanach (tuairisc)",
+                "artist_name": "Ainm an ealaíontóra",
+                "artist_name_desc": "Ainm an ealaíontóra (tuairisc)",
+                "last_played": "Imríodh an uair dheireanach",
+                "last_played_desc": "Imríodh an uair dheireanach (tuairisc)",
                 "name": "Ainm",
                 "name_desc": "Ainm (tuairisc)",
-                "play_count": "L\u00edon na s\u00fagartha",
-                "play_count_desc": "L\u00edon na s\u00fagartha (tuairisc)",
+                "play_count": "Líon na súgartha",
+                "play_count_desc": "Líon na súgartha (tuairisc)",
                 "position": "Seasamh",
                 "position_desc": "Seasamh (tuairisc)",
                 "random": "Randamach",
-                "random_play_count": "Randamach + is l\u00fa a imr\u00edodh",
-                "sort_name": "Ainm s\u00f3rt\u00e1la",
-                "sort_name_desc": "Ainm s\u00f3rt\u00e1la (tuairisc)",
+                "random_play_count": "Randamach + is lú a imríodh",
+                "sort_name": "Ainm sórtála",
+                "sort_name_desc": "Ainm sórtála (tuairisc)",
                 "timestamp_added": "Cuireadh leis",
                 "timestamp_added_desc": "Curtha leis (tuairisc)",
                 "year": "Bliain",
@@ -381,157 +444,174 @@
     },
     "services": {
         "get_library": {
-            "description": "Aisghabhann s\u00e9 m\u00edreanna \u00f3 leabharlann C\u00fant\u00f3ir Ceoil.",
+            "description": "Aisghabhann sé míreanna ó leabharlann Cúntóir Ceoil.",
             "fields": {
                 "album_artists_only": {
-                    "description": "N\u00e1 cuir ach eala\u00edont\u00f3ir\u00ed albam ar ais nuair a bh\u00edonn m\u00edreanna leabharlainne na n-eala\u00edont\u00f3ir\u00ed \u00e1 liost\u00e1il.",
-                    "name": "Cumasaigh scagaire eala\u00edont\u00f3ir\u00ed albam (don leabharlann eala\u00edont\u00f3ir\u00ed amh\u00e1in)"
+                    "description": "Ná cuir ach ealaíontóirí albam ar ais nuair a bhíonn míreanna leabharlainne na n-ealaíontóirí á liostáil.",
+                    "name": "Cumasaigh scagaire ealaíontóirí albam (don leabharlann ealaíontóirí amháin)"
                 },
                 "album_type": {
-                    "description": "Scag albaim de r\u00e9ir cine\u00e1il.",
-                    "name": "Scagaire cine\u00e1l albaim (leabharlann albam amh\u00e1in)"
+                    "description": "Scag albaim de réir cineáil.",
+                    "name": "Scagaire cineál albaim (leabharlann albam amháin)"
                 },
                 "config_entry_id": {
-                    "description": "Roghnaigh an c\u00e1s C\u00fant\u00f3ir Ceoil chun an cuardach a dh\u00e9anamh air.",
-                    "name": "C\u00e1s C\u00fant\u00f3ir Ceoil"
+                    "description": "Roghnaigh an cás Cúntóir Ceoil chun an cuardach a dhéanamh air.",
+                    "name": "Cás Cúntóir Ceoil"
                 },
                 "limit": {
-                    "description": "Uasmh\u00e9id earra\u00ed le tabhairt ar ais.",
+                    "description": "Uasmhéid earraí le tabhairt ar ais.",
                     "name": "Teorainn"
                 },
                 "media_type": {
-                    "description": "An cine\u00e1l me\u00e1n a n-iarrfar sonra\u00ed ina leith.",
-                    "name": "Cine\u00e1l me\u00e1n"
+                    "description": "An cineál meán a n-iarrfar sonraí ina leith.",
+                    "name": "Cineál meán"
                 },
                 "offset": {
-                    "description": "Frith\u00e1ireamh chun an liosta a thos\u00fa.",
-                    "name": "Frith\u00e1ireamh"
+                    "description": "Fritháireamh chun an liosta a thosú.",
+                    "name": "Fritháireamh"
                 },
                 "order_by": {
-                    "description": "S\u00f3rt\u00e1il an liosta de r\u00e9ir an r\u00e9imse seo.",
-                    "name": "Ord\u00fa de r\u00e9ir"
+                    "description": "Sórtáil an liosta de réir an réimse seo.",
+                    "name": "Ordú de réir"
                 },
                 "search": {
-                    "description": "Teaghr\u00e1n cuardaigh roghnach chun cuardach a dh\u00e9anamh tr\u00edd an leabharlann seo.",
+                    "description": "Teaghrán cuardaigh roghnach chun cuardach a dhéanamh tríd an leabharlann seo.",
                     "name": "Cuardaigh"
                 },
                 "username": {
-                    "description": "Ainm \u00fas\u00e1ideora an Ch\u00fant\u00f3ra Ceoil a \u00fas\u00e1ideadh don iarratas seo. M\u00e1 shol\u00e1thra\u00edtear an t-ainm \u00fas\u00e1ideora, measfar scagair\u00ed cumraithe an tsol\u00e1thra\u00ed at\u00e1 ag an \u00fas\u00e1ideoir.",
-                    "name": "Ainm \u00fas\u00e1ideora"
+                    "description": "Ainm úsáideora an Chúntóra Ceoil a úsáideadh don iarratas seo. Má sholáthraítear an t-ainm úsáideora, measfar scagairí cumraithe an tsoláthraí atá ag an úsáideoir.",
+                    "name": "Ainm úsáideora"
                 }
             },
-            "name": "Faigh m\u00edreanna leabharlainne",
+            "name": "Faigh míreanna leabharlainne",
             "sections": {
                 "pagination": {
-                    "name": "Leathanach\u00fa"
+                    "name": "Leathanachú"
                 }
             }
         },
         "get_queue": {
-            "description": "Aisghabhann s\u00e9 sonra\u00ed na scuaine at\u00e1 gn\u00edomhach faoi l\u00e1thair de sheinnteoir C\u00fant\u00f3ir Ceoil."
+            "fields": {
+                "limit": {
+                    "description": "Uasmhlíon na n-ítimí scuaine le cur ar ais. Fág mar 0 é chun sonraí na scuaine amháin a chur ar ais.",
+                    "name": "Teorainn"
+                },
+                "offset": {
+                    "description": "Líon na n-ítimí sa scuaine atá le scipeáil. Teastaíonn teorainn.",
+                    "name": "Fritháireamh"
+                },
+                "username": {
+                    "description": "Ainm úsáideora Music Assistant a úsáidtear chun míreanna sa scuaine a iarraidh. Teipeann ar an iarratas mura bhfuil cead ag an úsáideoir seo rochtain a fháil ar an seinnteoir. De réir réamhshocraithe, is é an t-úsáideoir Music Assistant atá nasctha leis an úsáideoir Home Assistant a dhéanann an t-iarratas a úsáidtear. Mura bhfuil úsáideoir nasctha ann, déantar an t-iarratas tríd an gcuntas réamhshocraithe.",
+                    "name": "Ainm úsáideora"
+                }
+            }
         },
         "play_announcement": {
-            "description": "Seinneann s\u00e9 f\u00f3gra ar seinnteoir C\u00fant\u00f3ir Ceoil le roghanna rialaithe n\u00edos m\u00edne.",
+            "description": "Seinneann sé fógra ar seinnteoir Cúntóir Ceoil le roghanna rialaithe níos míne.",
             "fields": {
                 "announce_volume": {
-                    "description": "Bain \u00fas\u00e1id as leibh\u00e9al toirte \u00e9igeantach don fh\u00f3gra. N\u00e1 h\u00fas\u00e1id an r\u00e9amhshocr\u00fa imreora.",
-                    "name": "F\u00f3graigh an toirt"
+                    "description": "Bain úsáid as leibhéal toirte éigeantach don fhógra. Ná húsáid an réamhshocrú imreora.",
+                    "name": "Fógraigh an toirt"
                 },
                 "message": {
-                    "description": "T\u00e9acs le f\u00f3gairt, \u00e1 labhairt ag an eintiteas t\u00e9acs-go-hurlabhra roghnaithe. Cuir teachtaireacht n\u00f3 URL ar f\u00e1il.",
+                    "description": "Téacs le fógairt, á labhairt ag an eintiteas téacs-go-hurlabhra roghnaithe. Cuir teachtaireacht nó URL ar fáil.",
                     "name": "Teachtaireacht"
                 },
                 "pre_announce_url": {
-                    "description": "URL chuig an bhfuaim r\u00e9amhfh\u00f3gra.",
-                    "name": "URL r\u00e9amhfh\u00f3gartha"
+                    "description": "URL chuig an bhfuaim réamhfhógra.",
+                    "name": "URL réamhfhógartha"
                 },
                 "tts_entity_id": {
-                    "description": "Eintiteas t\u00e9acs-go-hurlabhra a l\u00e9ann an teachtaireacht. Riachtanach nuair a thugtar teachtaireacht.",
-                    "name": "Eintiteas t\u00e9acs-go-hurlabhra"
+                    "description": "Eintiteas téacs-go-hurlabhra a léann an teachtaireacht. Riachtanach nuair a thugtar teachtaireacht.",
+                    "name": "Eintiteas téacs-go-hurlabhra"
                 },
                 "url": {
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "Bain \u00fas\u00e1id as fuaim r\u00e9amhfh\u00f3gra don fh\u00f3gra. N\u00e1 h\u00fas\u00e1id an fhuaim r\u00e9amhshocraithe don seinnteoir.",
-                    "name": "\u00das\u00e1id r\u00e9amhfh\u00f3gra"
+                    "description": "Bain úsáid as fuaim réamhfhógra don fhógra. Ná húsáid an fhuaim réamhshocraithe don seinnteoir.",
+                    "name": "Úsáid réamhfhógra"
                 }
             },
-            "name": "Seinn f\u00f3gra"
+            "name": "Seinn fógra"
         },
         "play_media": {
-            "description": "Seinneann s\u00e9 me\u00e1in ar seinnteoir C\u00fant\u00f3ir Ceoil le roghanna rialaithe n\u00edos m\u00edne.",
+            "description": "Seinneann sé meáin ar seinnteoir Cúntóir Ceoil le roghanna rialaithe níos míne.",
             "fields": {
                 "album": {
-                    "description": "Agus rian \u00e1 shonr\u00fa de r\u00e9ir ainm sa r\u00e9imse ID Me\u00e1n, is f\u00e9idir leat tortha\u00ed a shrianadh de r\u00e9ir ainm an albaim seo go roghnach.",
+                    "description": "Agus rian á shonrú de réir ainm sa réimse ID Meán, is féidir leat torthaí a shrianadh de réir ainm an albaim seo go roghnach.",
                     "name": "Ainm an albaim"
                 },
                 "artist": {
-                    "description": "Agus rian n\u00f3 albam \u00e1 shonr\u00fa de r\u00e9ir ainm sa r\u00e9imse ID Me\u00e1n, is f\u00e9idir leat tortha\u00ed a shrianadh de r\u00e9ir ainm an eala\u00edont\u00f3ra seo, m\u00e1s mian leat.",
-                    "name": "Ainm an eala\u00edont\u00f3ra"
+                    "description": "Agus rian nó albam á shonrú de réir ainm sa réimse ID Meán, is féidir leat torthaí a shrianadh de réir ainm an ealaíontóra seo, más mian leat.",
+                    "name": "Ainm an ealaíontóra"
                 },
                 "enqueue": {
-                    "description": "M\u00e1s ceart an t-\u00e1bhar a sheinm anois n\u00f3 a chur leis an scuaine.",
+                    "description": "Más ceart an t-ábhar a sheinm anois nó a chur leis an scuaine.",
                     "name": "Cuir i scuaine"
                 },
                 "media_id": {
-                    "description": "URI n\u00f3 ainm na m\u00edre is mian leat a sheinm. Sonraigh liosta m\u00e1s mian leat roinnt m\u00edreanna a sheinm/a chur sa scuaine.",
-                    "name": "Aitheantais na Me\u00e1n"
+                    "description": "URI nó ainm na míre is mian leat a sheinm. Sonraigh liosta más mian leat roinnt míreanna a sheinm/a chur sa scuaine.",
+                    "name": "Aitheantais na Meán"
                 },
                 "media_type": {
-                    "description": "An cine\u00e1l \u00e1bhair at\u00e1 le seinm. Mar shampla eala\u00edont\u00f3ir, albam, rian n\u00f3 seinmliosta. Cinnfear go huathoibr\u00edoch \u00e9 mura bhf\u00e1gtar ar l\u00e1r \u00e9.",
-                    "name": "Cine\u00e1l me\u00e1n"
+                    "description": "An cineál ábhair atá le seinm. Mar shampla ealaíontóir, albam, rian nó seinmliosta. Cinnfear go huathoibríoch é mura bhfágtar ar lár é.",
+                    "name": "Cineál meán"
                 },
                 "radio_mode": {
-                    "description": "Cumasaigh m\u00f3d raidi\u00f3 chun seinmliosta a ghini\u00faint go huathoibr\u00edoch bunaithe ar an rogha.",
-                    "name": "Cumasaigh m\u00f3d raidi\u00f3"
+                    "description": "Cumasaigh mód raidió chun seinmliosta a ghiniúint go huathoibríoch bunaithe ar an rogha.",
+                    "name": "Cumasaigh mód raidió"
+                },
+                "shuffle": {
+                    "description": "Cibé acu an t-ábhar a sheinm in ord randamach. Ní bhaineann sé seo ach leis an gcás ina dtosaíonn an t-ábhar á sheinm láithreach. Mura sonraítear é, is é an socrú measctha sa scuaine agus cineál an ábhair a chinnfidh an scéal.",
+                    "name": "Suaitheadh"
                 },
                 "start_item": {
-                    "description": "An mh\u00edr \u00f3nar cheart t\u00fas a chur leis an athsheinm, in \u00e1it na ch\u00e9ad mh\u00edre. Bain \u00fas\u00e1id as `latest` chun podchraoladh a sheinm \u00f3n eipeas\u00f3id is d\u00e9ana\u00ed, n\u00f3 cuir isteach an URI, an ID n\u00f3 cuid den ainm (tr\u00ed charachtar ar a laghad) den rian n\u00f3 den eipeas\u00f3id \u00f3nar cheart tos\u00fa.",
-                    "name": "M\u00edr tosaigh"
+                    "description": "An mhír ónar cheart tús a chur leis an athsheinm, in áit na chéad mhíre. Bain úsáid as `latest` chun podchraoladh a sheinm ón eipeasóid is déanaí, nó cuir isteach an URI, an ID nó cuid den ainm (trí charachtar ar a laghad) den rian nó den eipeasóid ónar cheart tosú.",
+                    "name": "Mír tosaigh"
                 },
                 "username": {
-                    "name": "Ainm \u00fas\u00e1ideora"
+                    "name": "Ainm úsáideora"
                 }
             },
-            "name": "Seinn me\u00e1in"
+            "name": "Seinn meáin"
         },
         "search": {
-            "description": "D\u00e9anann s\u00e9 cuardach domhanda ar leabharlann an Ch\u00fant\u00f3ra Ceoil agus ar gach sol\u00e1thra\u00ed.",
+            "description": "Déanann sé cuardach domhanda ar leabharlann an Chúntóra Ceoil agus ar gach soláthraí.",
             "fields": {
                 "album": {
-                    "description": "Agus ainm riain \u00e1 shonr\u00fa agat sa r\u00e9imse ainm, is f\u00e9idir leat na tortha\u00ed a shrianadh de r\u00e9ir ainm an albaim seo go roghnach.",
+                    "description": "Agus ainm riain á shonrú agat sa réimse ainm, is féidir leat na torthaí a shrianadh de réir ainm an albaim seo go roghnach.",
                     "name": "Ainm an albaim"
                 },
                 "artist": {
-                    "description": "Agus ainm riain n\u00f3 albaim \u00e1 shonr\u00fa agat sa r\u00e9imse ainm, is f\u00e9idir leat na tortha\u00ed a shrianadh de r\u00e9ir ainm an eala\u00edont\u00f3ra seo m\u00e1s mian leat.",
-                    "name": "Ainm an eala\u00edont\u00f3ra"
+                    "description": "Agus ainm riain nó albaim á shonrú agat sa réimse ainm, is féidir leat na torthaí a shrianadh de réir ainm an ealaíontóra seo más mian leat.",
+                    "name": "Ainm an ealaíontóra"
                 },
                 "config_entry_id": {
-                    "description": "Roghnaigh an c\u00e1s C\u00fant\u00f3ir Ceoil chun an cuardach a dh\u00e9anamh air.",
-                    "name": "C\u00e1s C\u00fant\u00f3ir Ceoil"
+                    "description": "Roghnaigh an cás Cúntóir Ceoil chun an cuardach a dhéanamh air.",
+                    "name": "Cás Cúntóir Ceoil"
                 },
                 "library_only": {
-                    "description": "N\u00e1 cuir san \u00e1ireamh ach tortha\u00ed at\u00e1 sa leabharlann.",
-                    "name": "M\u00edreanna leabharlainne amh\u00e1in"
+                    "description": "Ná cuir san áireamh ach torthaí atá sa leabharlann.",
+                    "name": "Míreanna leabharlainne amháin"
                 },
                 "limit": {
-                    "description": "Uasmh\u00e9id m\u00edreanna le tabhairt ar ais (in aghaidh an chine\u00e1il me\u00e1n).",
+                    "description": "Uasmhéid míreanna le tabhairt ar ais (in aghaidh an chineáil meán).",
                     "name": "Teorainn"
                 },
                 "media_type": {
-                    "description": "An cine\u00e1l \u00e1bhair at\u00e1 le cuardach. Mar shampla eala\u00edont\u00f3ir, albam, rian, raidi\u00f3, n\u00f3 seinmliosta. Gach cine\u00e1l mura bhfuil s\u00e9 sin le feice\u00e1il.",
-                    "name": "Cine\u00e1l(acha) me\u00e1n"
+                    "description": "An cineál ábhair atá le cuardach. Mar shampla ealaíontóir, albam, rian, raidió, nó seinmliosta. Gach cineál mura bhfuil sé sin le feiceáil.",
+                    "name": "Cineál(acha) meán"
                 },
                 "name": {
                     "description": "An t-ainm/teideal le cuardach.",
                     "name": "Ainm cuardaigh"
                 },
                 "username": {
-                    "name": "Ainm \u00fas\u00e1ideora"
+                    "name": "Ainm úsáideora"
                 }
             },
-            "name": "Cuardaigh C\u00fant\u00f3ir Ceoil",
+            "name": "Cuardaigh Cúntóir Ceoil",
             "sections": {
                 "search_options": {
                     "name": "Roghanna cuardaigh"
@@ -539,17 +619,14 @@
             }
         },
         "transfer_queue": {
-            "description": "Aistr\u00edonn s\u00e9 scuaine imreora chuig imreoir eile.",
             "fields": {
                 "auto_play": {
-                    "description": "Tosaigh ag seinm an scuaine ar an imreoir sprice. N\u00e1 h\u00fas\u00e1id an t-iompar r\u00e9amhshocraithe."
+                    "description": "Tosaigh ag seinm an scuaine ar an imreoir sprice. Ná húsáid an t-iompar réamhshocraithe."
                 },
                 "source_player": {
-                    "description": "An seinnteoir me\u00e1n foinseach a bhfuil an scuaine is mian leat a aistri\u00fa ann. Nuair a fh\u00e1gtar ar l\u00e1r \u00e9, \u00fas\u00e1idfear an ch\u00e9ad seinnteoir at\u00e1 ag seinm.",
-                    "name": "Imreoir me\u00e1n foinse"
+                    "name": "Imreoir meán foinse"
                 }
-            },
-            "name": "Scuaine aistrithe"
+            }
         }
     }
 }
