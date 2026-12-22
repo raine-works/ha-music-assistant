@@ -1,51 +1,51 @@
 {
     "config": {
         "abort": {
-            "already_configured": "\u05ea\u05e6\u05d5\u05e8\u05ea \u05d4\u05d4\u05ea\u05e7\u05df \u05db\u05d1\u05e8 \u05e0\u05e7\u05d1\u05e2\u05d4",
-            "already_in_progress": "\u05d6\u05e8\u05d9\u05de\u05ea \u05d4\u05ea\u05e6\u05d5\u05e8\u05d4 \u05db\u05d1\u05e8 \u05de\u05ea\u05d1\u05e6\u05e2\u05ea, \u05d9\u05e9 \u05dc\u05d4\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05e6\u05d5\u05e8\u05d4 \u05d4\u05e7\u05d9\u05d9\u05de\u05ea \u05dc\u05e4\u05e0\u05d9 \u05e9\u05de\u05ea\u05d7\u05d9\u05dc\u05d9\u05dd \u05e9\u05d5\u05d1.",
-            "auth_error": "\u05e9\u05d2\u05d9\u05d0\u05ea \u05d0\u05d9\u05de\u05d5\u05ea, \u05e0\u05d0 \u05dc\u05e0\u05e1\u05d5\u05ea \u05e9\u05d5\u05d1",
-            "auth_failed": "\u05d4\u05d0\u05d9\u05de\u05d5\u05ea \u05e0\u05db\u05e9\u05dc, \u05e0\u05d0 \u05dc\u05e0\u05e1\u05d5\u05ea \u05e9\u05d5\u05d1",
-            "cannot_connect": "\u05d4\u05d4\u05ea\u05d7\u05d1\u05e8\u05d5\u05ea \u05e0\u05db\u05e9\u05dc\u05d4",
-            "invalid_server_version": "\u05e9\u05e8\u05ea Music Assistant \u05d0\u05d9\u05e0\u05d5 \u05d4\u05d2\u05e8\u05e1\u05d4 \u05d4\u05e0\u05db\u05d5\u05e0\u05d4",
-            "no_url_available": "\u05d0\u05d9\u05df \u05db\u05ea\u05d5\u05d1\u05ea \u05d0\u05ea\u05e8 \u05d6\u05de\u05d9\u05e0\u05d4. \u05dc\u05e7\u05d1\u05dc\u05ea \u05de\u05d9\u05d3\u05e2 \u05e2\u05dc \u05e9\u05d2\u05d9\u05d0\u05d4 \u05d6\u05d5, [\u05d9\u05e9 \u05dc\u05e2\u05d9\u05d9\u05df \u05d1\u05e1\u05e2\u05d9\u05e3 \u05d4\u05e2\u05d6\u05e8\u05d4] ({docs_url})",
-            "unknown": "\u05e9\u05d2\u05d9\u05d0\u05d4 \u05d1\u05dc\u05ea\u05d9 \u05e6\u05e4\u05d5\u05d9\u05d4"
+            "already_configured": "תצורת ההתקן כבר נקבעה",
+            "already_in_progress": "זרימת התצורה כבר מתבצעת, יש להשלים את התצורה הקיימת לפני שמתחילים שוב.",
+            "auth_error": "שגיאת אימות, נא לנסות שוב",
+            "auth_failed": "האימות נכשל, נא לנסות שוב",
+            "cannot_connect": "ההתחברות נכשלה",
+            "invalid_server_version": "שרת Music Assistant אינו הגרסה הנכונה",
+            "no_url_available": "אין כתובת אתר זמינה. לקבלת מידע על שגיאה זו, [יש לעיין בסעיף העזרה] ({docs_url})",
+            "unknown": "שגיאה בלתי צפויה"
         },
         "error": {
-            "auth_failed": "\u05d4\u05d0\u05d9\u05de\u05d5\u05ea \u05e0\u05db\u05e9\u05dc, \u05e0\u05d0 \u05dc\u05e0\u05e1\u05d5\u05ea \u05e9\u05d5\u05d1",
-            "cannot_connect": "\u05d4\u05d4\u05ea\u05d7\u05d1\u05e8\u05d5\u05ea \u05e0\u05db\u05e9\u05dc\u05d4",
-            "invalid_server_version": "\u05e9\u05e8\u05ea Music Assistant \u05d0\u05d9\u05e0\u05d5 \u05d4\u05d2\u05e8\u05e1\u05d4 \u05d4\u05e0\u05db\u05d5\u05e0\u05d4",
-            "unknown": "\u05e9\u05d2\u05d9\u05d0\u05d4 \u05d1\u05dc\u05ea\u05d9 \u05e6\u05e4\u05d5\u05d9\u05d4"
+            "auth_failed": "האימות נכשל, נא לנסות שוב",
+            "cannot_connect": "ההתחברות נכשלה",
+            "invalid_server_version": "שרת Music Assistant אינו הגרסה הנכונה",
+            "unknown": "שגיאה בלתי צפויה"
         },
         "step": {
             "auth_manual": {
                 "data": {
-                    "token": "\u05d0\u05e1\u05d9\u05de\u05d5\u05df \u05d2\u05d9\u05e9\u05d4 \u05d0\u05e8\u05d5\u05da \u05d8\u05d5\u05d5\u05d7"
+                    "token": "אסימון גישה ארוך טווח"
                 },
                 "data_description": {
-                    "token": "\u05d9\u05e6\u05d9\u05e8\u05ea \u05d0\u05e1\u05d9\u05de\u05d5\u05df \u05d2\u05d9\u05e9\u05d4 \u05d0\u05e8\u05d5\u05da \u05d8\u05d5\u05d5\u05d7 \u05d1\u05d4\u05d2\u05d3\u05e8\u05d5\u05ea \u05d4\u05e9\u05e8\u05ea \u05e9\u05dc Music Assistant \u05d5\u05dc\u05d4\u05d3\u05d1\u05d9\u05e7 \u05d0\u05d5\u05ea\u05d5 \u05db\u05d0\u05df"
+                    "token": "יצירת אסימון גישה ארוך טווח בהגדרות השרת של Music Assistant ולהדביק אותו כאן"
                 },
-                "title": "\u05d4\u05d6\u05e0\u05ea \u05d0\u05e1\u05d9\u05de\u05d5\u05df \u05d2\u05d9\u05e9\u05d4 \u05d0\u05e8\u05d5\u05da \u05d8\u05d5\u05d5\u05d7"
+                "title": "הזנת אסימון גישה ארוך טווח"
             },
             "discovery_confirm": {
-                "description": "\u05d4\u05d0\u05dd \u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05d0\u05ea \u05e9\u05e8\u05ea \u05d4-Music Assistant `{url}` \u05dc-Home Assistant?",
-                "title": "\u05d4\u05ea\u05d2\u05dc\u05d4 \u05e9\u05e8\u05ea Music Assistant"
+                "description": "האם ברצונך להוסיף את שרת ה-Music Assistant `{url}` ל-Home Assistant?",
+                "title": "התגלה שרת Music Assistant"
             },
             "hassio_confirm": {
-                "description": "\u05d4\u05d0\u05dd \u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05d0\u05ea \u05e9\u05e8\u05ea Music Assistant \u05d0\u05dc Home Assistant?",
-                "title": "\u05d9\u05d9\u05e9\u05d5\u05dd \u05d2\u05d9\u05dc\u05d5\u05d9 Music Assistant"
+                "description": "האם ברצונך להוסיף את שרת Music Assistant אל Home Assistant?",
+                "title": "יישום גילוי Music Assistant"
             },
             "manual": {
                 "data": {
-                    "url": "\u05db\u05ea\u05d5\u05d1\u05ea \u05d0\u05ea\u05e8"
+                    "url": "כתובת אתר"
                 }
             },
             "reauth_confirm": {
-                "description": "\u05d0\u05e1\u05d9\u05de\u05d5\u05df \u05d4\u05d0\u05d9\u05de\u05d5\u05ea \u05e2\u05d1\u05d5\u05e8 \u05e9\u05e8\u05ea Music Assistant `{url}` \u05d0\u05d9\u05e0\u05d5 \u05ea\u05e7\u05e3 \u05e2\u05d5\u05d3. \u05e0\u05d0 \u05dc\u05d1\u05e6\u05e2 \u05d0\u05d9\u05de\u05d5\u05ea \u05de\u05d7\u05d3\u05e9 \u05db\u05d3\u05d9 \u05dc\u05d4\u05de\u05e9\u05d9\u05da \u05dc\u05d4\u05e9\u05ea\u05de\u05e9 \u05d1\u05e9\u05d9\u05dc\u05d5\u05d1.",
-                "title": "\u05e0\u05d3\u05e8\u05e9 \u05d0\u05d9\u05de\u05d5\u05ea \u05de\u05d7\u05d3\u05e9"
+                "description": "אסימון האימות עבור שרת Music Assistant `{url}` אינו תקף עוד. נא לבצע אימות מחדש כדי להמשיך להשתמש בשילוב.",
+                "title": "נדרש אימות מחדש"
             },
             "reconfigure": {
                 "data": {
-                    "url": "\u05db\u05ea\u05d5\u05d1\u05ea \u05d0\u05ea\u05e8"
+                    "url": "כתובת אתר"
                 }
             }
         }
@@ -53,7 +53,7 @@
     "entity": {
         "button": {
             "favorite_now_playing": {
-                "name": "\u05d4\u05e9\u05d9\u05e8 \u05d4\u05e0\u05d5\u05db\u05d7\u05d9 \u05d4\u05d0\u05d4\u05d5\u05d1 \u05e2\u05dc\u05d9\u05d9"
+                "name": "השיר הנוכחי האהוב עליי"
             }
         },
         "media_player": {
@@ -61,7 +61,7 @@
                 "state_attributes": {
                     "sound_mode": {
                         "state": {
-                            "off": "\u05db\u05d1\u05d5\u05d9"
+                            "off": "כבוי"
                         }
                     }
                 }
@@ -70,237 +70,231 @@
         "select": {
             "dimmer": {
                 "state": {
-                    "auto": "\u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9"
+                    "auto": "אוטומטי"
                 }
             },
             "equalizer_mode": {
                 "state": {
-                    "auto": "\u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9",
-                    "manual": "\u05d9\u05d3\u05e0\u05d9"
+                    "auto": "אוטומטי",
+                    "manual": "ידני"
                 }
             },
             "sleep": {
                 "state": {
-                    "0": "\u05db\u05d1\u05d5\u05d9"
+                    "0": "כבוי"
                 }
             },
             "surround_decoder_type": {
                 "state": {
-                    "auto": "\u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9",
-                    "toggle": "\u05de\u05d7\u05dc\u05d9\u05e3"
+                    "auto": "אוטומטי",
+                    "toggle": "מחליף"
                 }
             },
             "tone_control_mode": {
                 "state": {
-                    "auto": "\u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9",
-                    "manual": "\u05d9\u05d3\u05e0\u05d9"
+                    "auto": "אוטומטי",
+                    "manual": "ידני"
                 }
             }
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "\u05d1\u05d3\u05d9\u05e7\u05d4 \u05d0\u05dd \u05d9\u05e9\u05e0\u05dd \u05e2\u05d3\u05db\u05d5\u05e0\u05d9\u05dd \u05d6\u05de\u05d9\u05e0\u05d9\u05dd \u05e2\u05d1\u05d5\u05e8 \u05e9\u05e8\u05ea \u05d4-Music Assistant \u05d5/\u05d0\u05d5 \u05d4\u05e9\u05d9\u05dc\u05d5\u05d1.",
-            "title": "\u05e9\u05e8\u05ea Music Assistant \u05d0\u05d9\u05e0\u05d5 \u05d4\u05d2\u05e8\u05e1\u05d4 \u05d4\u05e0\u05db\u05d5\u05e0\u05d4"
+            "description": "בדיקה אם ישנם עדכונים זמינים עבור שרת ה-Music Assistant ו/או השילוב.",
+            "title": "שרת Music Assistant אינו הגרסה הנכונה"
         }
     },
     "selector": {
         "album_type": {
             "options": {
-                "album": "\u05d0\u05dc\u05d1\u05d5\u05dd",
-                "compilation": "\u05dc\u05e7\u05d8",
-                "ep": "\u05de\u05d9\u05e0\u05d9-\u05d0\u05dc\u05d1\u05d5\u05dd",
-                "single": "\u05e1\u05d9\u05e0\u05d2\u05dc",
-                "unknown": "\u05dc\u05d0 \u05d9\u05d3\u05d5\u05e2"
+                "album": "אלבום",
+                "compilation": "לקט",
+                "ep": "מיני-אלבום",
+                "single": "סינגל",
+                "unknown": "לא ידוע"
             }
         },
         "enqueue": {
             "options": {
-                "add": "\u05d4\u05d5\u05e1\u05e4\u05d4 \u05dc\u05ea\u05d5\u05e8",
-                "next": "\u05d4\u05e4\u05e2\u05dc\u05ea \u05d4\u05d1\u05d0",
-                "play": "\u05d4\u05e4\u05e2\u05dc\u05d4",
-                "replace": "\u05d4\u05e9\u05de\u05e2 \u05db\u05e2\u05ea \u05d5\u05e0\u05e7\u05d4 \u05ea\u05d5\u05e8",
-                "replace_next": "\u05d4\u05e4\u05e2\u05dc\u05ea \u05d4\u05d1\u05d0 \u05d5\u05e0\u05d9\u05e7\u05d5\u05d9 \u05d4\u05ea\u05d5\u05e8"
+                "add": "הוספה לתור",
+                "next": "הפעלת הבא",
+                "play": "הפעלה",
+                "replace": "השמע כעת ונקה תור",
+                "replace_next": "הפעלת הבא וניקוי התור"
             }
         },
         "media_type": {
             "options": {
-                "album": "\u05d0\u05dc\u05d1\u05d5\u05dd",
-                "artist": "\u05d0\u05de\u05df",
-                "audiobook": "\u05e1\u05e4\u05e8 \u05e9\u05de\u05e2",
-                "folder": "\u05ea\u05d9\u05e7\u05d9\u05d4",
-                "playlist": "\u05e8\u05e9\u05d9\u05de\u05ea \u05d4\u05e9\u05de\u05e2\u05d4",
-                "podcast": "\u05d4\u05e1\u05db\u05ea",
-                "radio": "\u05e8\u05d3\u05d9\u05d5",
-                "track": "\u05e8\u05e6\u05d5\u05e2\u05d4"
+                "album": "אלבום",
+                "artist": "אמן",
+                "audiobook": "ספר שמע",
+                "folder": "תיקיה",
+                "playlist": "רשימת השמעה",
+                "podcast": "הסכת",
+                "radio": "רדיו",
+                "track": "רצועה"
             }
         },
         "order_by": {
             "options": {
-                "artist_name": "\u05e9\u05dd \u05d0\u05de\u05df",
-                "artist_name_desc": "\u05e9\u05dd \u05d0\u05de\u05df (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "last_played": "\u05e0\u05d5\u05d2\u05df \u05dc\u05d0\u05d7\u05e8\u05d5\u05e0\u05d4",
-                "last_played_desc": "\u05e0\u05d5\u05d2\u05df \u05dc\u05d0\u05d7\u05e8\u05d5\u05e0\u05d4 (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "name": "\u05e9\u05dd",
-                "name_desc": "\u05e9\u05dd (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "play_count": "\u05e1\u05e4\u05d9\u05e8\u05ea \u05e0\u05d9\u05d2\u05d5\u05e0\u05d9\u05dd",
-                "play_count_desc": "\u05e1\u05e4\u05d9\u05e8\u05ea \u05e0\u05d9\u05d2\u05d5\u05e0\u05d9\u05dd (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "position": "\u05de\u05d9\u05e7\u05d5\u05dd",
-                "position_desc": "\u05de\u05d9\u05e7\u05d5\u05dd (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "random": "\u05d0\u05e7\u05e8\u05d0\u05d9",
-                "random_play_count": "\u05d0\u05e7\u05e8\u05d0\u05d9 + \u05d4\u05db\u05d9 \u05e4\u05d7\u05d5\u05ea \u05de\u05e0\u05d5\u05d2\u05df",
-                "sort_name": "\u05e9\u05dd \u05de\u05d9\u05d5\u05df",
-                "sort_name_desc": "\u05e9\u05dd \u05de\u05d9\u05d5\u05df (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "timestamp_added": "\u05e0\u05d5\u05e1\u05e3",
-                "timestamp_added_desc": "\u05e0\u05d5\u05e1\u05e3 (\u05ea\u05d9\u05d0\u05d5\u05e8)",
-                "year": "\u05e9\u05e0\u05d4",
-                "year_desc": "\u05e9\u05e0\u05d4 (\u05ea\u05d9\u05d0\u05d5\u05e8)"
+                "artist_name": "שם אמן",
+                "artist_name_desc": "שם אמן (תיאור)",
+                "last_played": "נוגן לאחרונה",
+                "last_played_desc": "נוגן לאחרונה (תיאור)",
+                "name": "שם",
+                "name_desc": "שם (תיאור)",
+                "play_count": "ספירת ניגונים",
+                "play_count_desc": "ספירת ניגונים (תיאור)",
+                "position": "מיקום",
+                "position_desc": "מיקום (תיאור)",
+                "random": "אקראי",
+                "random_play_count": "אקראי + הכי פחות מנוגן",
+                "sort_name": "שם מיון",
+                "sort_name_desc": "שם מיון (תיאור)",
+                "timestamp_added": "נוסף",
+                "timestamp_added_desc": "נוסף (תיאור)",
+                "year": "שנה",
+                "year_desc": "שנה (תיאור)"
             }
         }
     },
     "services": {
         "get_library": {
-            "description": "\u05de\u05d0\u05d7\u05d6\u05e8 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05de\u05e1\u05e4\u05e8\u05d9\u05d9\u05ea Music Assistant.",
+            "description": "מאחזר פריטים מספריית Music Assistant.",
             "fields": {
                 "album_artists_only": {
-                    "description": "\u05d4\u05d7\u05d6\u05e8 \u05e8\u05e7 \u05d0\u05de\u05e0\u05d9 \u05d0\u05dc\u05d1\u05d5\u05dd \u05d1\u05e2\u05ea \u05e8\u05d9\u05e9\u05d5\u05dd \u05e4\u05e8\u05d9\u05d8\u05d9 \u05e1\u05e4\u05e8\u05d9\u05d9\u05ea \u05d4\u05d0\u05de\u05e0\u05d9\u05dd.",
-                    "name": "\u05d4\u05e4\u05d9\u05db\u05ea \u05de\u05e1\u05e0\u05df \u05d0\u05de\u05e0\u05d9 \u05d0\u05dc\u05d1\u05d5\u05de\u05d9\u05dd \u05dc\u05d6\u05de\u05d9\u05df (\u05e2\u05d1\u05d5\u05e8 \u05e1\u05e4\u05e8\u05d9\u05d9\u05ea \u05d0\u05de\u05e0\u05d9\u05dd \u05d1\u05dc\u05d1\u05d3)"
+                    "description": "החזר רק אמני אלבום בעת רישום פריטי ספריית האמנים.",
+                    "name": "הפיכת מסנן אמני אלבומים לזמין (עבור ספריית אמנים בלבד)"
                 },
                 "album_type": {
-                    "description": "\u05e1\u05d9\u05e0\u05d5\u05df \u05d0\u05dc\u05d1\u05d5\u05de\u05d9\u05dd \u05dc\u05e4\u05d9 \u05e1\u05d5\u05d2.",
-                    "name": "\u05de\u05e1\u05e0\u05df \u05e1\u05d5\u05d2 \u05d0\u05dc\u05d1\u05d5\u05dd (\u05e1\u05e4\u05e8\u05d9\u05d9\u05ea \u05d0\u05dc\u05d1\u05d5\u05de\u05d9\u05dd \u05d1\u05dc\u05d1\u05d3)"
+                    "description": "סינון אלבומים לפי סוג.",
+                    "name": "מסנן סוג אלבום (ספריית אלבומים בלבד)"
                 },
                 "config_entry_id": {
-                    "description": "\u05d1\u05d7\u05d9\u05e8\u05ea \u05de\u05d5\u05e4\u05e2 Music Assistant \u05e9\u05d1\u05d5 \u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d1\u05e6\u05e2 \u05d0\u05ea \u05d4\u05d7\u05d9\u05e4\u05d5\u05e9.",
-                    "name": "\u05de\u05d5\u05e4\u05e2 \u05e9\u05dc Music Assistant"
+                    "description": "בחירת מופע Music Assistant שבו ברצונך לבצע את החיפוש.",
+                    "name": "מופע של Music Assistant"
                 },
                 "limit": {
-                    "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05de\u05d9\u05e8\u05d1\u05d9 \u05dc\u05d4\u05d7\u05d6\u05e8\u05d4.",
-                    "name": "\u05d2\u05d1\u05d5\u05dc"
+                    "description": "מספר פריטים מירבי להחזרה.",
+                    "name": "גבול"
                 },
                 "media_type": {
-                    "description": "\u05e1\u05d5\u05d2 \u05d4\u05de\u05d3\u05d9\u05d4 \u05e9\u05e2\u05d1\u05d5\u05e8\u05d4 \u05d9\u05e9 \u05dc\u05d1\u05e7\u05e9 \u05e4\u05e8\u05d8\u05d9\u05dd.",
-                    "name": "\u05e1\u05d5\u05d2 \u05d4\u05de\u05d3\u05d9\u05d4"
+                    "description": "סוג המדיה שעבורה יש לבקש פרטים.",
+                    "name": "סוג המדיה"
                 },
                 "offset": {
-                    "description": "\u05d4\u05d9\u05e1\u05d8 \u05db\u05d3\u05d9 \u05dc\u05d4\u05ea\u05d7\u05d9\u05dc \u05de\u05de\u05e0\u05d5 \u05d0\u05ea \u05d4\u05e8\u05e9\u05d9\u05de\u05d4.",
-                    "name": "\u05d4\u05d9\u05e1\u05d8"
+                    "description": "היסט כדי להתחיל ממנו את הרשימה.",
+                    "name": "היסט"
                 },
                 "order_by": {
-                    "description": "\u05de\u05d9\u05d9\u05df \u05d0\u05ea \u05d4\u05e8\u05e9\u05d9\u05de\u05d4 \u05dc\u05e4\u05d9 \u05e9\u05d3\u05d4 \u05d6\u05d4.",
-                    "name": "\u05de\u05d9\u05d5\u05df \u05dc\u05e4\u05d9"
+                    "description": "מיין את הרשימה לפי שדה זה.",
+                    "name": "מיון לפי"
                 },
                 "search": {
-                    "description": "\u05de\u05d7\u05e8\u05d5\u05d6\u05ea \u05d7\u05d9\u05e4\u05d5\u05e9 \u05d0\u05d5\u05e4\u05e6\u05d9\u05d5\u05e0\u05dc\u05d9\u05ea \u05dc\u05d7\u05d9\u05e4\u05d5\u05e9 \u05d1\u05e1\u05e4\u05e8\u05d9\u05d4 \u05d6\u05d5.",
-                    "name": "\u05d7\u05d9\u05e4\u05d5\u05e9"
+                    "description": "מחרוזת חיפוש אופציונלית לחיפוש בספריה זו.",
+                    "name": "חיפוש"
                 },
                 "username": {
-                    "name": "\u05e9\u05dd \u05de\u05e9\u05ea\u05de\u05e9"
+                    "name": "שם משתמש"
                 }
             },
-            "name": "\u05e7\u05d1\u05dc\u05ea \u05e4\u05e8\u05d9\u05d8\u05d9 \u05e1\u05e4\u05e8\u05d9\u05d9\u05d4"
-        },
-        "get_queue": {
-            "description": "\u05de\u05d0\u05d7\u05d6\u05e8 \u05d0\u05ea \u05d4\u05e4\u05e8\u05d8\u05d9\u05dd \u05e9\u05dc \u05d4\u05ea\u05d5\u05e8 \u05d4\u05e4\u05e2\u05d9\u05dc \u05db\u05e8\u05d2\u05e2 \u05e9\u05dc \u05e0\u05d2\u05df Music Assistant."
+            "name": "קבלת פריטי ספרייה"
         },
         "play_announcement": {
-            "description": "\u05de\u05e9\u05de\u05d9\u05e2 \u05d4\u05d5\u05d3\u05e2\u05d4 \u05d1\u05e0\u05d2\u05df Music Assistant \u05e2\u05dd \u05d0\u05e4\u05e9\u05e8\u05d5\u05d9\u05d5\u05ea \u05d1\u05e7\u05e8\u05d4 \u05e4\u05e8\u05d8\u05e0\u05d9\u05d5\u05ea \u05d9\u05d5\u05ea\u05e8.",
+            "description": "משמיע הודעה בנגן Music Assistant עם אפשרויות בקרה פרטניות יותר.",
             "fields": {
                 "announce_volume": {
-                    "description": "\u05e9\u05d9\u05de\u05d5\u05e9 \u05d1\u05e8\u05de\u05ea \u05e2\u05d5\u05e6\u05de\u05ea \u05e7\u05d5\u05dc \u05de\u05d0\u05d5\u05dc\u05e6\u05ea \u05e2\u05d1\u05d5\u05e8 \u05d4\u05d4\u05d5\u05d3\u05e2\u05d4. \u05d4\u05e1\u05e8\u05d4 \u05db\u05d3\u05d9 \u05dc\u05d4\u05e9\u05ea\u05de\u05e9 \u05d1\u05d1\u05e8\u05d9\u05e8\u05ea \u05d4\u05de\u05d7\u05d3\u05dc \u05e9\u05dc \u05d4\u05e0\u05d2\u05df.",
-                    "name": "\u05e2\u05d5\u05e6\u05de\u05ea \u05e7\u05d5\u05dc \u05d4\u05d4\u05d5\u05d3\u05e2\u05d4"
+                    "description": "שימוש ברמת עוצמת קול מאולצת עבור ההודעה. הסרה כדי להשתמש בברירת המחדל של הנגן.",
+                    "name": "עוצמת קול ההודעה"
                 },
                 "pre_announce_url": {
-                    "description": "\u05db\u05ea\u05d5\u05d1\u05ea \u05d0\u05ea\u05e8 \u05dc\u05e6\u05dc\u05d9\u05dc \u05e9\u05dc\u05e4\u05e0\u05d9 \u05d4\u05d5\u05d3\u05e2\u05d4 \u05de\u05d5\u05e7\u05d3\u05de\u05ea.",
-                    "name": "\u05db\u05ea\u05d5\u05d1\u05ea \u05d0\u05ea\u05e8 \u05dc\u05d4\u05d5\u05d3\u05e2\u05d4 \u05de\u05d5\u05e7\u05d3\u05de\u05ea"
+                    "description": "כתובת אתר לצליל שלפני הודעה מוקדמת.",
+                    "name": "כתובת אתר להודעה מוקדמת"
                 },
                 "url": {
-                    "name": "\u05db\u05ea\u05d5\u05d1\u05ea \u05d0\u05ea\u05e8"
+                    "name": "כתובת אתר"
                 },
                 "use_pre_announce": {
-                    "description": "\u05e9\u05d9\u05de\u05d5\u05e9 \u05d1\u05e6\u05dc\u05d9\u05dc \u05d4\u05ea\u05e8\u05e2\u05d4 \u05d8\u05e8\u05dd \u05d4\u05d4\u05d5\u05d3\u05e2\u05d4. \u05d4\u05e1\u05e8\u05d4 \u05db\u05d3\u05d9 \u05dc\u05d4\u05e9\u05ea\u05de\u05e9 \u05d1\u05d1\u05e8\u05d9\u05e8\u05ea \u05d4\u05de\u05d7\u05d3\u05dc \u05e9\u05dc \u05d4\u05e0\u05d2\u05df.",
-                    "name": "\u05e9\u05d9\u05de\u05d5\u05e9 \u05d1\u05d4\u05ea\u05e8\u05e2\u05d4 \u05d8\u05e8\u05dd \u05d4\u05d5\u05d3\u05e2\u05d4"
+                    "description": "שימוש בצליל התרעה טרם ההודעה. הסרה כדי להשתמש בברירת המחדל של הנגן.",
+                    "name": "שימוש בהתרעה טרם הודעה"
                 }
             },
-            "name": "\u05d4\u05d5\u05d3\u05e2\u05ea \u05d4\u05e4\u05e2\u05dc\u05d4"
+            "name": "הודעת הפעלה"
         },
         "play_media": {
-            "description": "\u05d4\u05e4\u05e2\u05dc\u05ea \u05de\u05d3\u05d9\u05d4 \u05d1\u05e0\u05d2\u05df Music Assistant \u05e2\u05dd \u05d0\u05e4\u05e9\u05e8\u05d5\u05d9\u05d5\u05ea \u05d1\u05e7\u05e8\u05d4 \u05e4\u05e8\u05d8\u05e0\u05d9\u05d5\u05ea \u05d9\u05d5\u05ea\u05e8.",
+            "description": "הפעלת מדיה בנגן Music Assistant עם אפשרויות בקרה פרטניות יותר.",
             "fields": {
                 "album": {
-                    "description": "\u05d1\u05e2\u05ea \u05e6\u05d9\u05d5\u05df \u05e8\u05e6\u05d5\u05e2\u05d4 \u05dc\u05e4\u05d9 \u05e9\u05dd \u05d1\u05e9\u05d3\u05d4 \u05de\u05d6\u05d4\u05d4 \u05de\u05d3\u05d9\u05d4, \u05d1\u05d0\u05e4\u05e9\u05e8\u05d5\u05ea\u05da \u05dc\u05d4\u05d2\u05d1\u05d9\u05dc \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e9\u05dd \u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4.",
-                    "name": "\u05e9\u05dd \u05d4\u05d0\u05dc\u05d1\u05d5\u05dd"
+                    "description": "בעת ציון רצועה לפי שם בשדה מזהה מדיה, באפשרותך להגביל את התוצאות לפי שם אלבום זה.",
+                    "name": "שם האלבום"
                 },
                 "artist": {
-                    "description": "\u05db\u05d0\u05e9\u05e8 \u05de\u05e6\u05d9\u05d9\u05e0\u05d9\u05dd \u05e8\u05e6\u05d5\u05e2\u05d4 \u05d0\u05d5 \u05d0\u05dc\u05d1\u05d5\u05dd \u05dc\u05e4\u05d9 \u05e9\u05dd \u05d1\u05e9\u05d3\u05d4 \u05de\u05d6\u05d4\u05d4 \u05de\u05d3\u05d9\u05d4, \u05d1\u05d0\u05e4\u05e9\u05e8\u05d5\u05ea\u05da \u05dc\u05d4\u05d2\u05d1\u05d9\u05dc \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e9\u05dd \u05d4\u05d0\u05de\u05df \u05d4\u05d6\u05d4.",
-                    "name": "\u05e9\u05dd \u05d0\u05de\u05df"
+                    "description": "כאשר מציינים רצועה או אלבום לפי שם בשדה מזהה מדיה, באפשרותך להגביל תוצאות לפי שם האמן הזה.",
+                    "name": "שם אמן"
                 },
                 "enqueue": {
-                    "description": "\u05d0\u05dd \u05dc\u05d4\u05e4\u05e2\u05d9\u05dc \u05d0\u05ea \u05d4\u05ea\u05d5\u05db\u05df \u05db\u05e2\u05ea \u05d0\u05d5 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05d0\u05d5\u05ea\u05d5 \u05dc\u05ea\u05d5\u05e8.",
-                    "name": "\u05ea\u05d5\u05e8"
+                    "description": "אם להפעיל את התוכן כעת או להוסיף אותו לתור.",
+                    "name": "תור"
                 },
                 "media_id": {
-                    "description": "URI \u05d0\u05d5 \u05e9\u05dd \u05d4\u05e4\u05e8\u05d9\u05d8 \u05e9\u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d4\u05e4\u05e2\u05d9\u05dc. \u05e6\u05d9\u05d9\u05df \u05e8\u05e9\u05d9\u05de\u05d4 \u05d0\u05dd \u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d4\u05e4\u05e2\u05d9\u05dc/\u05dc\u05d4\u05e6\u05d9\u05d1 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05de\u05e8\u05d5\u05d1\u05d9\u05dd \u05d1\u05ea\u05d5\u05e8.",
-                    "name": "\u05de\u05d6\u05d4\u05d9 \u05de\u05d3\u05d9\u05d4"
+                    "description": "URI או שם הפריט שברצונך להפעיל. ציין רשימה אם ברצונך להפעיל/להציב פריטים מרובים בתור.",
+                    "name": "מזהי מדיה"
                 },
                 "media_type": {
-                    "description": "\u05e1\u05d5\u05d2 \u05d4\u05ea\u05d5\u05db\u05df \u05e9\u05d9\u05e9 \u05dc\u05d4\u05e4\u05e2\u05d9\u05dc. \u05db\u05d2\u05d5\u05df \u05d0\u05de\u05df, \u05d0\u05dc\u05d1\u05d5\u05dd, \u05e8\u05e6\u05d5\u05e2\u05d4 \u05d0\u05d5 \u05e4\u05dc\u05d9\u05d9\u05dc\u05d9\u05e1\u05d8. \u05d9\u05d9\u05e7\u05d1\u05e2 \u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9\u05ea \u05d0\u05dd \u05d9\u05d5\u05e9\u05de\u05d8.",
-                    "name": "\u05e1\u05d5\u05d2 \u05d4\u05de\u05d3\u05d9\u05d4"
+                    "description": "סוג התוכן שיש להפעיל. כגון אמן, אלבום, רצועה או פלייליסט. ייקבע אוטומטית אם יושמט.",
+                    "name": "סוג המדיה"
                 },
                 "radio_mode": {
-                    "description": "\u05d4\u05e4\u05e2\u05dc\u05ea \u05de\u05e6\u05d1 \u05e8\u05d3\u05d9\u05d5 \u05db\u05d3\u05d9 \u05dc\u05d9\u05e6\u05d5\u05e8 \u05e8\u05e9\u05d9\u05de\u05ea \u05d4\u05e9\u05de\u05e2\u05d4 \u05d1\u05d0\u05d5\u05e4\u05df \u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9 \u05d1\u05d4\u05ea\u05d1\u05e1\u05e1 \u05e2\u05dc \u05d4\u05d1\u05d7\u05d9\u05e8\u05d4.",
-                    "name": "\u05d4\u05e4\u05e2\u05dc\u05ea \u05de\u05e6\u05d1 \u05e8\u05d3\u05d9\u05d5"
+                    "description": "הפעלת מצב רדיו כדי ליצור רשימת השמעה באופן אוטומטי בהתבסס על הבחירה.",
+                    "name": "הפעלת מצב רדיו"
                 }
             },
-            "name": "\u05d4\u05e4\u05e2\u05dc\u05ea \u05de\u05d3\u05d9\u05d4"
+            "name": "הפעלת מדיה"
         },
         "search": {
-            "description": "\u05de\u05d1\u05e6\u05e2 \u05d7\u05d9\u05e4\u05d5\u05e9 \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9 \u05d1\u05e1\u05e4\u05e8\u05d9\u05d9\u05ea Music Assistant \u05d5\u05d1\u05db\u05dc \u05d4\u05e1\u05e4\u05e7\u05d9\u05dd.",
+            "description": "מבצע חיפוש גלובלי בספריית Music Assistant ובכל הספקים.",
             "fields": {
                 "album": {
-                    "description": "\u05d1\u05e2\u05ea \u05e6\u05d9\u05d5\u05df \u05e9\u05dd \u05e8\u05e6\u05d5\u05e2\u05d4 \u05d1\u05e9\u05d3\u05d4 \u05d4\u05e9\u05dd, \u05d1\u05d0\u05e4\u05e9\u05e8\u05d5\u05ea\u05da \u05dc\u05d4\u05d2\u05d1\u05d9\u05dc \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e9\u05dd \u05d0\u05dc\u05d1\u05d5\u05dd \u05d6\u05d4.",
-                    "name": "\u05e9\u05dd \u05d4\u05d0\u05dc\u05d1\u05d5\u05dd"
+                    "description": "בעת ציון שם רצועה בשדה השם, באפשרותך להגביל את התוצאות לפי שם אלבום זה.",
+                    "name": "שם האלבום"
                 },
                 "artist": {
-                    "description": "\u05d1\u05e2\u05ea \u05e6\u05d9\u05d5\u05df \u05e9\u05dd \u05e8\u05e6\u05d5\u05e2\u05d4 \u05d0\u05d5 \u05d0\u05dc\u05d1\u05d5\u05dd \u05d1\u05e9\u05d3\u05d4 \u05d4\u05e9\u05dd, \u05d1\u05d0\u05e4\u05e9\u05e8\u05d5\u05ea\u05da \u05dc\u05d4\u05d2\u05d1\u05d9\u05dc \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e9\u05dd \u05d4\u05d0\u05de\u05df \u05d4\u05d6\u05d4.",
-                    "name": "\u05e9\u05dd \u05d0\u05de\u05df"
+                    "description": "בעת ציון שם רצועה או אלבום בשדה השם, באפשרותך להגביל תוצאות לפי שם האמן הזה.",
+                    "name": "שם אמן"
                 },
                 "config_entry_id": {
-                    "description": "\u05d1\u05d7\u05d9\u05e8\u05ea \u05de\u05d5\u05e4\u05e2 Music Assistant \u05e9\u05d1\u05d5 \u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d1\u05e6\u05e2 \u05d0\u05ea \u05d4\u05d7\u05d9\u05e4\u05d5\u05e9.",
-                    "name": "\u05de\u05d5\u05e4\u05e2 \u05e9\u05dc Music Assistant"
+                    "description": "בחירת מופע Music Assistant שבו ברצונך לבצע את החיפוש.",
+                    "name": "מופע של Music Assistant"
                 },
                 "library_only": {
-                    "description": "\u05db\u05dc\u05d5\u05dc \u05e8\u05e7 \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e9\u05e0\u05de\u05e6\u05d0\u05d5\u05ea \u05d1\u05e1\u05e4\u05e8\u05d9\u05d4.",
-                    "name": "\u05e4\u05e8\u05d9\u05d8\u05d9 \u05e1\u05e4\u05e8\u05d9\u05d9\u05d4 \u05d1\u05dc\u05d1\u05d3"
+                    "description": "כלול רק תוצאות שנמצאות בספריה.",
+                    "name": "פריטי ספרייה בלבד"
                 },
                 "limit": {
-                    "description": "\u05de\u05e1\u05e4\u05e8 \u05de\u05e8\u05d1\u05d9 \u05e9\u05dc \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05e9\u05d9\u05e9 \u05dc\u05d4\u05d7\u05d6\u05d9\u05e8 (\u05dc\u05db\u05dc \u05e1\u05d5\u05d2 \u05de\u05d3\u05d9\u05d4).",
-                    "name": "\u05d2\u05d1\u05d5\u05dc"
+                    "description": "מספר מרבי של פריטים שיש להחזיר (לכל סוג מדיה).",
+                    "name": "גבול"
                 },
                 "media_type": {
-                    "description": "\u05e1\u05d5\u05d2 \u05d4\u05ea\u05d5\u05db\u05df \u05dc\u05d7\u05d9\u05e4\u05d5\u05e9. \u05db\u05d2\u05d5\u05df \u05d0\u05de\u05df, \u05d0\u05dc\u05d1\u05d5\u05dd, \u05e8\u05e6\u05d5\u05e2\u05d4, \u05e8\u05d3\u05d9\u05d5 \u05d0\u05d5 \u05e8\u05e9\u05d9\u05de\u05ea \u05d4\u05e9\u05de\u05e2\u05d4. \u05db\u05dc \u05d4\u05e1\u05d5\u05d2\u05d9\u05dd \u05d0\u05dd \u05de\u05d5\u05e9\u05de\u05d8\u05d9\u05dd.",
-                    "name": "\u05e1\u05d5\u05d2\u05d9 \u05de\u05d3\u05d9\u05d4"
+                    "description": "סוג התוכן לחיפוש. כגון אמן, אלבום, רצועה, רדיו או רשימת השמעה. כל הסוגים אם מושמטים.",
+                    "name": "סוגי מדיה"
                 },
                 "name": {
-                    "description": "\u05d4\u05e9\u05dd/\u05d4\u05db\u05d5\u05ea\u05e8\u05ea \u05e9\u05d9\u05e9 \u05dc\u05d7\u05e4\u05e9.",
-                    "name": "\u05d7\u05d9\u05e4\u05d5\u05e9 \u05e9\u05dd"
+                    "description": "השם/הכותרת שיש לחפש.",
+                    "name": "חיפוש שם"
                 }
             },
-            "name": "\u05d7\u05d9\u05e4\u05d5\u05e9 Music Assistant"
+            "name": "חיפוש Music Assistant"
         },
         "transfer_queue": {
-            "description": "\u05de\u05e2\u05d1\u05d9\u05e8 \u05d0\u05ea \u05d4\u05ea\u05d5\u05e8 \u05e9\u05dc \u05e9\u05d7\u05e7\u05df \u05dc\u05e9\u05d7\u05e7\u05df \u05d0\u05d7\u05e8.",
             "fields": {
                 "auto_play": {
-                    "description": "\u05d4\u05ea\u05d7\u05dc\u05ea \u05e0\u05d9\u05d2\u05d5\u05df \u05d4\u05ea\u05d5\u05e8 \u05d1\u05e0\u05d2\u05df \u05d4\u05d9\u05e2\u05d3. \u05d4\u05e1\u05e8\u05d4 \u05db\u05d3\u05d9 \u05dc\u05d4\u05e9\u05ea\u05de\u05e9 \u05d1\u05d4\u05ea\u05e0\u05d4\u05d2\u05d5\u05ea \u05d1\u05e8\u05d9\u05e8\u05ea \u05d4\u05de\u05d7\u05d3\u05dc.",
-                    "name": "\u05d4\u05e4\u05e2\u05dc\u05d4 \u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9\u05ea"
+                    "description": "התחלת ניגון התור בנגן היעד. הסרה כדי להשתמש בהתנהגות ברירת המחדל.",
+                    "name": "הפעלה אוטומטית"
                 },
                 "source_player": {
-                    "description": "\u05e0\u05d2\u05df \u05d4\u05de\u05d3\u05d9\u05d4 \u05d4\u05de\u05e7\u05d5\u05e8\u05d9 \u05d4\u05db\u05d5\u05dc\u05dc \u05d0\u05ea \u05d4\u05ea\u05d5\u05e8 \u05e9\u05d1\u05e8\u05e6\u05d5\u05e0\u05da \u05dc\u05d4\u05e2\u05d1\u05d9\u05e8. \u05db\u05d0\u05e9\u05e8 \u05d4\u05d5\u05d0 \u05de\u05d5\u05e9\u05de\u05d8, \u05d9\u05d9\u05e2\u05e9\u05d4 \u05e9\u05d9\u05de\u05d5\u05e9 \u05d1\u05e0\u05d2\u05df \u05d4\u05e8\u05d0\u05e9\u05d5\u05df.",
-                    "name": "\u05e0\u05d2\u05df \u05de\u05d3\u05d9\u05d4 \u05de\u05e7\u05d5\u05e8\u05d9"
+                    "name": "נגן מדיה מקורי"
                 }
-            },
-            "name": "\u05ea\u05d5\u05e8 \u05d4\u05e2\u05d1\u05e8\u05d4"
+            }
         }
     }
 }

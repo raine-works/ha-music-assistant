@@ -3,33 +3,200 @@
         "abort": {
             "already_configured": "Apparaat is al geconfigureerd",
             "already_in_progress": "Dit wordt momenteel al geconfigureerd. Rond de huidige configuratie eerst af voordat je opnieuw begint.",
+            "app_get_discovery_info_failed": "Ophalen van de detectie-informatie van de Music Assistant-app mislukt.",
+            "app_info_failed": "Ophalen van de informatie van de Music Assistant-app mislukt.",
+            "app_install_failed": "Installeren van de Music Assistant-app mislukt.",
+            "app_start_failed": "Starten van de Music Assistant-app mislukt.",
+            "auth_error": "Authenticatiefout, probeer het opnieuw",
+            "auth_failed": "Authenticatie mislukt, probeer het opnieuw",
             "cannot_connect": "Kan geen verbinding maken",
+            "invalid_server_version": "De Music Assistant-server heeft niet de juiste versie",
             "no_url_available": "Geen URL beschikbaar. Voor informatie over deze fout, [raadpleeg de documentatie]({docs_url})",
+            "unique_id_mismatch": "De opgegeven URL hoort bij een andere Music Assistant-server.",
             "unknown": "Onverwachte fout"
         },
         "error": {
+            "auth_failed": "Authenticatie mislukt, probeer het opnieuw",
             "cannot_connect": "Kan geen verbinding maken",
+            "invalid_server_version": "De Music Assistant-server heeft niet de juiste versie",
             "unknown": "Onverwachte fout"
         },
+        "progress": {
+            "install_app": "Wacht even terwijl de installatie van de Music Assistant-app wordt afgerond. Dit kan een paar minuten duren.",
+            "start_app": "Wacht even terwijl de Music Assistant-app start. Dit kan een paar seconden duren."
+        },
         "step": {
+            "auth_manual": {
+                "data": {
+                    "token": "Toegangstoken met lange levensduur"
+                },
+                "data_description": {
+                    "token": "Maak een toegangstoken met lange levensduur aan in de instellingen van je Music Assistant-server en plak het hier"
+                },
+                "title": "Toegangstoken met lange levensduur invoeren"
+            },
             "discovery_confirm": {
+                "description": "Wil je de Music Assistant-server `{url}` toevoegen aan Home Assistant?",
                 "title": "Music Assistant-server ontdekt"
             },
             "hassio_confirm": {
+                "description": "Wil je de Music Assistant-server toevoegen aan Home Assistant?",
                 "title": "Music Assistant-app ontdekt"
+            },
+            "install_app": {
+                "title": "De installatie van de app is gestart"
+            },
+            "manual": {
+                "data": {
+                    "url": "URL"
+                },
+                "data_description": {
+                    "url": "URL van de Music Assistant-server"
+                }
+            },
+            "on_supervisor": {
+                "data": {
+                    "use_app": "De officiële Music Assistant-app gebruiken"
+                },
+                "data_description": {
+                    "use_app": "Home Assistant installeert en start de app voor je als dat nodig is."
+                },
+                "description": "Wil je de officiële Music Assistant-app gebruiken?\n\nAls je Music Assistant al in een andere app, in een eigen container, native of op een andere manier draait, selecteer deze optie dan niet.",
+                "title": "Selecteer verbindingsmethode"
+            },
+            "onboarding": {
+                "description": "Open Music Assistant en rond de eerste installatie af. Home Assistant gaat automatisch verder zodra de installatie klaar is.",
+                "title": "Installatie van Music Assistant afronden"
+            },
+            "reauth_confirm": {
+                "description": "Het authenticatietoken voor Music Assistant-server `{url}` is niet meer geldig. Authenticeer opnieuw om de integratie te blijven gebruiken.",
+                "title": "Opnieuw authenticeren vereist"
+            },
+            "reconfigure": {
+                "data": {
+                    "url": "URL"
+                },
+                "data_description": {
+                    "url": "URL van de Music Assistant-server"
+                }
+            },
+            "start_app": {
+                "title": "App starten"
             }
         }
     },
     "entity": {
+        "button": {
+            "favorite_now_playing": {
+                "name": "Huidig nummer als favoriet markeren"
+            }
+        },
         "media_player": {
             "media_player": {
                 "state_attributes": {
                     "sound_mode": {
                         "state": {
-                            "off": "Uit"
+                            "11ch_stereo": "11-kanaals stereo",
+                            "2ch_stereo": "2-kanaals stereo",
+                            "5ch_stereo": "5-kanaals stereo",
+                            "7ch_stereo": "7-kanaals stereo",
+                            "9ch_stereo": "9-kanaals stereo",
+                            "action_game": "Actiegame",
+                            "adventure": "Avontuur",
+                            "all_ch_stereo": "Stereo alle kanalen",
+                            "amsterdam": "Zaal in Amsterdam",
+                            "arena": "Arena",
+                            "bass_booster": "Basversterker",
+                            "bottom_line": "The Bottom Line",
+                            "cellar_club": "Kelderclub",
+                            "chamber": "Kamermuziek",
+                            "concert": "Liveconcert",
+                            "disco": "Disco",
+                            "drama": "Drama",
+                            "enhanced": "Verbeterd",
+                            "frankfurt": "Zaal in Frankfurt",
+                            "freiburg": "Kerk in Freiburg",
+                            "game": "Game",
+                            "jazz_club": "Jazzclub",
+                            "mono_movie": "Monofilm",
+                            "movie": "Film",
+                            "munich": "Zaal in München",
+                            "munich_a": "Zaal in München A",
+                            "munich_b": "Zaal in München B",
+                            "music": "Muziek",
+                            "music_video": "Muziekvideo",
+                            "my_surround": "Mijn surround",
+                            "off": "Uit",
+                            "pavilion": "Paviljoen",
+                            "recital_opera": "Recital/opera",
+                            "roleplaying_game": "Rollenspel",
+                            "roxy_theatre": "The Roxy Theatre",
+                            "royaumont": "Kerk in Royaumont",
+                            "sci-fi": "Sciencefiction",
+                            "spectacle": "Spektakel",
+                            "sports": "Sport",
+                            "standard": "Standaard",
+                            "stereo": "Stereo",
+                            "straight": "Straight",
+                            "stuttgart": "Zaal in Stuttgart",
+                            "surr_decoder": "Surrounddecoder",
+                            "talk_show": "Talkshow",
+                            "target": "Target",
+                            "tokyo": "Kerk in Tokio",
+                            "tv_program": "Tv-programma",
+                            "usa_a": "Zaal in de VS A",
+                            "usa_b": "Zaal in de VS B",
+                            "vienna": "Zaal in Wenen",
+                            "village_gate": "Village Gate",
+                            "village_vanguard": "Village Vanguard",
+                            "warehouse_loft": "Pakhuisloft"
                         }
                     }
                 }
+            }
+        },
+        "number": {
+            "audio_delay": {
+                "name": "Audiovertraging"
+            },
+            "balance": {
+                "name": "Balans"
+            },
+            "bass": {
+                "name": "Bas"
+            },
+            "dialogue_level": {
+                "name": "Dialoogniveau"
+            },
+            "dialogue_lift": {
+                "name": "Dialoogversterking"
+            },
+            "dts_dialogue_control": {
+                "name": "DTS-dialoogregeling"
+            },
+            "equalizer_high": {
+                "name": "Equalizer hoog"
+            },
+            "equalizer_low": {
+                "name": "Equalizer laag"
+            },
+            "equalizer_mid": {
+                "name": "Equalizer midden"
+            },
+            "music_surround_level": {
+                "name": "Surround-niveau (muziek)"
+            },
+            "sub_crossover": {
+                "name": "Subwoofer-crossover"
+            },
+            "subwoofer_volume": {
+                "name": "Subwoofervolume"
+            },
+            "surround_level": {
+                "name": "Surround-niveau (tv)"
+            },
+            "treble": {
+                "name": "Hoge tonen"
             }
         },
         "select": {
@@ -73,6 +240,7 @@
                 }
             },
             "sleep": {
+                "name": "Slaaptimer",
                 "state": {
                     "0": "Uit",
                     "120": "120 minuten",
@@ -97,18 +265,155 @@
                 }
             },
             "tone_control_mode": {
+                "name": "Modus toonregeling",
                 "state": {
                     "auto": "Automatisch",
+                    "bypass": "Bypass",
                     "manual": "Handmatig"
                 }
             }
+        },
+        "switch": {
+            "adaptive_drc": {
+                "name": "Adaptieve DRC"
+            },
+            "bass_extension": {
+                "name": "Basuitbreiding"
+            },
+            "clear_voice": {
+                "name": "Heldere stem"
+            },
+            "enhancer": {
+                "name": "Enhancer"
+            },
+            "extra_bass": {
+                "name": "Extra bas"
+            },
+            "ir_repeater": {
+                "name": "IR-repeater"
+            },
+            "ir_signal_light": {
+                "name": "IR-signaallamp"
+            },
+            "loudness": {
+                "name": "Loudness"
+            },
+            "night_mode": {
+                "name": "Nachtmodus"
+            },
+            "party_mode": {
+                "name": "Feestmodus"
+            },
+            "pure_direct": {
+                "name": "Pure Direct"
+            },
+            "queue_autoplay": {
+                "name": "Autoplay"
+            },
+            "queue_crossfade": {
+                "name": "Crossfade"
+            },
+            "speaker_a": {
+                "name": "Speaker A"
+            },
+            "speaker_b": {
+                "name": "Speaker B"
+            },
+            "speech_enhancement": {
+                "name": "Spraakverbetering"
+            },
+            "status_light": {
+                "name": "Statuslamp"
+            },
+            "sub_enabled": {
+                "name": "Subwoofer"
+            },
+            "surround_3d": {
+                "name": "Surround 3D"
+            },
+            "surround_enabled": {
+                "name": "Surround-speakers"
+            },
+            "surround_mode": {
+                "name": "Volledig surroundgeluid bij muziek"
+            },
+            "touch_controls": {
+                "name": "Aanraakbediening"
+            },
+            "trueplay": {
+                "name": "Trueplay"
+            }
+        },
+        "text": {
+            "network_name": {
+                "name": "Netwerknaam"
+            }
+        }
+    },
+    "exceptions": {
+        "app_not_running": {
+            "message": "De app {app} draait nog niet."
+        },
+        "dashboard_display_not_available": {
+            "message": "Het display {display} is niet beschikbaar."
+        },
+        "dashboard_invalid_media_type": {
+            "message": "Dashboarddisplays accepteren alleen het mediatype {expected}, maar kregen {media_type}."
+        },
+        "dashboard_media_not_found": {
+            "message": "De media {media_content_id} is niet gevonden."
+        },
+        "dashboard_now_playing_requires_player": {
+            "message": "Het dashboard {dashboard} vereist een speler, verwacht {expected}."
+        },
+        "dashboard_player_not_available": {
+            "message": "De speler {player_id} is onbekend of niet beschikbaar gemaakt voor Home Assistant."
+        },
+        "dashboard_type_not_supported": {
+            "message": "Het display {display} ondersteunt het dashboard {dashboard} niet, verwacht een van: {valid_ids}."
+        },
+        "dashboard_unknown_type": {
+            "message": "Het dashboard {dashboard} is onbekend, verwacht een van: {valid_ids}."
+        },
+        "invalid_username": {
+            "message": "De gebruikersnaam {username} bestaat niet op de Music Assistant-server."
+        },
+        "no_active_queue": {
+            "message": "De speler speelt geen nummers af vanuit een wachtrij van Music Assistant."
+        },
+        "offset_needs_limit": {
+            "message": "Een offset vereist een limiet groter dan 0."
+        },
+        "server_too_old": {
+            "message": "Voor deze actie is een nieuwere versie van de Music Assistant-server vereist."
+        },
+        "tts_entity_not_available": {
+            "message": "De tekst-naar-spraak-entiteit {entity_id} is niet beschikbaar."
+        }
+    },
+    "issues": {
+        "invalid_server_version": {
+            "description": "Controleer of er updates beschikbaar zijn voor de Music Assistant-server en/of de integratie.",
+            "title": "De Music Assistant-server heeft niet de juiste versie"
         }
     },
     "selector": {
         "album_type": {
             "options": {
                 "album": "Album",
+                "compilation": "Verzamelalbum",
+                "ep": "EP",
+                "single": "Single",
                 "unknown": "Onbekend"
+            }
+        },
+        "enqueue": {
+            "options": {
+                "add": "Toevoegen aan wachtrij",
+                "next": "Volgende afspelen",
+                "play": "Afspelen",
+                "replace": "Nu afspelen en wachtrij wissen",
+                "replace_next": "Volgende afspelen en wachtrij wissen"
             }
         },
         "media_type": {
@@ -126,37 +431,117 @@
         "order_by": {
             "options": {
                 "artist_name": "Naam van artiest",
+                "artist_name_desc": "Naam artiest (aflopend)",
+                "last_played": "Laatst gespeeld",
+                "last_played_desc": "Laatst gespeeld (aflopend)",
                 "name": "Naam",
+                "name_desc": "Naam (aflopend)",
+                "play_count": "Aantal keer afgespeeld",
+                "play_count_desc": "Aantal keer afgespeeld (aflopend)",
+                "position": "Positie",
+                "position_desc": "Positie (aflopend)",
                 "random": "Willekeurig",
-                "year": "Jaar"
+                "random_play_count": "Willekeurig + minst afgespeeld",
+                "sort_name": "Sorteernaam",
+                "sort_name_desc": "Sorteernaam (aflopend)",
+                "timestamp_added": "Toegevoegd",
+                "timestamp_added_desc": "Toegevoegd (aflopend)",
+                "year": "Jaar",
+                "year_desc": "Jaar (aflopend)"
             }
         }
     },
     "services": {
         "get_library": {
+            "description": "Haalt items op uit een Music Assistant-bibliotheek.",
             "fields": {
+                "album_artists_only": {
+                    "description": "Geef alleen albumartiesten terug bij het opvragen van artiesten uit de bibliotheek.",
+                    "name": "Filter albumartiesten inschakelen (alleen voor artiestenbibliotheek)"
+                },
+                "album_type": {
+                    "description": "Filter albums op type.",
+                    "name": "Filter albumtype (alleen albumbibliotheek)"
+                },
+                "config_entry_id": {
+                    "description": "Selecteer de Music Assistant-instantie waarop de zoekopdracht wordt uitgevoerd.",
+                    "name": "Music Assistant-instantie"
+                },
+                "favorite": {
+                    "description": "Filter op favorietstatus. Schakel in om alleen gelikete items terug te geven, schakel uit om alleen niet-gelikete items terug te geven, of laat het veld weg om alle items terug te geven.",
+                    "name": "Favorietstatus"
+                },
                 "limit": {
+                    "description": "Maximaal aantal items om terug te geven.",
                     "name": "Limiet"
                 },
+                "media_type": {
+                    "description": "Het mediatype waarvoor details worden opgevraagd.",
+                    "name": "Mediatype"
+                },
+                "offset": {
+                    "description": "Offset waarvanaf de lijst begint.",
+                    "name": "Offset"
+                },
+                "order_by": {
+                    "description": "Sorteer de lijst op dit veld.",
+                    "name": "Sorteren op"
+                },
                 "search": {
+                    "description": "Optionele zoekterm om in deze bibliotheek te zoeken.",
                     "name": "Zoeken"
+                },
+                "username": {
+                    "description": "Music Assistant-gebruikersnaam voor dit verzoek. Als je de gebruikersnaam opgeeft, wordt rekening gehouden met de providerfilters van de gebruiker.",
+                    "name": "Gebruikersnaam"
+                }
+            },
+            "name": "Bibliotheekitems ophalen",
+            "sections": {
+                "pagination": {
+                    "name": "Paginering"
                 }
             }
         },
+        "get_queue": {
+            "description": "Haalt de details en items op van de actieve wachtrij van een Music Assistant-speler.",
+            "fields": {
+                "limit": {
+                    "description": "Maximaal aantal wachtrijitems dat moet worden geretourneerd. Laat deze waarde op 0 staan om alleen de wachtrijgegevens te retourneren.",
+                    "name": "Limiet"
+                },
+                "offset": {
+                    "description": "Aantal wachtrijitems dat moet worden overgeslagen. Hiervoor moet een limiet worden opgegeven.",
+                    "name": "Offset"
+                },
+                "username": {
+                    "description": "De gebruikersnaam van Music Assistant die wordt gebruikt om de items in de wachtrij op te vragen. Het verzoek mislukt als deze gebruiker geen toegang heeft tot de speler. Standaard wordt de Music Assistant-gebruiker gebruikt die is gekoppeld aan de Home Assistant-gebruiker die het verzoek indient. Als er geen gekoppelde gebruiker is, wordt het verzoek uitgevoerd via het standaardaccount.",
+                    "name": "Gebruikersnaam"
+                }
+            },
+            "name": "Details van spelerwachtrij ophalen"
+        },
         "play_announcement": {
+            "description": "Speelt een aankondiging af op een Music Assistant-speler met meer verfijnde bedieningsopties.",
             "fields": {
                 "announce_volume": {
-                    "description": "Gebruik een geforceerd volumeniveau voor de notificatie. Weglaten om de standaardinstelling te gebruiken.",
+                    "description": "Gebruik een geforceerd volumeniveau voor de aankondiging. Weglaten om de standaardinstelling van de speler te gebruiken.",
                     "name": "Aankondigingsvolume"
                 },
                 "message": {
+                    "description": "Tekst om aan te kondigen, uitgesproken door de geselecteerde tekst-naar-spraak-entiteit. Geef een bericht of een URL op.",
                     "name": "Bericht"
                 },
+                "pre_announce_url": {
+                    "description": "URL van het geluid vóór de aankondiging.",
+                    "name": "URL vooraankondiging"
+                },
                 "tts_entity_id": {
-                    "description": "Tekst-naar-spraak entiteit die het bericht uitspreekt. Vereist wanneer er een bericht wordt opgegeven.",
-                    "name": "Tekst-naar-spraak entiteit"
+                    "description": "De tekst-naar-spraak-entiteit die het bericht uitspreekt. Vereist wanneer er een bericht wordt opgegeven.",
+                    "name": "Tekst-naar-spraak-entiteit"
                 },
                 "url": {
+                    "description": "URL van het notificatiegeluid. Geef een bericht of een URL op.",
                     "name": "URL"
                 },
                 "use_pre_announce": {
@@ -167,13 +552,14 @@
             "name": "Aankondiging afspelen"
         },
         "play_media": {
+            "description": "Speelt media af op een Music Assistant-speler met meer verfijnde bedieningsopties.",
             "fields": {
                 "album": {
                     "description": "Wanneer je een nummer op naam opgeeft in het veld Media-ID, kan je de resultaten optioneel beperken op deze albumnaam.",
                     "name": "Albumnaam"
                 },
                 "artist": {
-                    "description": "Wanneer je een nummer of album op naam opgeeft in het veld Media-ID, kan je de resultaten beperken op deze artiestennaam.",
+                    "description": "Wanneer je een nummer of album op naam opgeeft in het veld Media-ID, kun je de resultaten optioneel beperken op deze artiestennaam.",
                     "name": "Naam van artiest"
                 },
                 "enqueue": {
@@ -181,7 +567,7 @@
                     "name": "In de wachtrij plaatsen"
                 },
                 "media_id": {
-                    "description": "URI of naam van het item dat je wilt afspelen. Geef een lijst op als je meerdere items wilt afspelen.",
+                    "description": "URI of naam van het item dat je wilt afspelen. Geef een lijst op als je meerdere items wilt afspelen of in de wachtrij wilt plaatsen.",
                     "name": "Media-ID(s)"
                 },
                 "media_type": {
@@ -191,31 +577,75 @@
                 "radio_mode": {
                     "description": "Activeer de radiomodus om automatisch een afspeellijst te genereren op basis van de selectie.",
                     "name": "Radiomodus inschakelen"
+                },
+                "shuffle": {
+                    "description": "Of de content in willekeurige volgorde moet worden afgespeeld. Geldt alleen als de content meteen begint met afspelen. Als je dit weglaat, bepalen de shuffle-instelling van de wachtrij en het soort content het.",
+                    "name": "Shuffle"
+                },
+                "start_item": {
+                    "description": "Item waarmee het afspelen begint, in plaats van het eerste. Gebruik `latest` om een podcast vanaf de nieuwste aflevering af te spelen, of geef de URI, de ID of een deel van de naam (minstens 3 tekens) op van het nummer of de aflevering waarmee je wilt beginnen.",
+                    "name": "Startitem"
+                },
+                "username": {
+                    "description": "Music Assistant-gebruikersnaam voor het afspeelverzoek. Dit bepaalt de vermelding in het afspeellog en houdt rekening met de providerfilters van de gebruiker. Standaard is dat de Music Assistant-gebruiker die gekoppeld is aan de Home Assistant-gebruiker die het verzoek doet. Is er geen gekoppelde gebruiker, dan wordt het verzoek uitgevoerd als het standaardaccount.",
+                    "name": "Gebruikersnaam"
                 }
             },
             "name": "Media afspelen"
         },
         "search": {
+            "description": "Voert een algemene zoekopdracht uit in de Music Assistant-bibliotheek en bij alle providers.",
             "fields": {
                 "album": {
+                    "description": "Als je een nummer opgeeft in het naamveld, kun je de resultaten optioneel beperken tot deze albumnaam.",
                     "name": "Albumnaam"
                 },
                 "artist": {
-                    "name": "Artiestennaam"
+                    "description": "Als je een nummer of album opgeeft in het naamveld, kun je de resultaten optioneel beperken tot deze artiestnaam.",
+                    "name": "Naam van artiest"
+                },
+                "config_entry_id": {
+                    "description": "Selecteer de Music Assistant-instantie waarop de zoekopdracht wordt uitgevoerd.",
+                    "name": "Music Assistant-instantie"
+                },
+                "library_only": {
+                    "description": "Alleen resultaten die in de bibliotheek staan.",
+                    "name": "Alleen bibliotheekitems"
+                },
+                "limit": {
+                    "description": "Maximaal aantal items om terug te geven (per mediatype).",
+                    "name": "Limiet"
+                },
+                "media_type": {
+                    "description": "Het soort content om naar te zoeken, zoals artiest, album, nummer, radio of afspeellijst. Alle soorten als je dit weglaat.",
+                    "name": "Mediatype(s)"
+                },
+                "name": {
+                    "description": "De naam of titel om naar te zoeken.",
+                    "name": "Zoeknaam"
+                },
+                "username": {
+                    "description": "Music Assistant-gebruikersnaam waarmee wordt gezocht. Zoekopdrachten houden rekening met de providerfilters van de gebruiker. Standaard is dat de Music Assistant-gebruiker die gekoppeld is aan de Home Assistant-gebruiker die het verzoek doet. Is er geen gekoppelde gebruiker, dan wordt het verzoek uitgevoerd als het standaardaccount.",
+                    "name": "Gebruikersnaam"
+                }
+            },
+            "name": "Zoeken in Music Assistant",
+            "sections": {
+                "search_options": {
+                    "name": "Zoekopties"
                 }
             }
         },
         "transfer_queue": {
             "fields": {
                 "auto_play": {
-                    "description": "Start het afspelen van de wachtrij op de doelspeler. Weglaten om het standaard gedrag te gebruiken."
+                    "description": "Start het afspelen van de wachtrij op de doelspeler. Weglaten om het standaardgedrag te gebruiken.",
+                    "name": "Automatisch afspelen"
                 },
                 "source_player": {
-                    "description": "De mediaspeler van de bron die de wachtrij heeft die je wilt overdragen. Als dit wordt weggelaten, wordt de speler gebruikt die als eerste afspeelt.",
-                    "name": "Bron mediaspeler"
+                    "name": "Bronmediaspeler"
                 }
-            },
-            "name": "Wachtrij overdragen"
+            }
         }
     }
 }

@@ -1,12 +1,12 @@
 {
     "config": {
         "abort": {
-            "already_configured": "El dispositiu ja est\u00e0 configurat",
-            "cannot_connect": "Ha fallat la connexi\u00f3",
+            "already_configured": "El dispositiu ja està configurat",
+            "cannot_connect": "Ha fallat la connexió",
             "unknown": "Error inesperat"
         },
         "error": {
-            "cannot_connect": "Ha fallat la connexi\u00f3",
+            "cannot_connect": "Ha fallat la connexió",
             "unknown": "Error inesperat"
         }
     },
@@ -63,23 +63,23 @@
     },
     "issues": {
         "invalid_server_version": {
-            "title": "La versi\u00f3 del servidor Music Assistant no \u00e9s correcta"
+            "title": "La versió del servidor Music Assistant no és correcta"
         }
     },
     "selector": {
         "album_type": {
             "options": {
-                "album": "\u00c0lbum",
+                "album": "Àlbum",
                 "ep": "EP"
             }
         },
         "enqueue": {
             "options": {
                 "add": "Afegeix a la cua",
-                "next": "Reprodueix a continuaci\u00f3",
+                "next": "Reprodueix a continuació",
                 "play": "Reprodueix",
                 "replace": "Reprodueix ara i esborra la cua",
-                "replace_next": "Reprodueix a continuaci\u00f3 i esborra la cua"
+                "replace_next": "Reprodueix a continuació i esborra la cua"
             }
         },
         "media_type": {
@@ -91,10 +91,10 @@
             "options": {
                 "play_count": "Recompte de reproduccions",
                 "play_count_desc": "Nombre de reproduccions (desc)",
-                "position": "Posici\u00f3",
-                "position_desc": "Posici\u00f3 (desc)",
+                "position": "Posició",
+                "position_desc": "Posició (desc)",
                 "random": "Aleatori",
-                "random_play_count": "Aleatori + menys reprodu\u00eft",
+                "random_play_count": "Aleatori + menys reproduït",
                 "sort_name": "Nom",
                 "sort_name_desc": "Nom (desc)",
                 "timestamp_added": "Afegit",
@@ -108,8 +108,8 @@
         "get_library": {
             "fields": {
                 "limit": {
-                    "description": "Nombre m\u00e0xim d'elements a retornar.",
-                    "name": "L\u00edmit"
+                    "description": "Nombre màxim d'elements a retornar.",
+                    "name": "Límit"
                 },
                 "search": {
                     "name": "Cerca"
@@ -129,7 +129,7 @@
         "search": {
             "fields": {
                 "limit": {
-                    "name": "L\u00edmit"
+                    "name": "Límit"
                 }
             }
         }

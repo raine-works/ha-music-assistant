@@ -19,7 +19,7 @@ Already set up Music Assistant? Nothing else to do. New to it? Add the Music Ass
 
 ## Match the release to Home Assistant
 
-A release's version follows a Home Assistant release: `2026.11.2.2` is Home Assistant 2026.11.2's integration with this fork's second revision on top. The built-in integration changes with Home Assistant, and so does this one, so download the release whose first three numbers are your Home Assistant's version. [hacs.json](../hacs.json) names the minimum Home Assistant version (`homeassistant`), and [UPSTREAM](../UPSTREAM) names the release the code follows. See [Following Home Assistant](following-home-assistant.md).
+A release's version follows a Home Assistant release: `2026.12.3.1` is Home Assistant 2026.12.3's integration with this fork's first revision on top. The built-in integration changes with Home Assistant, and so does this one, so download the release whose first three numbers are your Home Assistant's version. [hacs.json](../hacs.json) names the minimum Home Assistant version (`homeassistant`), and [UPSTREAM](../UPSTREAM) names the release the code follows. See [Following Home Assistant](following-home-assistant.md).
 
 ## Updating
 

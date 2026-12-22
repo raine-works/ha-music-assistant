@@ -1,29 +1,29 @@
 {
     "config": {
         "abort": {
-            "already_configured": "Prietaisas jau sukonfig\u016bruotas",
-            "already_in_progress": "Tai jau konfig\u016bruojama. Prie\u0161 prad\u0117dami i\u0161 naujo, u\u017ebaikite esam\u0105 konfig\u016bracij\u0105.",
-            "app_get_discovery_info_failed": "Nepavyko gauti Music Assistant program\u0117l\u0117s aptikimo informacijos.",
-            "app_info_failed": "Nepavyko gauti informacijos apie program\u0117l\u0119 Music Assistant.",
-            "app_install_failed": "Nepavyko \u012fdiegti program\u0117l\u0117s Music Assistant.",
-            "app_start_failed": "Nepavyko paleisti program\u0117l\u0117s Music Assistant.",
-            "auth_error": "Autentifikavimo klaida, bandykite dar kart\u0105",
-            "auth_failed": "Autentifikavimas nepavyko, bandykite dar kart\u0105",
+            "already_configured": "Prietaisas jau sukonfigūruotas",
+            "already_in_progress": "Tai jau konfigūruojama. Prieš pradėdami iš naujo, užbaikite esamą konfigūraciją.",
+            "app_get_discovery_info_failed": "Nepavyko gauti Music Assistant programėlės aptikimo informacijos.",
+            "app_info_failed": "Nepavyko gauti informacijos apie programėlę Music Assistant.",
+            "app_install_failed": "Nepavyko įdiegti programėlės Music Assistant.",
+            "app_start_failed": "Nepavyko paleisti programėlės Music Assistant.",
+            "auth_error": "Autentifikavimo klaida, bandykite dar kartą",
+            "auth_failed": "Autentifikavimas nepavyko, bandykite dar kartą",
             "cannot_connect": "Nepavyko prisijungti",
             "invalid_server_version": "Music Assistant serverio versija netinkama.",
-            "no_url_available": "N\u0117ra URL. Nor\u0117dami gauti informacijos apie \u0161i\u0105 klaid\u0105, [\u017er. pagalbos skyri\u0173]({docs_url})",
+            "no_url_available": "Nėra URL. Norėdami gauti informacijos apie šią klaidą, [žr. pagalbos skyrių]({docs_url})",
             "unique_id_mismatch": "Pateiktas URL priklauso kitam Music Assistant serveriui.",
-            "unknown": "Netik\u0117ta klaida"
+            "unknown": "Netikėta klaida"
         },
         "error": {
-            "auth_failed": "Autentifikavimas nepavyko, bandykite dar kart\u0105",
+            "auth_failed": "Autentifikavimas nepavyko, bandykite dar kartą",
             "cannot_connect": "Nepavyko prisijungti",
             "invalid_server_version": "Music Assistant serverio versija netinkama.",
-            "unknown": "Netik\u0117ta klaida"
+            "unknown": "Netikėta klaida"
         },
         "progress": {
-            "install_app": "Palaukite, kol bus baigta diegti Music Assistant program\u0117l\u0119. Tai gali u\u017etrukti kelias minutes.",
-            "start_app": "Palaukite, kol bus paleista program\u0117l\u0117 Music Assistant. Tai gali u\u017etrukti kelias sekundes."
+            "install_app": "Palaukite, kol bus baigta diegti Music Assistant programėlę. Tai gali užtrukti kelias minutes.",
+            "start_app": "Palaukite, kol bus paleista programėlė Music Assistant. Tai gali užtrukti kelias sekundes."
         },
         "step": {
             "auth_manual": {
@@ -31,20 +31,20 @@
                     "token": "Ilgalaikis prieigos raktas"
                 },
                 "data_description": {
-                    "token": "Music Assistant serverio nustatymuose sukurkite ilgalaik\u012f prieigos rakt\u0105 ir \u012fklijuokite j\u012f \u010dia."
+                    "token": "Music Assistant serverio nustatymuose sukurkite ilgalaikį prieigos raktą ir įklijuokite jį čia."
                 },
-                "title": "\u012eveskite ilgalaik\u012f prieigos rakt\u0105"
+                "title": "Įveskite ilgalaikį prieigos raktą"
             },
             "discovery_confirm": {
-                "description": "Ar norite prid\u0117ti Music Assistant server\u012f  ' {url}' prie Home Assistant?",
+                "description": "Ar norite pridėti Music Assistant serverį  ' {url}' prie Home Assistant?",
                 "title": "Atrastas Music Assistant serveris"
             },
             "hassio_confirm": {
-                "description": "Ar norite prid\u0117ti Music Assistant server\u012f prie Home Assistant?",
-                "title": "Atrasta Music Assistant program\u0117l\u0117"
+                "description": "Ar norite pridėti Music Assistant serverį prie Home Assistant?",
+                "title": "Atrasta Music Assistant programėlė"
             },
             "install_app": {
-                "title": "Program\u0117l\u0117s diegimas prad\u0117tas"
+                "title": "Programėlės diegimas pradėtas"
             },
             "manual": {
                 "data": {
@@ -56,20 +56,20 @@
             },
             "on_supervisor": {
                 "data": {
-                    "use_app": "Naudokite oficiali\u0105 Music Assistant program\u0117l\u0119"
+                    "use_app": "Naudokite oficialią Music Assistant programėlę"
                 },
                 "data_description": {
-                    "use_app": "Home Assistant \u012fdiegia ir paleid\u017eia program\u0117l\u0119 u\u017e jus, jei reikia."
+                    "use_app": "Home Assistant įdiegia ir paleidžia programėlę už jus, jei reikia."
                 },
-                "description": "Ar norite naudoti oficiali\u0105 Music Assistant program\u0117l\u0119?\n\nJei Music Assistant jau naudojate kitoje programoje, pasirinktiniame konteineryje, vietoje ir pan., \u0161ios parinkties nesirinkite.",
-                "title": "Pasirinkite ry\u0161io b\u016bd\u0105"
+                "description": "Ar norite naudoti oficialią Music Assistant programėlę?\n\nJei Music Assistant jau naudojate kitoje programoje, pasirinktiniame konteineryje, vietoje ir pan., šios parinkties nesirinkite.",
+                "title": "Pasirinkite ryšio būdą"
             },
             "onboarding": {
-                "description": "Atidarykite Music Assistant ir u\u017ebaikite pradin\u0119 s\u0105rank\u0105. Home Assistant automati\u0161kai t\u0119s darb\u0105, kai s\u0105ranka bus baigta.",
-                "title": "U\u017ebaigti Music Assistant nustatym\u0105"
+                "description": "Atidarykite Music Assistant ir užbaikite pradinę sąranką. Home Assistant automatiškai tęs darbą, kai sąranka bus baigta.",
+                "title": "Užbaigti Music Assistant nustatymą"
             },
             "reauth_confirm": {
-                "description": "Music Assistant serverio autentifikavimo prieigos raktas.{url}` nebegalioja. Nor\u0117dami toliau naudotis integracija, i\u0161 naujo autentifikuokite save.",
+                "description": "Music Assistant serverio autentifikavimo prieigos raktas.{url}` nebegalioja. Norėdami toliau naudotis integracija, iš naujo autentifikuokite save.",
                 "title": "Reikalingas pakartotinis autentifikavimas"
             },
             "reconfigure": {
@@ -81,14 +81,14 @@
                 }
             },
             "start_app": {
-                "title": "Paleid\u017eiama program\u0117l\u0117"
+                "title": "Paleidžiama programėlė"
             }
         }
     },
     "entity": {
         "button": {
             "favorite_now_playing": {
-                "name": "M\u0117gstamiausia dabartin\u0117 daina"
+                "name": "Mėgstamiausia dabartinė daina"
             }
         },
         "media_player": {
@@ -96,66 +96,72 @@
                 "state_attributes": {
                     "sound_mode": {
                         "state": {
-                            "11ch_stereo": "11 kanal\u0173 stereo",
-                            "2ch_stereo": "2 kanal\u0173 stereo",
-                            "5ch_stereo": "5 kanal\u0173 stereo",
-                            "7ch_stereo": "7 kanal\u0173 stereo",
-                            "9ch_stereo": "9 kanal\u0173 stereo",
-                            "action_game": "Veiksmo \u017eaidimas",
+                            "11ch_stereo": "11 kanalų stereo",
+                            "2ch_stereo": "2 kanalų stereo",
+                            "5ch_stereo": "5 kanalų stereo",
+                            "7ch_stereo": "7 kanalų stereo",
+                            "9ch_stereo": "9 kanalų stereo",
+                            "action_game": "Veiksmo žaidimas",
                             "adventure": "Nuotykis",
                             "all_ch_stereo": "Visi ch stereo",
-                            "amsterdam": "Sal\u0117 Amsterdame",
+                            "amsterdam": "Salė Amsterdame",
                             "arena": "Arena",
-                            "bass_booster": "Bos\u0173 stiprintuvas",
-                            "bottom_line": "Apatin\u0117 linija",
-                            "cellar_club": "R\u016bsio klubas",
-                            "chamber": "R\u016bmai",
+                            "bass_booster": "Bosų stiprintuvas",
+                            "bottom_line": "Apatinė linija",
+                            "cellar_club": "Rūsio klubas",
+                            "chamber": "Rūmai",
                             "concert": "Gyvas koncertas",
                             "disco": "Disko",
                             "drama": "Drama",
                             "enhanced": "Patobulintas",
-                            "frankfurt": "Sal\u0117 Frankfurte",
-                            "freiburg": "Ba\u017eny\u010dia Freiburge",
-                            "game": "\u017daidimas",
-                            "jazz_club": "D\u017eiazo klubas",
+                            "frankfurt": "Salė Frankfurte",
+                            "freiburg": "Bažnyčia Freiburge",
+                            "game": "Žaidimas",
+                            "jazz_club": "Džiazo klubas",
                             "mono_movie": "Mono filmas",
                             "movie": "Filmas",
-                            "munich": "Sal\u0117 Miunchene",
-                            "munich_a": "Sal\u0117 Miunchene A",
-                            "munich_b": "Sal\u0117 Miunchene B",
+                            "munich": "Salė Miunchene",
+                            "munich_a": "Salė Miunchene A",
+                            "munich_b": "Salė Miunchene B",
                             "music": "Muzika",
                             "music_video": "Muzikinis vaizdo klipas",
                             "my_surround": "Mano erdvinis",
-                            "off": "I\u0161jungta",
+                            "off": "Išjungta",
                             "pavilion": "Paviljonas",
-                            "recital_opera": "Re\u010ditalis / opera",
-                            "roleplaying_game": "Vaidmen\u0173 \u017eaidimas",
+                            "recital_opera": "Rečitalis / opera",
+                            "roleplaying_game": "Vaidmenų žaidimas",
                             "roxy_theatre": "Roxy teatras",
-                            "royaumont": "Ba\u017eny\u010dia Royaumont mieste",
-                            "sci-fi": "Mokslin\u0117 fantastika",
+                            "royaumont": "Bažnyčia Royaumont mieste",
+                            "sci-fi": "Mokslinė fantastika",
                             "spectacle": "Spektaklis",
                             "sports": "Sportas",
                             "standard": "Standartinis",
                             "stereo": "Stereofoninis",
                             "straight": "Tiesiai",
-                            "stuttgart": "Sal\u0117 \u0160tutgarte",
+                            "stuttgart": "Salė Štutgarte",
                             "surr_decoder": "Erdvinio garso dekoderis",
-                            "talk_show": "Pokalbi\u0173 laida",
+                            "talk_show": "Pokalbių laida",
                             "target": "Tikslas",
-                            "tokyo": "Ba\u017eny\u010dia Tokijuje",
+                            "tokyo": "Bažnyčia Tokijuje",
                             "tv_program": "TV programa",
-                            "usa_a": "Sal\u0117 JAV A",
-                            "usa_b": "Sal\u0117 JAV B",
-                            "vienna": "Sal\u0117 Vienoje",
+                            "usa_a": "Salė JAV A",
+                            "usa_b": "Salė JAV B",
+                            "vienna": "Salė Vienoje",
                             "village_gate": "Kaimo vartai",
                             "village_vanguard": "Kaimo avangardas",
-                            "warehouse_loft": "Sand\u0117lio pal\u0117p\u0117"
+                            "warehouse_loft": "Sandėlio palėpė"
                         }
                     }
                 }
             }
         },
         "number": {
+            "audio_delay": {
+                "name": "Garso vėlavimas"
+            },
+            "balance": {
+                "name": "Balansas"
+            },
             "bass": {
                 "name": "Bosas"
             },
@@ -163,25 +169,34 @@
                 "name": "Dialogo lygis"
             },
             "dialogue_lift": {
-                "name": "Dialogo pak\u0117limas"
+                "name": "Dialogo pakėlimas"
             },
             "dts_dialogue_control": {
                 "name": "DTS dialogo valdymas"
             },
             "equalizer_high": {
-                "name": "Auk\u0161tas ekvalaizerio lygis"
+                "name": "Aukštas ekvalaizerio lygis"
             },
             "equalizer_low": {
-                "name": "\u017demas ekvalaizeris"
+                "name": "Žemas ekvalaizeris"
             },
             "equalizer_mid": {
-                "name": "Vidutinio da\u017enio ekvalaizeris"
+                "name": "Vidutinio dažnio ekvalaizeris"
+            },
+            "music_surround_level": {
+                "name": "Erdvinio garso lygis (muzika)"
+            },
+            "sub_crossover": {
+                "name": "Žemųjų dažnių garsiakalbio kryžminis skirstytuvas"
             },
             "subwoofer_volume": {
-                "name": "\u017dem\u0173j\u0173 da\u017eni\u0173 garsiakalbio garsumas"
+                "name": "Žemųjų dažnių garsiakalbio garsumas"
+            },
+            "surround_level": {
+                "name": "Erdvinio garso lygis (televizorius)"
             },
             "treble": {
-                "name": "Auk\u0161tas da\u017enis"
+                "name": "Aukštas dažnis"
             }
         },
         "select": {
@@ -192,7 +207,7 @@
                 }
             },
             "equalizer_mode": {
-                "name": "Ekvalaizerio re\u017eimas",
+                "name": "Ekvalaizerio režimas",
                 "state": {
                     "auto": "Automatinis",
                     "bypass": "Apeiti",
@@ -200,24 +215,24 @@
                 }
             },
             "link_audio_delay": {
-                "name": "Garso ry\u0161io v\u0117lavimas",
+                "name": "Garso ryšio vėlavimas",
                 "state": {
                     "audio_sync": "Garso sinchronizavimas",
-                    "audio_sync_off": "Garso sinchronizavimas i\u0161jungtas",
-                    "audio_sync_on": "Garso sinchronizavimas \u012fjungtas",
+                    "audio_sync_off": "Garso sinchronizavimas išjungtas",
+                    "audio_sync_on": "Garso sinchronizavimas įjungtas",
                     "balanced": "Subalansuotas",
-                    "lip_sync": "L\u016bp\u0173 sinchronizavimas"
+                    "lip_sync": "Lūpų sinchronizavimas"
                 }
             },
             "link_audio_quality": {
-                "name": "Nuorodos garso kokyb\u0117",
+                "name": "Nuorodos garso kokybė",
                 "state": {
                     "compressed": "Suspaustas",
                     "uncompressed": "Nesuspaustas"
                 }
             },
             "link_control": {
-                "name": "Ry\u0161io valdymas",
+                "name": "Ryšio valdymas",
                 "state": {
                     "speed": "Greitis",
                     "stability": "Stabilumas",
@@ -227,11 +242,11 @@
             "sleep": {
                 "name": "Miego laikmatis",
                 "state": {
-                    "0": "I\u0161jungta",
-                    "120": "120 minu\u010di\u0173",
-                    "30": "30 minu\u010di\u0173",
-                    "60": "60 minu\u010di\u0173",
-                    "90": "90 minu\u010di\u0173"
+                    "0": "Išjungta",
+                    "120": "120 minučių",
+                    "30": "30 minučių",
+                    "60": "60 minučių",
+                    "90": "90 minučių"
                 }
             },
             "surround_decoder_type": {
@@ -239,7 +254,7 @@
                 "state": {
                     "auto": "Automatinis",
                     "dolby_pl": "Dolby ProLogic",
-                    "dolby_pl2x_game": "Dolby ProLogic 2x \u017eaidimas",
+                    "dolby_pl2x_game": "Dolby ProLogic 2x žaidimas",
                     "dolby_pl2x_movie": "Dolby ProLogic 2x filmas",
                     "dolby_pl2x_music": "Dolby ProLogic 2x muzika",
                     "dolby_surround": "Dolby Surround",
@@ -250,7 +265,7 @@
                 }
             },
             "tone_control_mode": {
-                "name": "Ton\u0173 valdymo re\u017eimas",
+                "name": "Tonų valdymo režimas",
                 "state": {
                     "auto": "Automatinis",
                     "bypass": "Apeiti",
@@ -263,10 +278,10 @@
                 "name": "Adaptyvusis DRC"
             },
             "bass_extension": {
-                "name": "Boso prat\u0119simas"
+                "name": "Boso pratęsimas"
             },
             "clear_voice": {
-                "name": "Ai\u0161kus balsas"
+                "name": "Aiškus balsas"
             },
             "enhancer": {
                 "name": "Stiprintuvas"
@@ -274,20 +289,59 @@
             "extra_bass": {
                 "name": "Papildomas bosas"
             },
+            "ir_repeater": {
+                "name": "IR kartotuvas"
+            },
+            "ir_signal_light": {
+                "name": "IR signalinė lemputė"
+            },
+            "loudness": {
+                "name": "Garsumas"
+            },
+            "night_mode": {
+                "name": "Naktinis režimas"
+            },
             "party_mode": {
-                "name": "Vakar\u0117lio re\u017eimas"
+                "name": "Vakarėlio režimas"
             },
             "pure_direct": {
                 "name": "Grynas tiesioginis"
             },
+            "queue_autoplay": {
+                "name": "Automatinis paleidimas"
+            },
+            "queue_crossfade": {
+                "name": "Pereinamasis efektas"
+            },
             "speaker_a": {
-                "name": "Kalb\u0117tojas A"
+                "name": "Kalbėtojas A"
             },
             "speaker_b": {
                 "name": "Garsiakalbis B"
             },
+            "speech_enhancement": {
+                "name": "Kalbos gerinimas"
+            },
+            "status_light": {
+                "name": "Būsenos indikatorius"
+            },
+            "sub_enabled": {
+                "name": "Žemųjų dažnių garsiakalbis"
+            },
             "surround_3d": {
                 "name": "Erdvinis 3D garsas"
+            },
+            "surround_enabled": {
+                "name": "Erdvinio garso garsiakalbiai"
+            },
+            "surround_mode": {
+                "name": "Pilno garso erdvinis garsas muzikai"
+            },
+            "touch_controls": {
+                "name": "Jutiklinis valdymas"
+            },
+            "trueplay": {
+                "name": "Trueplay"
             }
         },
         "text": {
@@ -298,40 +352,49 @@
     },
     "exceptions": {
         "app_not_running": {
-            "message": "The {app} program\u0117l\u0117 dar neveikia."
+            "message": "The {app} programėlė dar neveikia."
         },
         "dashboard_display_not_available": {
-            "message": "Ekranas {display} n\u0117ra prieinamas."
+            "message": "Ekranas {display} nėra prieinamas."
         },
         "dashboard_invalid_media_type": {
-            "message": "Prietais\u0173 skydelio ekranai priima tik medijos turinio tip\u0105 {expected}, gavo {media_type}."
+            "message": "Prietaisų skydelio ekranai priima tik medijos turinio tipą {expected}, gavo {media_type}."
         },
         "dashboard_media_not_found": {
-            "message": "\u017diniasklaida {media_content_id} nebuvo rastas."
+            "message": "Žiniasklaida {media_content_id} nebuvo rastas."
         },
         "dashboard_now_playing_requires_player": {
-            "message": "Prietais\u0173 skydelis {dashboard} reikalauja \u017eaid\u0117jo, tikimasi {expected}."
+            "message": "Prietaisų skydelis {dashboard} reikalauja žaidėjo, tikimasi {expected}."
         },
         "dashboard_player_not_available": {
-            "message": "\u017daid\u0117jas {player_id} ne\u017einomas arba nesusij\u0119s su Home Assistant."
+            "message": "Žaidėjas {player_id} nežinomas arba nesusijęs su Home Assistant."
         },
         "dashboard_type_not_supported": {
-            "message": "Ekranas {display} nepalaiko prietais\u0173 skydelio {dashboard}, tik\u0117josi vieno i\u0161: {valid_ids}."
+            "message": "Ekranas {display} nepalaiko prietaisų skydelio {dashboard}, tikėjosi vieno iš: {valid_ids}."
         },
         "dashboard_unknown_type": {
-            "message": "Prietais\u0173 skydelis {dashboard} ne\u017einoma, tikimasi vieno i\u0161 \u0161i\u0173: {valid_ids}."
+            "message": "Prietaisų skydelis {dashboard} nežinoma, tikimasi vieno iš šių: {valid_ids}."
         },
         "invalid_username": {
-            "message": "Vartotojo vardas {username} Music Assistant serveryje n\u0117ra."
+            "message": "Vartotojo vardas {username} Music Assistant serveryje nėra."
+        },
+        "no_active_queue": {
+            "message": "Grotuvas neatkuria įrašų iš Music Assistant eilės."
+        },
+        "offset_needs_limit": {
+            "message": "Poslinkiui reikalinga riba, didesnė nei 0."
+        },
+        "server_too_old": {
+            "message": "Šiam veiksmui atlikti reikalinga naujesnė Music Assistant serverio versija."
         },
         "tts_entity_not_available": {
-            "message": "Teksto \u012f kalb\u0105 subjektas {entity_id} n\u0117ra prieinamas."
+            "message": "Teksto į kalbą subjektas {entity_id} nėra prieinamas."
         }
     },
     "issues": {
         "invalid_server_version": {
-            "description": "Patikrinkite, ar yra Music Assistant serverio ir (arba) integracijos naujinim\u0173.",
-            "title": "\u201eMusic Assistant\u201c serverio versija n\u0117ra tinkama"
+            "description": "Patikrinkite, ar yra Music Assistant serverio ir (arba) integracijos naujinimų.",
+            "title": "„Music Assistant“ serverio versija nėra tinkama"
         }
     },
     "selector": {
@@ -341,25 +404,25 @@
                 "compilation": "Kompiliacija",
                 "ep": "EP",
                 "single": "Vienas",
-                "unknown": "Ne\u017einoma"
+                "unknown": "Nežinoma"
             }
         },
         "enqueue": {
             "options": {
-                "add": "Prid\u0117ti \u012f eil\u0119",
+                "add": "Pridėti į eilę",
                 "next": "Groti toliau",
                 "play": "Groti",
-                "replace": "Groti dabar ir i\u0161valykite eil\u0119",
-                "replace_next": "Groti kit\u0105 ir i\u0161valyti eil\u0119"
+                "replace": "Groti dabar ir išvalykite eilę",
+                "replace_next": "Groti kitą ir išvalyti eilę"
             }
         },
         "media_type": {
             "options": {
                 "album": "Albumas",
-                "artist": "Atlik\u0117jas",
+                "artist": "Atlikėjas",
                 "audiobook": "Audioknyga",
                 "folder": "Aplankas",
-                "playlist": "Grojara\u0161tis",
+                "playlist": "Grojaraštis",
                 "podcast": "Podcast'as",
                 "radio": "Radijas",
                 "track": "Trasa"
@@ -367,201 +430,215 @@
         },
         "order_by": {
             "options": {
-                "artist_name": "Atlik\u0117jo vardas",
-                "artist_name_desc": "Atlik\u0117jo vardas (ma\u017e\u0117ja)",
-                "last_played": "Paskutin\u012f kart\u0105 leista",
-                "last_played_desc": "Paskutin\u012f kart\u0105 leista (ma\u017e\u0117ja)",
+                "artist_name": "Atlikėjo vardas",
+                "artist_name_desc": "Atlikėjo vardas (mažėja)",
+                "last_played": "Paskutinį kartą leista",
+                "last_played_desc": "Paskutinį kartą leista (mažėja)",
                 "name": "Pavadinimas",
-                "name_desc": "Pavadinimas (ma\u017e\u0117jimas)",
-                "play_count": "Paleidim\u0173 skai\u010dius",
-                "play_count_desc": "Paleidim\u0173 skai\u010dius (ma\u017e\u0117ja)",
+                "name_desc": "Pavadinimas (mažėjimas)",
+                "play_count": "Paleidimų skaičius",
+                "play_count_desc": "Paleidimų skaičius (mažėja)",
                 "position": "Pozicija",
-                "position_desc": "Pozicija (ma\u017e\u0117jimas)",
+                "position_desc": "Pozicija (mažėjimas)",
                 "random": "Atsitiktinis",
-                "random_play_count": "Atsitiktinis + ma\u017eiausiai leid\u017eiamas",
-                "sort_name": "R\u016b\u0161iuoti pavadinim\u0105",
-                "sort_name_desc": "R\u016b\u0161iuoti pavadinim\u0105 (ma\u017e\u0117jantis)",
-                "timestamp_added": "Prid\u0117ta",
-                "timestamp_added_desc": "Prid\u0117ta (ma\u017e\u0117ja)",
+                "random_play_count": "Atsitiktinis + mažiausiai leidžiamas",
+                "sort_name": "Rūšiuoti pavadinimą",
+                "sort_name_desc": "Rūšiuoti pavadinimą (mažėjantis)",
+                "timestamp_added": "Pridėta",
+                "timestamp_added_desc": "Pridėta (mažėja)",
                 "year": "Metai",
-                "year_desc": "Metai (ma\u017e\u0117jimas)"
+                "year_desc": "Metai (mažėjimas)"
             }
         }
     },
     "services": {
         "get_library": {
-            "description": "Atgauna elementus i\u0161 Music Assistant bibliotekos.",
+            "description": "Atgauna elementus iš Music Assistant bibliotekos.",
             "fields": {
                 "album_artists_only": {
-                    "description": "Pateikdami atlik\u0117j\u0173 bibliotekos elementus, gr\u0105\u017einkite tik albumo atlik\u0117jus.",
-                    "name": "\u012egalinti albumo atlik\u0117j\u0173 filtr\u0105 (tik atlik\u0117j\u0173 bibliotekai)"
+                    "description": "Pateikdami atlikėjų bibliotekos elementus, grąžinkite tik albumo atlikėjus.",
+                    "name": "Įgalinti albumo atlikėjų filtrą (tik atlikėjų bibliotekai)"
                 },
                 "album_type": {
-                    "description": "Filtruoti albumus pagal tip\u0105.",
-                    "name": "Albumo tipo filtras (tik album\u0173 bibliotekoje)"
+                    "description": "Filtruoti albumus pagal tipą.",
+                    "name": "Albumo tipo filtras (tik albumų bibliotekoje)"
                 },
                 "config_entry_id": {
-                    "description": "Pasirinkite Music Assistant egzempliori\u0173, kuriame norite atlikti paie\u0161k\u0105.",
+                    "description": "Pasirinkite Music Assistant egzempliorių, kuriame norite atlikti paiešką.",
                     "name": "Muzikos asistento pavyzdys"
                 },
                 "limit": {
-                    "description": "Maksimalus gr\u0105\u017eintin\u0173 preki\u0173 skai\u010dius.",
+                    "description": "Maksimalus grąžintinų prekių skaičius.",
                     "name": "Apribojimas"
                 },
                 "media_type": {
-                    "description": "Medijos tipas, d\u0117l kurio reikia pra\u0161yti i\u0161samios informacijos.",
+                    "description": "Medijos tipas, dėl kurio reikia prašyti išsamios informacijos.",
                     "name": "Medijos tipas"
                 },
                 "offset": {
-                    "description": "Poslinkis, nuo kurio pradedamas s\u0105ra\u0161as.",
-                    "name": "U\u017eskaita"
+                    "description": "Poslinkis, nuo kurio pradedamas sąrašas.",
+                    "name": "Užskaita"
                 },
                 "order_by": {
-                    "description": "R\u016b\u0161iuoti s\u0105ra\u0161\u0105 pagal \u0161\u012f lauk\u0105.",
-                    "name": "U\u017esakyti iki"
+                    "description": "Rūšiuoti sąrašą pagal šį lauką.",
+                    "name": "Užsakyti iki"
                 },
                 "search": {
-                    "description": "Pasirenkama paie\u0161kos eilut\u0117, norint ie\u0161koti \u0161ioje bibliotekoje.",
-                    "name": "Ie\u0161koti"
+                    "description": "Pasirenkama paieškos eilutė, norint ieškoti šioje bibliotekoje.",
+                    "name": "Ieškoti"
                 },
                 "username": {
-                    "description": "\u0160iai u\u017eklausai naudojamas Music Assistant vartotojo vardas. Pateikus vartotojo vard\u0105, bus atsi\u017evelgta \u012f vartotojo sukonfig\u016bruotus teik\u0117jo filtrus.",
+                    "description": "Šiai užklausai naudojamas Music Assistant vartotojo vardas. Pateikus vartotojo vardą, bus atsižvelgta į vartotojo sukonfigūruotus teikėjo filtrus.",
                     "name": "Vartotojo vardas"
                 }
             },
             "name": "Gaukite bibliotekos elementus",
             "sections": {
                 "pagination": {
-                    "name": "Puslapi\u0173 \u017eym\u0117jimas"
+                    "name": "Puslapių žymėjimas"
                 }
             }
         },
         "get_queue": {
-            "description": "Gauna informacij\u0105 apie \u0161iuo metu aktyvi\u0105 Music Assistant grotuvo eil\u0119.",
-            "name": "Gaukite \u017eaid\u0117j\u0173 eil\u0117s informacij\u0105"
+            "fields": {
+                "limit": {
+                    "description": "Didžiausias grąžinamų eilės elementų skaičius. Palikite reikšmę 0, kad būtų grąžinta tik eilės informacija.",
+                    "name": "Apribojimas"
+                },
+                "offset": {
+                    "description": "Praleidžiamų eilės elementų skaičius. Reikalingas apribojimas.",
+                    "name": "Užskaita"
+                },
+                "username": {
+                    "description": "Music Assistant vartotojo vardas, naudojamas eilės elementų užklausai. Užklausa nepavyksta, jei šis vartotojas negali pasiekti grotuvo. Numatytoji paskyra yra Music Assistant vartotojas, susietas su užklausą teikiančiu Home Assistant vartotoju. Jei susieto vartotojo nėra, užklausa vykdoma kaip numatytoji paskyra.",
+                    "name": "Vartotojo vardas"
+                }
+            },
+            "name": "Gaukite žaidėjų eilės informaciją"
         },
         "play_announcement": {
-            "description": "Leid\u017eia prane\u0161im\u0105 Music Assistant grotuve su smulkesn\u0117mis valdymo parinktimis.",
+            "description": "Leidžia pranešimą Music Assistant grotuve su smulkesnėmis valdymo parinktimis.",
             "fields": {
                 "announce_volume": {
-                    "description": "Skelbimui naudokite priverstin\u012f garsumo lyg\u012f. Nenaudokite grotuvo numatytojo.",
-                    "name": "Paskelbkite garsum\u0105"
+                    "description": "Skelbimui naudokite priverstinį garsumo lygį. Nenaudokite grotuvo numatytojo.",
+                    "name": "Paskelbkite garsumą"
                 },
                 "message": {
-                    "description": "Skelbtinas tekstas, kur\u012f taria pasirinktas teksto \u012fgarsinimo objektas. Pateikite prane\u0161im\u0105 arba URL.",
-                    "name": "\u017dinut\u0117"
+                    "description": "Skelbtinas tekstas, kurį taria pasirinktas teksto įgarsinimo objektas. Pateikite pranešimą arba URL.",
+                    "name": "Žinutė"
                 },
                 "pre_announce_url": {
-                    "description": "URL \u012f gars\u0105 prie\u0161 paskelbim\u0105.",
-                    "name": "I\u0161ankstinio prane\u0161imo URL"
+                    "description": "URL į garsą prieš paskelbimą.",
+                    "name": "Išankstinio pranešimo URL"
                 },
                 "tts_entity_id": {
-                    "description": "Teksto \u012fgarsinimo objektas, kuris i\u0161taria prane\u0161im\u0105. B\u016btinas, kai pateikiamas prane\u0161imas.",
-                    "name": "Teksto \u012f kalb\u0105 konvertavimo objektas"
+                    "description": "Teksto įgarsinimo objektas, kuris ištaria pranešimą. Būtinas, kai pateikiamas pranešimas.",
+                    "name": "Teksto į kalbą konvertavimo objektas"
                 },
                 "url": {
-                    "description": "Prane\u0161imo garso URL. Pateikite prane\u0161im\u0105 arba URL.",
+                    "description": "Pranešimo garso URL. Pateikite pranešimą arba URL.",
                     "name": "URL"
                 },
                 "use_pre_announce": {
-                    "description": "Skelbimui naudokite i\u0161ankstinio prane\u0161imo gars\u0105. Nenaudokite numatyt\u0173j\u0173 grotuvo.",
-                    "name": "Naudokite i\u0161ankstin\u012f prane\u0161im\u0105"
+                    "description": "Skelbimui naudokite išankstinio pranešimo garsą. Nenaudokite numatytųjų grotuvo.",
+                    "name": "Naudokite išankstinį pranešimą"
                 }
             },
-            "name": "Leisti i\u0161 anksto nustatyt\u0105"
+            "name": "Leisti iš anksto nustatytą"
         },
         "play_media": {
-            "description": "Atkuria medij\u0105 Music Assistant grotuve su smulkesn\u0117mis valdymo parinktimis.",
+            "description": "Atkuria mediją Music Assistant grotuve su smulkesnėmis valdymo parinktimis.",
             "fields": {
                 "album": {
-                    "description": "Nurodydami takel\u012f pagal pavadinim\u0105 lauke Media ID, galite pasirinktinai apriboti rezultatus pagal \u0161\u012f albumo pavadinim\u0105.",
+                    "description": "Nurodydami takelį pagal pavadinimą lauke Media ID, galite pasirinktinai apriboti rezultatus pagal šį albumo pavadinimą.",
                     "name": "Albumo pavadinimas"
                 },
                 "artist": {
-                    "description": "Nurodydami takel\u012f ar album\u0105 pagal pavadinim\u0105 lauke Medijos ID, galite pasirinktinai apriboti rezultatus pagal \u0161\u012f atlik\u0117jo pavadinim\u0105.",
-                    "name": "Atlik\u0117jo vardas"
+                    "description": "Nurodydami takelį ar albumą pagal pavadinimą lauke Medijos ID, galite pasirinktinai apriboti rezultatus pagal šį atlikėjo pavadinimą.",
+                    "name": "Atlikėjo vardas"
                 },
                 "enqueue": {
-                    "description": "Jei turinys tur\u0117t\u0173 b\u016bti paleistas dabar arba \u012ftrauktas \u012f eil\u0119.",
-                    "name": "Eil\u0117"
+                    "description": "Jei turinys turėtų būti paleistas dabar arba įtrauktas į eilę.",
+                    "name": "Eilė"
                 },
                 "media_id": {
-                    "description": "URI arba elemento, kur\u012f norite \u017eaisti, pavadinimas. Nurodykite s\u0105ra\u0161\u0105, jei norite paleisti / sud\u0117ti \u012f eil\u0119 kelis elementus.",
+                    "description": "URI arba elemento, kurį norite žaisti, pavadinimas. Nurodykite sąrašą, jei norite paleisti / sudėti į eilę kelis elementus.",
                     "name": "Medijos ID"
                 },
                 "media_type": {
-                    "description": "Leid\u017eiamo turinio tipas. Pavyzd\u017eiui, atlik\u0117jas, albumas, takelis ar grojara\u0161tis. Bus automati\u0161kai nustatyta, jei praleista.",
+                    "description": "Leidžiamo turinio tipas. Pavyzdžiui, atlikėjas, albumas, takelis ar grojaraštis. Bus automatiškai nustatyta, jei praleista.",
                     "name": "Medijos tipas"
                 },
                 "radio_mode": {
-                    "description": "\u012egalinkite radijo re\u017eim\u0105, kad pagal pasirinkim\u0105 b\u016bt\u0173 automati\u0161kai generuojamas grojara\u0161tis.",
-                    "name": "\u012ejungti radijo re\u017eim\u0105"
+                    "description": "Įgalinkite radijo režimą, kad pagal pasirinkimą būtų automatiškai generuojamas grojaraštis.",
+                    "name": "Įjungti radijo režimą"
+                },
+                "shuffle": {
+                    "description": "Ar leisti turinį atsitiktine tvarka. Taikoma tik tada, kai turinys pradedamas leisti iš karto. Jei nenurodyta, lemia eilės maišymo nustatymas ir turinio tipas.",
+                    "name": "Maišyti"
                 },
                 "start_item": {
-                    "description": "Elementas, nuo kurio norite prad\u0117ti atk\u016brim\u0105, o ne nuo pirmojo. Nor\u0117dami paleisti podcast'\u0105 nuo naujausio epizodo, naudokite 'naujausias' arba pateikite URI, ID arba pavadinimo dal\u012f (bent 3 simbolius) takelio ar epizodo, nuo kurio norite prad\u0117ti.",
+                    "description": "Elementas, nuo kurio norite pradėti atkūrimą, o ne nuo pirmojo. Norėdami paleisti podcast'ą nuo naujausio epizodo, naudokite 'naujausias' arba pateikite URI, ID arba pavadinimo dalį (bent 3 simbolius) takelio ar epizodo, nuo kurio norite pradėti.",
                     "name": "Pradinis elementas"
                 },
                 "username": {
                     "name": "Vartotojo vardas"
                 }
             },
-            "name": "Leisti medij\u0105"
+            "name": "Leisti mediją"
         },
         "search": {
-            "description": "Atlieka visuotin\u0119 paie\u0161k\u0105 Music Assistant bibliotekoje ir visuose paslaug\u0173 teik\u0117juose.",
+            "description": "Atlieka visuotinę paiešką Music Assistant bibliotekoje ir visuose paslaugų teikėjuose.",
             "fields": {
                 "album": {
-                    "description": "Nurodydami takelio pavadinim\u0105 pavadinimo lauke, galite pasirinktinai apriboti rezultatus pagal \u0161\u012f albumo pavadinim\u0105.",
+                    "description": "Nurodydami takelio pavadinimą pavadinimo lauke, galite pasirinktinai apriboti rezultatus pagal šį albumo pavadinimą.",
                     "name": "Albumo pavadinimas"
                 },
                 "artist": {
-                    "description": "Vardo lauke nurodydami takelio arba albumo pavadinim\u0105, galite pasirinktinai apriboti rezultatus pagal \u0161\u012f atlik\u0117jo pavadinim\u0105.",
-                    "name": "Atlik\u0117jo vardas"
+                    "description": "Vardo lauke nurodydami takelio arba albumo pavadinimą, galite pasirinktinai apriboti rezultatus pagal šį atlikėjo pavadinimą.",
+                    "name": "Atlikėjo vardas"
                 },
                 "config_entry_id": {
-                    "description": "Pasirinkite Music Assistant egzempliori\u0173, kuriame norite atlikti paie\u0161k\u0105.",
+                    "description": "Pasirinkite Music Assistant egzempliorių, kuriame norite atlikti paiešką.",
                     "name": "Muzikos asistento pavyzdys"
                 },
                 "library_only": {
-                    "description": "\u012etraukite tik tuos rezultatus, kurie yra bibliotekoje.",
+                    "description": "Įtraukite tik tuos rezultatus, kurie yra bibliotekoje.",
                     "name": "Tik bibliotekos daiktai"
                 },
                 "limit": {
-                    "description": "Maksimalus gr\u0105\u017eintin\u0173 element\u0173 skai\u010dius (kiekvienam laikmenos tipui).",
+                    "description": "Maksimalus grąžintinų elementų skaičius (kiekvienam laikmenos tipui).",
                     "name": "Riba"
                 },
                 "media_type": {
-                    "description": "Ie\u0161komo turinio tipas. Pavyzd\u017eiui, atlik\u0117jas, albumas, takelis, radijas ar grojara\u0161tis. Visi tipai, jei praleista.",
+                    "description": "Ieškomo turinio tipas. Pavyzdžiui, atlikėjas, albumas, takelis, radijas ar grojaraštis. Visi tipai, jei praleista.",
                     "name": "Medijos tipas (-ai)"
                 },
                 "name": {
-                    "description": "Vardas / pavadinimas, kurio reikia ie\u0161koti.",
-                    "name": "Paie\u0161kos pavadinimas"
+                    "description": "Vardas / pavadinimas, kurio reikia ieškoti.",
+                    "name": "Paieškos pavadinimas"
                 },
                 "username": {
                     "name": "Vartotojo vardas"
                 }
             },
-            "name": "Ie\u0161kokite muzikos asistento",
+            "name": "Ieškokite muzikos asistento",
             "sections": {
                 "search_options": {
-                    "name": "Paie\u0161kos parinktys"
+                    "name": "Paieškos parinktys"
                 }
             }
         },
         "transfer_queue": {
-            "description": "Perkelia \u017eaid\u0117jo eil\u0119 kitam \u017eaid\u0117jui.",
             "fields": {
                 "auto_play": {
-                    "description": "Prad\u0117kite \u017eaisti eil\u0119 tiksliniame grotuve. Nenaudokite numatytosios elgsenos.",
+                    "description": "Pradėkite žaisti eilę tiksliniame grotuve. Nenaudokite numatytosios elgsenos.",
                     "name": "Automatinis paleidimas"
                 },
                 "source_player": {
-                    "description": "\u0160altinio medijos grotuvas, kuriame yra norima perkelti eil\u0117. Jei nepateikiama, bus naudojamas pirmas grojantis grotuvas.",
-                    "name": "\u0160altinio medijos grotuvas"
+                    "name": "Šaltinio medijos grotuvas"
                 }
-            },
-            "name": "Perdavimo eil\u0117"
+            }
         }
     }
 }
