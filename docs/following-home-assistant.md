@@ -26,7 +26,7 @@ Then:
 
 1. Put the fork's changes back in (the line in `services.py`, the `may_search_by_name()` guard and its import in `media_player.py`, the entries in `services.yaml`, `strings.json` and `icons.json`, the manifest's own fields).
 2. Update the translations: `pip install homeassistant==<release>`, then copy its `components/music_assistant/translations` and put the fork's strings back in `en.json`.
-3. Set `UPSTREAM`, the manifest's `version`, `homeassistant` in `hacs.json` and `requirements-test.txt`'s `pytest-homeassistant`, `music-assistant-client` and `aiohasupervisor` to what the release pins. The hassfest image that [validate.yaml](../.github/workflows/validate.yaml) runs needs no step here: [Image pins](../.github/workflows/image-pins.yml) moves its digest on weekly, by pull request, so hassfest checks against current rules.
+3. Set `UPSTREAM`, the manifest's `version`, `homeassistant` in `hacs.json` and `requirements-test.txt`'s `pytest-homeassistant`, `music-assistant-client` and `aiohasupervisor` to what the release pins, and raise the manifest's `music-assistant-client>=` minimum to the same version (a minimum, as hassfest refuses an exact pin of a package Home Assistant pins itself). The hassfest image that [validate.yaml](../.github/workflows/validate.yaml) runs needs no step here: [Image pins](../.github/workflows/image-pins.yml) moves its digest on weekly, by pull request, so hassfest checks against current rules.
 4. Run the lint and tests, and add a [CHANGELOG.md](../CHANGELOG.md) entry.
 
 ## Releases
